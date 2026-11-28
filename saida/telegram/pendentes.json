@@ -786,5 +786,13 @@
     "situacao": "agendado",
     "message_id": 798,
     "enviado": "2026-11-28T09:13:01.496642"
+  },
+  "48912549db": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-11-28_gg_explica.json",
+    "video": "radar_2026-11-28_deluxe_23_musicas_reel",
+    "impressao": "372b2e6abf56",
+    "situacao": "agendado",
+    "message_id": 804,
+    "enviado": "2026-11-28T17:12:59.953471"
   }
 }
