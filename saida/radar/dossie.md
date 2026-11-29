@@ -13,8 +13,8 @@ Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
 Stories Untold Is Now Available For Xbox One
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
-An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
+An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
 Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
@@ -44,8 +44,8 @@ Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
 Stories Untold Is Now Available For Xbox One
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
-An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
+An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
 Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
@@ -75,8 +75,8 @@ Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
 Stories Untold Is Now Available For Xbox One
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
-An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
+An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
 Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
