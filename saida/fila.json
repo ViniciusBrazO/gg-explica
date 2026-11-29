@@ -2168,13 +2168,13 @@
     "quando": "2026-11-29T12:00:00-03:00",
     "plataforma": "instagram",
     "tipo": "reel",
-    "status": "pendente",
+    "status": "publicado",
     "produtos_para_marcar": [],
-    "media_id": "",
-    "permalink": "",
+    "media_id": "18500318935106468",
+    "permalink": "https://www.instagram.com/reel/DgVOeWlhIsk/",
     "erro": "HTTP 400: {'message': \"Unsupported get request. Object with ID '1220733047348460' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33}",
     "tentativas": 1,
-    "publicado_em": "",
+    "publicado_em": "2026-11-29T13:10:24-03:00",
     "furar_freio": false
   },
   {
