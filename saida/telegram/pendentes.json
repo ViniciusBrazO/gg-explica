@@ -818,5 +818,21 @@
     "situacao": "agendado",
     "message_id": 812,
     "enviado": "2026-11-29T09:16:57.289037"
+  },
+  "f201409f1b": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-11-30_gg_explica.json",
+    "video": "radar_2026-11-30_jason_lucia_romance_reel",
+    "impressao": "3a7b86aaf124",
+    "situacao": "agendado",
+    "message_id": 823,
+    "enviado": "2026-11-30T07:14:03.120179"
+  },
+  "9991a4a44b": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-11-30_gg_explica.json",
+    "video": "radar_2026-11-30_rdr2_recorde_steam_reel",
+    "impressao": "4af0a52f9ce7",
+    "situacao": "agendado",
+    "message_id": 824,
+    "enviado": "2026-11-30T07:16:21.031624"
   }
 }
