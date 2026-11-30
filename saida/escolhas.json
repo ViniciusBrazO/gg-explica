@@ -2151,5 +2151,28 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-11-30T07:16"
+  },
+  "2026-11-30|radar_2026-11-30_album_billboard_reel": {
+    "data": "2026-11-30",
+    "horario": "19:00",
+    "imagens": [
+      "clipes/oficial/screenshots/Ambrosia_04.jpg",
+      "clipes/oficial/screenshots/Ambrosia_02.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1472.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@285.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1354.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@65.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@218.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@71.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@113.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1232.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1232.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@143.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@149.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@686.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@671.9"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-11-30T17:13"
   }
 }

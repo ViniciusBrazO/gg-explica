@@ -23,7 +23,7 @@ Stories Untold Is Now Available For Xbox One
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-New Enhanced Xbox 360 Titles And Feature Come To Xbox One Backward Compatibility
+Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
 Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
@@ -54,7 +54,7 @@ Stories Untold Is Now Available For Xbox One
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-New Enhanced Xbox 360 Titles And Feature Come To Xbox One Backward Compatibility
+Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
 Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
@@ -85,7 +85,7 @@ Stories Untold Is Now Available For Xbox One
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-New Enhanced Xbox 360 Titles And Feature Come To Xbox One Backward Compatibility
+Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
 Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
@@ -210,6 +210,70 @@ Outras manchetes: Grand Theft Auto VI launches tomorrow, November 19 | Grand The
 
 ## Assunto 4
 
+### videogameschronicle.com (2026-11-30), selo sugerido relato
+Manchete: As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count
+Link: https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/
+
+As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count
+PC players are turning to Rockstar’s previous game as they await news of Grand Theft Auto 6
+As the wait continues for news of a PC version of Grand Theft Auto 6, players are turning to Rockstar’s previous game instead.
+Red Dead Redemption 2 was released on PC back in 2019, but this weekend saw the game reaching its highest concurrent player count on Steam to date.
+As logged by SteamDB and spotted by PC Gamer, the game hit a peak of 97,928 concurrent players on Saturday, which then increased to 105,033 on Sunday. This marked the first time it had crossed 100,000 concurrents on Steam, and its highest peak to date on the platform.
+This will partly be down to the game’s inclusion in Steam’s Black Friday sale, where it currently enjoys a 75% discount off the standard edition of the game and 80% off the Ultimate Edition.
+This has shot it up to number 5 in Steam’s top sellers list, ahead of such titles as EA Sports FC 27, Baldur’s Gate 3 and Crimson Desert Enhanced.
+As SteamDB notes, however, the game’s daily peak was already steadily growing after the release of Grand Theft Auto 6 on November 19, suggesting the sale is only partially responsible for the surge in players.
+Rockstar has yet to officially announce a PC version of Grand Theft Auto 6, but one is likely to appear at some point if the developer repeats its strategy with previous games.
+Earlier this year, former Rockstar producer John Ricchio â who worked on Red Dead Redemption, Max Payne 3 and Grand Theft Auto 5 â explained that Rockstar usually worked on the console version of a game first because it made development easier.
+Ricchio told the Kiwi Talkz podcast that Rockstarâs policy is to concentrate on the console versions first, because then the hardwareâs limitations are known to the developers, and then worry about making a PC version later â as opposed to making the PC version first then trying to figure out how to get it working on potentially less powerful hardware.
+“Itâs always better to start with the constraints and then extend, because shrinking is a lot harder than extending,” he explained. “Itâs way harder to make your game performant than it is to to just be like: âOh, weâve got extra room, cool, we can de-optimize some things or make them more shiny.'”
+
+### eurogamer.net (2026-11-30), selo sugerido relato
+Manchete: PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever
+Link: https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6
+
+PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever
+The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.
+In the last 24 hours, the game peaked at 105,033 concurrent players (via SteamDB) on Steam, the highest it's ever achieved there. Notably, RDR 2's player-numbers have been growing since around 19th November - GTA 6's release date.
+There is, of course, no PC version of GTA 6. Rockstar hasn't even announced the game for PC, though there are widespread assumptions we will get that version eventually - potentially as early as the first quarter of 2027.
+Something else worth noting is that while GTA 6 FOMO is certainly a factor, RDR 2 is also heavily discounted as part of Steam's Black Friday sale. The game is currently 75 percent off, bringing its price down to $15 / £15, matching the lowest price it's been historically.
+Looking at player numbers more broadly, RDR 2 has always had a healthy and active playerbase on Steam. Daily peak concurrents are typically in the range of 45-50,000 players. RDR 2 was released on Steam in 2019, but its Steam concurrent tally has grown over the years, reaching just under 100,000 in January 2025.
+While everyone awaits the inevitable GTA 6 PC port announcement, communities of vibe-coding modders - gen-AI using modders - are currently working on making the allegedly leaked Xbox build playable on PC. Some of their efforts have been successful, but they're still a long way away from making GTA 6 playable from start to finish without issues, and certainly not with Rockstar chasing down some of that work online.
+We recently updated our Eurogamer GTA 6 walkthrough with new guides for players deeper into the game. The walkthrough offers explainers of some crucial mechanics such as how romance works, how to change your Criminal Profile, as well as locations of Randy's Wishlist collectible cars and much more.
+
+### VGChartz (2026-11-30), selo sugerido rumor
+Manchete: Red Dead Redemption 2 Reaches Highest Steam Player Count as PC Players Wait for GTA 6 - VGChartz
+Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOSnFpQnZKbGVLY3Bma0diRDFqWENrQmU1U3MyazJzeGc0Zy14VzQ2MXBPYlowekd4YlVqVHlINktLZ1hwR2kzV1NuZ3ZoVEUtalhkQWZHc1BsRG11OEh2ckFZQ1NzNXZBaF9FR0xWeDBQTVFWdUNyMXRxcGNDcHJvSld2RktjMGVOQThwUmxYWGU0VnhaanF5bFZLcm5uYTR0NUJKeGlVVW5RdzBzRU9BNWxrRTNDSkR2eEpWazNVck01SjJo?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count | PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever
+
+
+## Assunto 5
+
+### VGChartz (2026-11-30), selo sugerido rumor
+Manchete: Grand Theft Auto VI: The Album Soundtrack Debuts in 1st on the Billboard 200 Album Charts - VGChartz
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM21TNHVOLTIyUi0zX2RzTE1WQ25pVXVTWnpna3U1UXV0TkR5TURLc2NWbE5adGktV2Rwb1BNTVdqUlduNmp4QWhXaGY1dUlRV0FfRnhRZEc1TE55M0hLWm9WTjNuUzk2UGwySGZPWFdhZ2R2NmRpOGRuMFV0eWt5VlBjS3NUcTB3cUFFNlV2TjY3WFFLOVdyQ2R1cHQ4UVlNU2ZFN3lKZENad1NxNEJiallwWGRqYkt1ekRBYTVHdVBhTHJpWXlzXw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### VGChartz (2026-11-30), selo sugerido rumor
+Manchete: Grand Theft Auto VI: The Album Soundtrack Debuts in 1st on the Billboard 200 Album Charts - VGChartz
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM21TNHVOLTIyUi0zX2RzTE1WQ25pVXVTWnpna3U1UXV0TkR5TURLc2NWbE5adGktV2Rwb1BNTVdqUlduNmp4QWhXaGY1dUlRV0FfRnhRZEc1TE55M0hLWm9WTjNuUzk2UGwySGZPWFdhZ2R2NmRpOGRuMFV0eWt5VlBjS3NUcTB3cUFFNlV2TjY3WFFLOVdyQ2R1cHQ4UVlNU2ZFN3lKZENad1NxNEJiallwWGRqYkt1ekRBYTVHdVBhTHJpWXlzXw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### VGChartz (2026-11-30), selo sugerido rumor
+Manchete: Grand Theft Auto VI: The Album Soundtrack Debuts in 1st on the Billboard 200 Album Charts - VGChartz
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM21TNHVOLTIyUi0zX2RzTE1WQ25pVXVTWnpna3U1UXV0TkR5TURLc2NWbE5adGktV2Rwb1BNTVdqUlduNmp4QWhXaGY1dUlRV0FfRnhRZEc1TE55M0hLWm9WTjNuUzk2UGwySGZPWFdhZ2R2NmRpOGRuMFV0eWt5VlBjS3NUcTB3cUFFNlV2TjY3WFFLOVdyQ2R1cHQ4UVlNU2ZFN3lKZENad1NxNEJiallwWGRqYkt1ekRBYTVHdVBhTHJpWXlzXw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200 - GamesIndustry.biz | ‘Grand Theft Auto VI: The Album’ Becomes First Video Game Soundtrack to Hit No. 1 on Billboard 200 - The Rock Revival
+
+
+## Assunto 6
+
 ### eurogamer.net (2026-11-27), selo sugerido relato
 Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
 Link: https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
@@ -282,7 +346,7 @@ We've much more from our interview with Rob Nelson to come over the following da
 Outras manchetes: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different | Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
 
 
-## Assunto 5
+## Assunto 7
 
 ### eurogamer.net (2026-11-25), selo sugerido relato
 Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
@@ -332,7 +396,7 @@ If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 wal
 Outras manchetes: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC | GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
 
 
-## Assunto 6
+## Assunto 8
 
 ### gamespot.com (2026-11-25), selo sugerido relato
 Manchete: GTA 6 Modders Are Trying To Vibe-Code A PC Port, And It’s Not Going Well
@@ -353,130 +417,3 @@ Link: https://www.gamespot.com/articles/gta-6-modders-are-trying-to-vibe-code-a-
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: GTA 6 Modders Are Trying To Vibe-Code A PC Port, And It’s Not Going Well | GTA 6 Modders Are Trying To Vibe-Code A PC Port, And It’s Not Going Well
-
-
-## Assunto 7
-
-### eurogamer.net (2026-11-24), selo sugerido relato
-Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
-
-Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
-These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
-Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
-Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
-Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
-If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
-
-### eurogamer.net (2026-11-24), selo sugerido relato
-Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
-
-Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
-These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
-Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
-Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
-Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
-If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
-
-### eurogamer.net (2026-11-24), selo sugerido relato
-Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
-
-Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
-These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
-Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
-Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
-Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
-If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
-
-Outras manchetes: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more | Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-
-
-## Assunto 8
-
-### eurogamer.net (2026-11-30), selo sugerido relato
-Manchete: PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever
-Link: https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6
-
-PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever
-The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.
-In the last 24 hours, the game peaked at 105,033 concurrent players (via SteamDB) on Steam, the highest it's ever achieved there. Notably, RDR 2's player-numbers have been growing since around 19th November - GTA 6's release date.
-There is, of course, no PC version of GTA 6. Rockstar hasn't even announced the game for PC, though there are widespread assumptions we will get that version eventually - potentially as early as the first quarter of 2027.
-Something else worth noting is that while GTA 6 FOMO is certainly a factor, RDR 2 is also heavily discounted as part of Steam's Black Friday sale. The game is currently 75 percent off, bringing its price down to $15 / £15, matching the lowest price it's been historically.
-Looking at player numbers more broadly, RDR 2 has always had a healthy and active playerbase on Steam. Daily peak concurrents are typically in the range of 45-50,000 players. RDR 2 was released on Steam in 2019, but its Steam concurrent tally has grown over the years, reaching just under 100,000 in January 2025.
-While everyone awaits the inevitable GTA 6 PC port announcement, communities of vibe-coding modders - gen-AI using modders - are currently working on making the allegedly leaked Xbox build playable on PC. Some of their efforts have been successful, but they're still a long way away from making GTA 6 playable from start to finish without issues, and certainly not with Rockstar chasing down some of that work online.
-We recently updated our Eurogamer GTA 6 walkthrough with new guides for players deeper into the game. The walkthrough offers explainers of some crucial mechanics such as how romance works, how to change your Criminal Profile, as well as locations of Randy's Wishlist collectible cars and much more.
-
-### pcgamer.com (2026-11-29), selo sugerido rumor
-Manchete: GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Link: https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/
-
-Join the club for quick access. Enter your email below and we'll send confirmation, and sign you up to our newsletter.
-By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over.
-Keep exploring and earning more as a member.
-Earn badges by reading articles, leaving comments, and taking quizzes. Show off your website-using chops!
-Finding the best discounts on PC gaming hardware has never been more important. Check out our handpicked hardware deals.
-Get the latest PC gaming news, rumors, recommendations, and deals delivered to your inbox. (You can turn them off anytime.)
-Our readers' most-wanted products, with the price and the saving at a glance.
-Prices were correct when checked but can change. We may earn a commission when you buy through these links.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Get full access to premium articles, exclusive features and a growing list of member rewards.
-GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Forget Jason and Lucia, it's Arthur and Charles' time now.
-PC gamers are on day 10 of no Grand Theft Auto 6. The FOMO is real, and there's no sign of a legitimate PC version coming anytime soon. So, naturally, the console-less among us have reached for the next best thing: Ye Olde GTA, AKA Red Dead Redemption 2.
-Over on Steam, the RDR 2 numbers have been steadily climbing since GTA 6's release. Earlier today, the concurrent player count hit an all-time peak with 105,000 players. Part of that was juiced by a 75% discount as part of Steam's Black Friday sale, but SteamDB shows the player counts rising as soon as GTA 6 dropped.
-January 2025 was the last time RDR 2's concurrent player count peaked, reaching around 100,000 players. Since then, it's hovered around 40,000 to 60,000 players. I think it's safe to say the recent spike has to be fueled by Rockstar's frustrating decision to hold off on a PC version of GTA 6 until a later date.
-The worst part is we don't have any clue when GTA 6 will eventually come to PC. Our best–and most optimistic—guess is next year, but Rockstar hasn't even confirmed it's coming to PC at all. Meanwhile, groups of vibe-coders are racing to see how fast AI agents can duct tape together something resembling a PC port. I've seen some of the footage going around, and, although it looks playable, it certainly doesn't look enjoyable, with inconsistent fps and glitches galore. I'm not betting on Claude to deliver anything as good as Rockstar's team of actual programmers.
-That leaves us with good ol' Arthur Morgan and his crew of misfits to fill the gap. I recently saw someone say they maintain their relationship status in GTA 6 by "literally treating Jason like my horse in RDR 2," so, really, you can just think of it as practice. RDR 2's honor system works a lot like the criminal profile system in GTA 6, too. Jason can even find a certain item that references Rockstar's Western in GTA 6. If you squint, they're practically the same game.
-GTA 6 guide: One-stop info shopGTA 6 map: The full Vice City tourGTA 6 cheats: A complete listGTA 6 radio: All the songs and stationsGTA 6 romance: How to keep a strong bond
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Tyler has covered videogames and PC hardware for 15 years. He regularly spends time playing and reporting on games like Diablo 4, Elden Ring, Overwatch 2, and Final Fantasy 14. While his specialty is in action RPGs and MMOs, he's driven to cover all sorts of games whether they're broken, beautiful, or bizarre.
-You must confirm your public display name before commenting
-Please logout and then login again, you will then be prompted to enter your display name.
-1 The best VPN for gaming in 2026: These privacy-protecting virtual networks keep your games lag-free
-2 Best gaming laptops 2026: We've reviewed the best gaming laptops of this generation and these are our favorites
-3 Best graphics cards in 2026: These are the GPUs worth spending money in right now
-4 Best gaming laptop 2026: I've tested the best laptops for gaming of this generation and here are the ones I recommend.
-5 Best handheld gaming PC in 2026: my recommendations for the best portable powerhouses.
-3 Corsair Sabre V3 Pro PureVector Ergo review
-
-### pcgamer.com (2026-11-29), selo sugerido rumor
-Manchete: GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Link: https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/
-
-Join the club for quick access. Enter your email below and we'll send confirmation, and sign you up to our newsletter.
-By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over.
-Keep exploring and earning more as a member.
-Earn badges by reading articles, leaving comments, and taking quizzes. Show off your website-using chops!
-Finding the best discounts on PC gaming hardware has never been more important. Check out our handpicked hardware deals.
-Get the latest PC gaming news, rumors, recommendations, and deals delivered to your inbox. (You can turn them off anytime.)
-Our readers' most-wanted products, with the price and the saving at a glance.
-Prices were correct when checked but can change. We may earn a commission when you buy through these links.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Get full access to premium articles, exclusive features and a growing list of member rewards.
-GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Forget Jason and Lucia, it's Arthur and Charles' time now.
-PC gamers are on day 10 of no Grand Theft Auto 6. The FOMO is real, and there's no sign of a legitimate PC version coming anytime soon. So, naturally, the console-less among us have reached for the next best thing: Ye Olde GTA, AKA Red Dead Redemption 2.
-Over on Steam, the RDR 2 numbers have been steadily climbing since GTA 6's release. Earlier today, the concurrent player count hit an all-time peak with 105,000 players. Part of that was juiced by a 75% discount as part of Steam's Black Friday sale, but SteamDB shows the player counts rising as soon as GTA 6 dropped.
-January 2025 was the last time RDR 2's concurrent player count peaked, reaching around 100,000 players. Since then, it's hovered around 40,000 to 60,000 players. I think it's safe to say the recent spike has to be fueled by Rockstar's frustrating decision to hold off on a PC version of GTA 6 until a later date.
-The worst part is we don't have any clue when GTA 6 will eventually come to PC. Our best–and most optimistic—guess is next year, but Rockstar hasn't even confirmed it's coming to PC at all. Meanwhile, groups of vibe-coders are racing to see how fast AI agents can duct tape together something resembling a PC port. I've seen some of the footage going around, and, although it looks playable, it certainly doesn't look enjoyable, with inconsistent fps and glitches galore. I'm not betting on Claude to deliver anything as good as Rockstar's team of actual programmers.
-That leaves us with good ol' Arthur Morgan and his crew of misfits to fill the gap. I recently saw someone say they maintain their relationship status in GTA 6 by "literally treating Jason like my horse in RDR 2," so, really, you can just think of it as practice. RDR 2's honor system works a lot like the criminal profile system in GTA 6, too. Jason can even find a certain item that references Rockstar's Western in GTA 6. If you squint, they're practically the same game.
-GTA 6 guide: One-stop info shopGTA 6 map: The full Vice City tourGTA 6 cheats: A complete listGTA 6 radio: All the songs and stationsGTA 6 romance: How to keep a strong bond
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Tyler has covered videogames and PC hardware for 15 years. He regularly spends time playing and reporting on games like Diablo 4, Elden Ring, Overwatch 2, and Final Fantasy 14. While his specialty is in action RPGs and MMOs, he's driven to cover all sorts of games whether they're broken, beautiful, or bizarre.
-You must confirm your public display name before commenting
-Please logout and then login again, you will then be prompted to enter your display name.
-1 The best VPN for gaming in 2026: These privacy-protecting virtual networks keep your games lag-free
-2 Best gaming laptops 2026: We've reviewed the best gaming laptops of this generation and these are our favorites
-3 Best graphics cards in 2026: These are the GPUs worth spending money in right now
-4 Best gaming laptop 2026: I've tested the best laptops for gaming of this generation and here are the ones I recommend.
-5 Best handheld gaming PC in 2026: my recommendations for the best portable powerhouses.
-3 Corsair Sabre V3 Pro PureVector Ergo review
-
-Outras manchetes: GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever | GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
