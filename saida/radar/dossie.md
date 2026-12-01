@@ -31,10 +31,10 @@ Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
 Julia Galus Marketing Specialist, Silver Lining Interactive
 Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
+Anton Söderberg PR and Marketing Lead, Skyward Entertainment
+Eric Zheng Head of Where Winds Meet Publishing
 Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Beth Hu Global Public Relations Manager, Infold Games
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-11-18), selo sugerido confirmado
 Manchete: Grand Theft Auto VI launches tomorrow, November 19
@@ -62,10 +62,10 @@ Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
 Julia Galus Marketing Specialist, Silver Lining Interactive
 Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
+Anton Söderberg PR and Marketing Lead, Skyward Entertainment
+Eric Zheng Head of Where Winds Meet Publishing
 Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Beth Hu Global Public Relations Manager, Infold Games
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-11-18), selo sugerido confirmado
 Manchete: Grand Theft Auto VI launches tomorrow, November 19
@@ -93,10 +93,10 @@ Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
 Julia Galus Marketing Specialist, Silver Lining Interactive
 Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
+Anton Söderberg PR and Marketing Lead, Skyward Entertainment
+Eric Zheng Head of Where Winds Meet Publishing
 Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Beth Hu Global Public Relations Manager, Infold Games
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 
 Outras manchetes: Grand Theft Auto VI launches tomorrow, November 19 | Grand Theft Auto VI launches tomorrow, November 19
 
@@ -109,9 +109,9 @@ Link: https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-
 
 Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
 Stories Untold Is Now Available For Xbox One
-How Hela: of Mice & Magic Turns Its Open World into a Playground
-Next Week on XBOX: New Games for November 30 to December 4
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
+Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
+Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
 An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
@@ -140,9 +140,9 @@ Link: https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-
 
 Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
 Stories Untold Is Now Available For Xbox One
-How Hela: of Mice & Magic Turns Its Open World into a Playground
-Next Week on XBOX: New Games for November 30 to December 4
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
+Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
+Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
 An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
@@ -171,9 +171,9 @@ Link: https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-
 
 Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
 Stories Untold Is Now Available For Xbox One
-How Hela: of Mice & Magic Turns Its Open World into a Playground
-Next Week on XBOX: New Games for November 30 to December 4
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
+Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
+Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
 An Alligator Swallowed an XBOX Series X – You Can Win It
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
@@ -201,28 +201,74 @@ Outras manchetes: How to Play Grand Theft Auto VI in the Cloud and with Remote P
 
 ## Assunto 3
 
+### FullCleared (2026-12-01), selo sugerido rumor
+Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### FullCleared (2026-12-01), selo sugerido rumor
+Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### FullCleared (2026-12-01), selo sugerido rumor
+Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: TOMB RAIDER TITLES NOMINATED IN PLAYSTATION BLOG GAME OF THE YEAR AWARDS 2026 - TombRaiderChronicles | TOMB RAIDER TITLES NOMINATED IN PLAYSTATION BLOG GAME OF THE YEAR AWARDS 2026 - TombRaiderChronicles
+
+
+## Assunto 4
+
 ### GamerBraves (2026-12-01), selo sugerido rumor
 Manchete: Grand Theft Auto VI Soundtrack Hits Number 1 on the Billboard 200, a First for a Video Game Album - GamerBraves
 Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHl6NFVJVHY2X1lzVlQ0c2pyOHFCQWU5cnhIVjFNSTBrVmtfS0ZxTWJmLXFOUDRoanN1YzNqMTBTRV9PQ3Azbk1JaEFDNHZyVEhURjBRYjdzb0JaODdkUXJVZDN5NEFlVjVvUHNxWnJpUUVkLWFPU3AxTVNkbUJiOGxaNjFLNEJqdE1EUGN0RkoyaG5EMEVfM0dhZ0tUdnB1cEVCbzBHU3hGeEJnbmEtS0d2d3BadmVQR2pWOGFqLVVKUnM?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### PC Gamer (2026-11-30), selo sugerido rumor
-Manchete: Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart - PC Gamer
-Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGNnUV9EZnpzZXJ5QUtjcDlEZzZHZ3gwTWdQQ2hzV193a2g4RVlQclotNU9Pa0lIMmdIQjlLV1JHdjV0NDlSRTFNbmJSM3kxMm16NnlZSVBaSWRQa3VlaWw5bXc2ZVpoQVdlQXB4ZTR1S21aZkloOFVfNHNIaFRpNUN1aWhEU0poY0tzOThOc0pvTmpRVVA2ZUJHZkNndWRneUV3dzZFTlFWODNoZEJsQ3lrbUhDNTlJbXBpQnZzN0ZNdDVhZW9uQlhFSkNhRHlCS24tS0RNUW5POGhN?oc=5
+### IGN Africa (2026-12-01), selo sugerido relato
+Manchete: GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1 - IGN Africa
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaFFBMXUyRVhUaFExajl3VnhVT1h1M2tCdjdsZHR2TE1xbmtNRXA0ZkN1eFV0c2pGdV9mNG5YZ3dnd3Y5SjBkRkJXRWpiQzdBWFQ4U2Nlc2l3RmdGdFBQYnNtNnJkR0otb1NUaGRzbkxVRXZTSzVZVDgyMlE2Yzk0Mmw0cndsWE5LczQxVUpDMW9adWNWYTU2bXRRWmNTRWt4SU1fRUdBblBNSVlyMHJ3RzJZTGtJYTdwRE9xTk8zRDk4UHpmWDJIOQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### PC Gamer (2026-11-30), selo sugerido rumor
-Manchete: Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart - PC Gamer
-Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGNnUV9EZnpzZXJ5QUtjcDlEZzZHZ3gwTWdQQ2hzV193a2g4RVlQclotNU9Pa0lIMmdIQjlLV1JHdjV0NDlSRTFNbmJSM3kxMm16NnlZSVBaSWRQa3VlaWw5bXc2ZVpoQVdlQXB4ZTR1S21aZkloOFVfNHNIaFRpNUN1aWhEU0poY0tzOThOc0pvTmpRVVA2ZUJHZkNndWRneUV3dzZFTlFWODNoZEJsQ3lrbUhDNTlJbXBpQnZzN0ZNdDVhZW9uQlhFSkNhRHlCS24tS0RNUW5POGhN?oc=5
+### IGN Africa (2026-12-01), selo sugerido relato
+Manchete: GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1 - IGN Africa
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaFFBMXUyRVhUaFExajl3VnhVT1h1M2tCdjdsZHR2TE1xbmtNRXA0ZkN1eFV0c2pGdV9mNG5YZ3dnd3Y5SjBkRkJXRWpiQzdBWFQ4U2Nlc2l3RmdGdFBQYnNtNnJkR0otb1NUaGRzbkxVRXZTSzVZVDgyMlE2Yzk0Mmw0cndsWE5LczQxVUpDMW9adWNWYTU2bXRRWmNTRWt4SU1fRUdBblBNSVlyMHJ3RzJZTGtJYTdwRE9xTk8zRDk4UHpmWDJIOQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart - PC Gamer | GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard 200 - EDMTunes
+Outras manchetes: Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart - PC Gamer | Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart - PC Gamer
 
 
-## Assunto 4
+## Assunto 5
+
+### IGN Southeast Asia (2026-12-01), selo sugerido relato
+Manchete: IGN Awards 2026: The Nominees - IGN Southeast Asia
+Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2NaZURYVllLY1F3djN5YmZxWWsyeXZxUlpuTDRDdXVidWdhQm1vb2MzVlhwZWg4UzZxSS1jQTJIYjlsZFAxQ2Q4aTJNcTlTX1RLSGREQ0ViUW1WLV9LdTZYTmZQSWdOR193YVFoc2xWQXlQUnVfSzlSUjBCVUhWM0pvTmVMbTZidFNKYjNRWkxTb2s?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### EGW.News (2026-12-01), selo sugerido rumor
+Manchete: PS Blog Game of the Year Awards 2026: All Nominees Revealed - EGW.News
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWFXbjdobVh1TE9DdVZmeVFBZUVXRk1obmNENkJkNWZXaTdtYWllUzQtQVBEN1NXRm9PamJseEU3TlF1WnhvM1lMNXhZNEZCWmd6QVF3S2d0NklfdHJ4cGkyYmJuc0FLZHA3dlI5X3ByV083RjZwNFNuS2tZVHBmLVRpUVJnYlhZU0lmbEFmRFZqc0JFTloydkxkOA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### EGW.News (2026-12-01), selo sugerido rumor
+Manchete: PS Blog Game of the Year Awards 2026: All Nominees Revealed - EGW.News
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWFXbjdobVh1TE9DdVZmeVFBZUVXRk1obmNENkJkNWZXaTdtYWllUzQtQVBEN1NXRm9PamJseEU3TlF1WnhvM1lMNXhZNEZCWmd6QVF3S2d0NklfdHJ4cGkyYmJuc0FLZHA3dlI5X3ByV083RjZwNFNuS2tZVHBmLVRpUVJnYlhZU0lmbEFmRFZqc0JFTloydkxkOA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: PS Blog Game of the Year Awards 2026: All Nominees Revealed - EGW.News | The Game Awards 2026: Nominees for Players' Voice Category Revealed - EGW.News
+
+
+## Assunto 6
 
 ### IGN Southeast Asia (2026-11-30), selo sugerido relato
 Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
@@ -245,7 +291,30 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtae
 Outras manchetes: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia | GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
 
 
-## Assunto 5
+## Assunto 7
+
+### eGamers.io (2026-12-01), selo sugerido rumor
+Manchete: GTA 6’s ‘Terminator’ NPC: How Players Are Finding the Stranger Bullets Can’t Stop - eGamers.io
+Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlJtMjc0eEkwVVotcERudVY1WDJPM3pBU0M0S1lmNnFydmg0N3hyX3ZGdjY3Ymh2U0JOLWg2cTIwWU01a041WXlTZ2xuY2VNQm1hV2k5QUZxYjVSTGRiS1lWdE94QVA0RUZZb29NRlFmUktQNWpNVnkyc1ZkNWN0aFFuX0dJeFducm9JMEwxOWpEOGtYZXdydWIxNmo?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### eGamers.io (2026-12-01), selo sugerido rumor
+Manchete: GTA 6’s ‘Terminator’ NPC: How Players Are Finding the Stranger Bullets Can’t Stop - eGamers.io
+Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlJtMjc0eEkwVVotcERudVY1WDJPM3pBU0M0S1lmNnFydmg0N3hyX3ZGdjY3Ymh2U0JOLWg2cTIwWU01a041WXlTZ2xuY2VNQm1hV2k5QUZxYjVSTGRiS1lWdE94QVA0RUZZb29NRlFmUktQNWpNVnkyc1ZkNWN0aFFuX0dJeFducm9JMEwxOWpEOGtYZXdydWIxNmo?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### eGamers.io (2026-12-01), selo sugerido rumor
+Manchete: GTA 6’s ‘Terminator’ NPC: How Players Are Finding the Stranger Bullets Can’t Stop - eGamers.io
+Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlJtMjc0eEkwVVotcERudVY1WDJPM3pBU0M0S1lmNnFydmg0N3hyX3ZGdjY3Ymh2U0JOLWg2cTIwWU01a041WXlTZ2xuY2VNQm1hV2k5QUZxYjVSTGRiS1lWdE94QVA0RUZZb29NRlFmUktQNWpNVnkyc1ZkNWN0aFFuX0dJeFducm9JMEwxOWpEOGtYZXdydWIxNmo?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6 Players Work Out How to Find the 'Unkillable' Terminator NPC - IGN Africa | GTA 6 Players Work Out How to Find the 'Unkillable' Terminator NPC - IGN Africa
+
+
+## Assunto 8
 
 ### BigGo Finance (2026-11-30), selo sugerido rumor
 Manchete: Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance
@@ -266,179 +335,3 @@ Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWWEyN1VSajhwVmQ0WGhiM
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance | Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance
-
-
-## Assunto 6
-
-### Paraíba Total (2026-11-30), selo sugerido rumor
-Manchete: GTA 6 recebe segundo patch oficial com centenas de correções no PS5 e Xbox Series - Paraíba Total
-Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0tqWVpuamU1cXFiV0ZHV3VwdjhBOFZKRXJ6Mmc2cnhDZUNqRGlqY0hGUWFuYmdjN0VpSVFUMUhFSDhtQXpQb0tHTEVzakcwdjBCWEVfNWlvR0dMRTRmdzloellHakRFZUVHUW9QS0FUZUFIajhYNWNlU2lIdGplQVk0UmxIMkFVcUR0WTJNeXFtTzlTOERxUnNaWVh3QkEyVDhIbU0yOXlHNFRYTVBTdjBPQ2xMTVVXaXBiLWV3?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### O Tempo (2026-11-30), selo sugerido rumor
-Manchete: GTA 6 recebe patch com mais de 100 correções no PS5 e Xbox - O Tempo
-Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTg2Q2g5bk9kR2J4b3Mxcm1nREFhbG9KUnhlLXJwSlhYMDBPSnVfZnZVWnp3RG9iZy1kRVd2M05PVEhLemJDTWhDOE16M0J1WG9KQXpUaDF3dXlGLUFydkJxczFhc3gyb2JTV3JvNmNyR1l5aUZySzdYUmRkNVVEcFM1QWZHTElieFVRMTJGejlKa3V4MVo4X2hBM2k0cVdFRDlEOER6S0E5UnpiN3ZrbGR3NDk?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Arkade (2026-11-30), selo sugerido rumor
-Manchete: GTA 6 recebe atualização com correções no PS5 e Xbox - Arkade
-Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGlTbGFJY3NzVEY2ZXN0azZXSDEzdHNJUDUwNTNWNzdDUGlRTlRXYmdsNGJSYUxldHNhQWJLcEc5czN5TzBlSngyc3djSnBfQ2FMT2Y2YlhLbG4yZWltaFVGVU1UNnp2QVh0STQ2Z1B5M3pVVkE2ZU9lMmN4Tm1CazVrc2lUb1FadnB2Y0VHR2RUek1pZHAwdlk0UkRINE90X3JZa0lPZm1vT0psVUpCa1A0MFZBakNsNHBuVTBtQ3prQ2J3dk1aeDlR?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6 ganha segunda atualização com centenas de correções no PS5 e XBOX; veja a lista - TudoCelular.com | GTA 6 ganha segunda atualização com centenas de correções no PS5 e XBOX; veja a lista - TudoCelular.com
-
-
-## Assunto 7
-
-### gamespot.com (2026-11-30), selo sugerido relato
-Manchete: GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2
-Link: https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/
-
-(só a manchete: a matéria não abriu)
-
-### pcgamer.com (2026-11-29), selo sugerido rumor
-Manchete: GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Link: https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/
-
-Join the club for quick access. Enter your email below and we'll send confirmation, and sign you up to our newsletter.
-By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over.
-Keep exploring and earning more as a member.
-Earn badges by reading articles, leaving comments, and taking quizzes. Show off your website-using chops!
-Finding the best discounts on PC gaming hardware has never been more important. Check out our handpicked hardware deals.
-Get the latest PC gaming news, rumors, recommendations, and deals delivered to your inbox. (You can turn them off anytime.)
-Our readers' most-wanted products, with the price and the saving at a glance.
-Prices were correct when checked but can change. We may earn a commission when you buy through these links.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Get full access to premium articles, exclusive features and a growing list of member rewards.
-GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Forget Jason and Lucia, it's Arthur and Charles' time now.
-PC gamers are on day 10 of no Grand Theft Auto 6. The FOMO is real, and there's no sign of a legitimate PC version coming anytime soon. So, naturally, the console-less among us have reached for the next best thing: Ye Olde GTA, AKA Red Dead Redemption 2.
-Over on Steam, the RDR 2 numbers have been steadily climbing since GTA 6's release. Earlier today, the concurrent player count hit an all-time peak with 105,000 players. Part of that was juiced by a 75% discount as part of Steam's Black Friday sale, but SteamDB shows the player counts rising as soon as GTA 6 dropped.
-January 2025 was the last time RDR 2's concurrent player count peaked, reaching around 100,000 players. Since then, it's hovered around 40,000 to 60,000 players. I think it's safe to say the recent spike has to be fueled by Rockstar's frustrating decision to hold off on a PC version of GTA 6 until a later date.
-The worst part is we don't have any clue when GTA 6 will eventually come to PC. Our best–and most optimistic—guess is next year, but Rockstar hasn't even confirmed it's coming to PC at all. Meanwhile, groups of vibe-coders are racing to see how fast AI agents can duct tape together something resembling a PC port. I've seen some of the footage going around, and, although it looks playable, it certainly doesn't look enjoyable, with inconsistent fps and glitches galore. I'm not betting on Claude to deliver anything as good as Rockstar's team of actual programmers.
-That leaves us with good ol' Arthur Morgan and his crew of misfits to fill the gap. I recently saw someone say they maintain their relationship status in GTA 6 by "literally treating Jason like my horse in RDR 2," so, really, you can just think of it as practice. RDR 2's honor system works a lot like the criminal profile system in GTA 6, too. Jason can even find a certain item that references Rockstar's Western in GTA 6. If you squint, they're practically the same game.
-GTA 6 guide: One-stop info shopGTA 6 map: The full Vice City tourGTA 6 cheats: A complete listGTA 6 radio: All the songs and stationsGTA 6 romance: How to keep a strong bond
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Tyler has covered videogames and PC hardware for 15 years. He regularly spends time playing and reporting on games like Diablo 4, Elden Ring, Overwatch 2, and Final Fantasy 14. While his specialty is in action RPGs and MMOs, he's driven to cover all sorts of games whether they're broken, beautiful, or bizarre.
-You must confirm your public display name before commenting
-Please logout and then login again, you will then be prompted to enter your display name.
-1 The best VPN for gaming in 2026: These privacy-protecting virtual networks keep your games lag-free
-2 Best gaming laptops 2026: We've reviewed the best gaming laptops of this generation and these are our favorites
-3 Best graphics cards in 2026: These are the GPUs worth spending money in right now
-4 Best gaming laptop 2026: I've tested the best laptops for gaming of this generation and here are the ones I recommend.
-5 Best handheld gaming PC in 2026: my recommendations for the best portable powerhouses.
-3 Corsair Sabre V3 Pro PureVector Ergo review
-
-### pcgamer.com (2026-11-29), selo sugerido rumor
-Manchete: GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Link: https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/
-
-Join the club for quick access. Enter your email below and we'll send confirmation, and sign you up to our newsletter.
-By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over.
-Keep exploring and earning more as a member.
-Earn badges by reading articles, leaving comments, and taking quizzes. Show off your website-using chops!
-Finding the best discounts on PC gaming hardware has never been more important. Check out our handpicked hardware deals.
-Get the latest PC gaming news, rumors, recommendations, and deals delivered to your inbox. (You can turn them off anytime.)
-Our readers' most-wanted products, with the price and the saving at a glance.
-Prices were correct when checked but can change. We may earn a commission when you buy through these links.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Get full access to premium articles, exclusive features and a growing list of member rewards.
-GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-Forget Jason and Lucia, it's Arthur and Charles' time now.
-PC gamers are on day 10 of no Grand Theft Auto 6. The FOMO is real, and there's no sign of a legitimate PC version coming anytime soon. So, naturally, the console-less among us have reached for the next best thing: Ye Olde GTA, AKA Red Dead Redemption 2.
-Over on Steam, the RDR 2 numbers have been steadily climbing since GTA 6's release. Earlier today, the concurrent player count hit an all-time peak with 105,000 players. Part of that was juiced by a 75% discount as part of Steam's Black Friday sale, but SteamDB shows the player counts rising as soon as GTA 6 dropped.
-January 2025 was the last time RDR 2's concurrent player count peaked, reaching around 100,000 players. Since then, it's hovered around 40,000 to 60,000 players. I think it's safe to say the recent spike has to be fueled by Rockstar's frustrating decision to hold off on a PC version of GTA 6 until a later date.
-The worst part is we don't have any clue when GTA 6 will eventually come to PC. Our best–and most optimistic—guess is next year, but Rockstar hasn't even confirmed it's coming to PC at all. Meanwhile, groups of vibe-coders are racing to see how fast AI agents can duct tape together something resembling a PC port. I've seen some of the footage going around, and, although it looks playable, it certainly doesn't look enjoyable, with inconsistent fps and glitches galore. I'm not betting on Claude to deliver anything as good as Rockstar's team of actual programmers.
-That leaves us with good ol' Arthur Morgan and his crew of misfits to fill the gap. I recently saw someone say they maintain their relationship status in GTA 6 by "literally treating Jason like my horse in RDR 2," so, really, you can just think of it as practice. RDR 2's honor system works a lot like the criminal profile system in GTA 6, too. Jason can even find a certain item that references Rockstar's Western in GTA 6. If you squint, they're practically the same game.
-GTA 6 guide: One-stop info shopGTA 6 map: The full Vice City tourGTA 6 cheats: A complete listGTA 6 radio: All the songs and stationsGTA 6 romance: How to keep a strong bond
-Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
-Tyler has covered videogames and PC hardware for 15 years. He regularly spends time playing and reporting on games like Diablo 4, Elden Ring, Overwatch 2, and Final Fantasy 14. While his specialty is in action RPGs and MMOs, he's driven to cover all sorts of games whether they're broken, beautiful, or bizarre.
-You must confirm your public display name before commenting
-Please logout and then login again, you will then be prompted to enter your display name.
-1 The best VPN for gaming in 2026: These privacy-protecting virtual networks keep your games lag-free
-2 Best gaming laptops 2026: We've reviewed the best gaming laptops of this generation and these are our favorites
-3 Best graphics cards in 2026: These are the GPUs worth spending money in right now
-4 Best gaming laptop 2026: I've tested the best laptops for gaming of this generation and here are the ones I recommend.
-5 Best handheld gaming PC in 2026: my recommendations for the best portable powerhouses.
-3 Corsair Sabre V3 Pro PureVector Ergo review
-
-Outras manchetes: GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever | GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
-
-
-## Assunto 8
-
-### eurogamer.net (2026-11-27), selo sugerido relato
-Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-Link: https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
-
-Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-"Multiple times throughout development, people were like, 'Can it not be...'"
-If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch.
-It's somewhat miraculous they did, given the many leaks the studio has suffered until now. And while, frankly, the embargo restrictions around discussing it in our GTA 6 review made a deeper analysis of Jason and Lucia's story more than a little awkward, I'm also mostly glad it remained a surprise. It's one of the great twists delivered in a game of this kind.
-Speaking to Eurogamer in an interview shortly before GTA 6 was released, Rockstar Games' head of development Rob Nelson discussed the secret and, notably, the fact the team also discussed going another way entirely.
-Spoilers for GTA 6's opening half hour - and further backstory around that moment from later in the game - below.
-The big twist of course is that Jason and Lucia have a young child, Tomás, who we see Lucia abandoning in order to rob a store at gunpoint during the game's prologue.
-It's an astonishing moment, both in the complexity it immediately lends Lucia, who is at once painted in a more negative light as a result, and in the stakes it affords her and Jason. This is the first time GTA's protagonists have genuine, human stakes that underpin their actions during the game's story, and at the same time Rockstar, in doing so, opens a route for itself to offering a far more nuanced take on modern crime.
-But it was also something of a risk – and a hotly debated one, as Nelson told me during our conversation – as giving the game's protagonists that kind of narrative weight ran somewhat counter to the crime movie, straight-to-the-action thrills of previous GTAs.
-"I'm so grateful that we managed to keep that under wraps," Nelson said. The subversion of expectations was intentional. "You feel like you maybe know these characters, or what the game or the story is going to be about, and then in the first 10, 15 minutes, it takes on a completely different context."It was an idea that came about organically. "But the idea of the character wanting something that maybe is at odds with what you thought you wanted as a player coming in, which is amassing as much material wealth as possible, and as many cars, and as many things," he said, was something Rockstar found particularly compelling.
-The next point of the studio's focus then became the justification for Lucia's decision, Nelson explained. "The story was always, broadly, going to go through some of the major beats that it did," once Rockstar decided on the key points of the protagonists being a couple and them having a child. "But the details of the relationship, the narrative details of it, we dialled in a lot - because we're doing a lot there. She's leaving a kid early on – that's not a very sympathetic move to make."
-That led to the decision to show, later in the story, more about why Lucia opted to leave Tomás in that moment. "Many chapters later, where [Jason] is like: 'What? Why did you do that?' And she has a flashback to sort of being at her wit's end," Nelson said, which then flows into the question of why she left Jason in the first place. "Cal asks Jason, 'Why did she leave?' And so, well, she didn't know she was pregnant at the time. 'Okay, but why didn't she call you?' 'Well, because I might've told her I didn't want [to be a father].' So you have to just make sure that you can understand both of their perspectives."
-The tension from the fact they had a child, and that the two of them were away from their son as you play the game, was significant enough to become a point of discussion within the studio.
-"Multiple times throughout development, we had this child, and people are like, 'Can it not be, like, theirs?'" Nelson said. "'Could it be like her little sister? Could it be– because I really feel bad having a good time in Vice City…' and the questions are valid," he continued. "But it wouldn't be powerful if not. So it was up to us to figure out how [you resolve that tension]."
-Like with Lucia's justification for leaving Tomás - revealed in a striking dream-slash-flashback later in the game, that mixes typically exaggerated Rockstar satire with genuine social commentary - this then led to a cascade of other character moments. "How about he's in a better position than he would ever be with them, and so he's with her aunt, who's way more stable, and has a loving husband and other little kids, and he's always having a good time?" Nelson said.
-He points to a conversation between Jason and Lucia in the game's first chapter as another example. "Very early on, in chapter one, they have this chat where he's like, 'Let's FaceTime - FruitFace is the thing we use - and she's like, 'No, I don't want to confuse him. He's better off until we get our shit together.' And he's like 'Okay' and she's like, 'It's not a cop-out', and he's like, 'No, no, I met my father on the other side of a glass divider, so I'm kind of trying to break that cycle.' And that's right in chapter one, and so it's a thread all the way through."
-The result, then, is that the decision to add Tomás ultimately shaped many of the key parts of Jason and Lucia's characters, from their relationships with their own parents – Jason's being in jail, and Lucia's mother too narcissistic to help – to what is, really, the entire narrative arc of the story. And rightly so; a child is a big deal, and one of many reasons why GTA 6 is able to tap into something deeper than any of the previous games in the series before.
-We've much more from our interview with Rob Nelson to come over the following days. In the meantime, he discussed why Rockstar made a form of honour system a core part of GTA 6's design (spoiler: because thinking more deeply about your in-game choices is fun). And in other Rockstar news, the studio has surprised those keeping up with its ongoing unionisation efforts by voting against formal recognition of the Rockstar Game Workers' Union.
-
-### eurogamer.net (2026-11-27), selo sugerido relato
-Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-Link: https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
-
-Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-"Multiple times throughout development, people were like, 'Can it not be...'"
-If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch.
-It's somewhat miraculous they did, given the many leaks the studio has suffered until now. And while, frankly, the embargo restrictions around discussing it in our GTA 6 review made a deeper analysis of Jason and Lucia's story more than a little awkward, I'm also mostly glad it remained a surprise. It's one of the great twists delivered in a game of this kind.
-Speaking to Eurogamer in an interview shortly before GTA 6 was released, Rockstar Games' head of development Rob Nelson discussed the secret and, notably, the fact the team also discussed going another way entirely.
-Spoilers for GTA 6's opening half hour - and further backstory around that moment from later in the game - below.
-The big twist of course is that Jason and Lucia have a young child, Tomás, who we see Lucia abandoning in order to rob a store at gunpoint during the game's prologue.
-It's an astonishing moment, both in the complexity it immediately lends Lucia, who is at once painted in a more negative light as a result, and in the stakes it affords her and Jason. This is the first time GTA's protagonists have genuine, human stakes that underpin their actions during the game's story, and at the same time Rockstar, in doing so, opens a route for itself to offering a far more nuanced take on modern crime.
-But it was also something of a risk – and a hotly debated one, as Nelson told me during our conversation – as giving the game's protagonists that kind of narrative weight ran somewhat counter to the crime movie, straight-to-the-action thrills of previous GTAs.
-"I'm so grateful that we managed to keep that under wraps," Nelson said. The subversion of expectations was intentional. "You feel like you maybe know these characters, or what the game or the story is going to be about, and then in the first 10, 15 minutes, it takes on a completely different context."It was an idea that came about organically. "But the idea of the character wanting something that maybe is at odds with what you thought you wanted as a player coming in, which is amassing as much material wealth as possible, and as many cars, and as many things," he said, was something Rockstar found particularly compelling.
-The next point of the studio's focus then became the justification for Lucia's decision, Nelson explained. "The story was always, broadly, going to go through some of the major beats that it did," once Rockstar decided on the key points of the protagonists being a couple and them having a child. "But the details of the relationship, the narrative details of it, we dialled in a lot - because we're doing a lot there. She's leaving a kid early on – that's not a very sympathetic move to make."
-That led to the decision to show, later in the story, more about why Lucia opted to leave Tomás in that moment. "Many chapters later, where [Jason] is like: 'What? Why did you do that?' And she has a flashback to sort of being at her wit's end," Nelson said, which then flows into the question of why she left Jason in the first place. "Cal asks Jason, 'Why did she leave?' And so, well, she didn't know she was pregnant at the time. 'Okay, but why didn't she call you?' 'Well, because I might've told her I didn't want [to be a father].' So you have to just make sure that you can understand both of their perspectives."
-The tension from the fact they had a child, and that the two of them were away from their son as you play the game, was significant enough to become a point of discussion within the studio.
-"Multiple times throughout development, we had this child, and people are like, 'Can it not be, like, theirs?'" Nelson said. "'Could it be like her little sister? Could it be– because I really feel bad having a good time in Vice City…' and the questions are valid," he continued. "But it wouldn't be powerful if not. So it was up to us to figure out how [you resolve that tension]."
-Like with Lucia's justification for leaving Tomás - revealed in a striking dream-slash-flashback later in the game, that mixes typically exaggerated Rockstar satire with genuine social commentary - this then led to a cascade of other character moments. "How about he's in a better position than he would ever be with them, and so he's with her aunt, who's way more stable, and has a loving husband and other little kids, and he's always having a good time?" Nelson said.
-He points to a conversation between Jason and Lucia in the game's first chapter as another example. "Very early on, in chapter one, they have this chat where he's like, 'Let's FaceTime - FruitFace is the thing we use - and she's like, 'No, I don't want to confuse him. He's better off until we get our shit together.' And he's like 'Okay' and she's like, 'It's not a cop-out', and he's like, 'No, no, I met my father on the other side of a glass divider, so I'm kind of trying to break that cycle.' And that's right in chapter one, and so it's a thread all the way through."
-The result, then, is that the decision to add Tomás ultimately shaped many of the key parts of Jason and Lucia's characters, from their relationships with their own parents – Jason's being in jail, and Lucia's mother too narcissistic to help – to what is, really, the entire narrative arc of the story. And rightly so; a child is a big deal, and one of many reasons why GTA 6 is able to tap into something deeper than any of the previous games in the series before.
-We've much more from our interview with Rob Nelson to come over the following days. In the meantime, he discussed why Rockstar made a form of honour system a core part of GTA 6's design (spoiler: because thinking more deeply about your in-game choices is fun). And in other Rockstar news, the studio has surprised those keeping up with its ongoing unionisation efforts by voting against formal recognition of the Rockstar Game Workers' Union.
-
-### eurogamer.net (2026-11-27), selo sugerido relato
-Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-Link: https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
-
-Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-"Multiple times throughout development, people were like, 'Can it not be...'"
-If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch.
-It's somewhat miraculous they did, given the many leaks the studio has suffered until now. And while, frankly, the embargo restrictions around discussing it in our GTA 6 review made a deeper analysis of Jason and Lucia's story more than a little awkward, I'm also mostly glad it remained a surprise. It's one of the great twists delivered in a game of this kind.
-Speaking to Eurogamer in an interview shortly before GTA 6 was released, Rockstar Games' head of development Rob Nelson discussed the secret and, notably, the fact the team also discussed going another way entirely.
-Spoilers for GTA 6's opening half hour - and further backstory around that moment from later in the game - below.
-The big twist of course is that Jason and Lucia have a young child, Tomás, who we see Lucia abandoning in order to rob a store at gunpoint during the game's prologue.
-It's an astonishing moment, both in the complexity it immediately lends Lucia, who is at once painted in a more negative light as a result, and in the stakes it affords her and Jason. This is the first time GTA's protagonists have genuine, human stakes that underpin their actions during the game's story, and at the same time Rockstar, in doing so, opens a route for itself to offering a far more nuanced take on modern crime.
-But it was also something of a risk – and a hotly debated one, as Nelson told me during our conversation – as giving the game's protagonists that kind of narrative weight ran somewhat counter to the crime movie, straight-to-the-action thrills of previous GTAs.
-"I'm so grateful that we managed to keep that under wraps," Nelson said. The subversion of expectations was intentional. "You feel like you maybe know these characters, or what the game or the story is going to be about, and then in the first 10, 15 minutes, it takes on a completely different context."It was an idea that came about organically. "But the idea of the character wanting something that maybe is at odds with what you thought you wanted as a player coming in, which is amassing as much material wealth as possible, and as many cars, and as many things," he said, was something Rockstar found particularly compelling.
-The next point of the studio's focus then became the justification for Lucia's decision, Nelson explained. "The story was always, broadly, going to go through some of the major beats that it did," once Rockstar decided on the key points of the protagonists being a couple and them having a child. "But the details of the relationship, the narrative details of it, we dialled in a lot - because we're doing a lot there. She's leaving a kid early on – that's not a very sympathetic move to make."
-That led to the decision to show, later in the story, more about why Lucia opted to leave Tomás in that moment. "Many chapters later, where [Jason] is like: 'What? Why did you do that?' And she has a flashback to sort of being at her wit's end," Nelson said, which then flows into the question of why she left Jason in the first place. "Cal asks Jason, 'Why did she leave?' And so, well, she didn't know she was pregnant at the time. 'Okay, but why didn't she call you?' 'Well, because I might've told her I didn't want [to be a father].' So you have to just make sure that you can understand both of their perspectives."
-The tension from the fact they had a child, and that the two of them were away from their son as you play the game, was significant enough to become a point of discussion within the studio.
-"Multiple times throughout development, we had this child, and people are like, 'Can it not be, like, theirs?'" Nelson said. "'Could it be like her little sister? Could it be– because I really feel bad having a good time in Vice City…' and the questions are valid," he continued. "But it wouldn't be powerful if not. So it was up to us to figure out how [you resolve that tension]."
-Like with Lucia's justification for leaving Tomás - revealed in a striking dream-slash-flashback later in the game, that mixes typically exaggerated Rockstar satire with genuine social commentary - this then led to a cascade of other character moments. "How about he's in a better position than he would ever be with them, and so he's with her aunt, who's way more stable, and has a loving husband and other little kids, and he's always having a good time?" Nelson said.
-He points to a conversation between Jason and Lucia in the game's first chapter as another example. "Very early on, in chapter one, they have this chat where he's like, 'Let's FaceTime - FruitFace is the thing we use - and she's like, 'No, I don't want to confuse him. He's better off until we get our shit together.' And he's like 'Okay' and she's like, 'It's not a cop-out', and he's like, 'No, no, I met my father on the other side of a glass divider, so I'm kind of trying to break that cycle.' And that's right in chapter one, and so it's a thread all the way through."
-The result, then, is that the decision to add Tomás ultimately shaped many of the key parts of Jason and Lucia's characters, from their relationships with their own parents – Jason's being in jail, and Lucia's mother too narcissistic to help – to what is, really, the entire narrative arc of the story. And rightly so; a child is a big deal, and one of many reasons why GTA 6 is able to tap into something deeper than any of the previous games in the series before.
-We've much more from our interview with Rob Nelson to come over the following days. In the meantime, he discussed why Rockstar made a form of honour system a core part of GTA 6's design (spoiler: because thinking more deeply about your in-game choices is fun). And in other Rockstar news, the studio has surprised those keeping up with its ongoing unionisation efforts by voting against formal recognition of the Rockstar Game Workers' Union.
-
-Outras manchetes: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different | Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
