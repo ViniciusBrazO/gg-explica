@@ -858,5 +858,13 @@
     "situacao": "agendado",
     "message_id": 859,
     "enviado": "2026-12-01T07:19:23.760442"
+  },
+  "2a3d6178a1": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-01_gg_explica.json",
+    "video": "radar_2026-12-01_quatro_armas_reel",
+    "impressao": "8bc1ffc2aac5",
+    "situacao": "agendado",
+    "message_id": 860,
+    "enviado": "2026-12-01T08:12:37.380495"
   }
 }
