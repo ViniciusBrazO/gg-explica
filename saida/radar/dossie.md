@@ -1,9 +1,32 @@
-# Dossiê do radar (01/12/2026)
+# Dossiê do radar (02/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
 
 ## Assunto 1
+
+### FandomWire (2026-12-01), selo sugerido rumor
+Manchete: PlayStation Officially Reveals PS Blog Game of the Year Awards 2026 Nominees - FandomWire
+Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9TeXM3dWdKRkRNX1hCRmVxbnBaZUZ2MW5DelhtMzlTYkdNX2l5ZVV5bW5iV054LW9nZzhqM19Mb2JXOUtsRmpHcGlrRkF5MzZJXy03eC1SVlZCZElSRExvRmp6TGpoNEYzeUt1ZWtyeUVUUkw3aElKWnBNMkN1dw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### FullCleared (2026-12-01), selo sugerido rumor
+Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### FullCleared (2026-12-01), selo sugerido rumor
+Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared | Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
+
+
+## Assunto 2
 
 ### blog.playstation.com (2026-11-18), selo sugerido confirmado
 Manchete: Grand Theft Auto VI launches tomorrow, November 19
@@ -101,237 +124,235 @@ Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 Outras manchetes: Grand Theft Auto VI launches tomorrow, November 19 | Grand Theft Auto VI launches tomorrow, November 19
 
 
-## Assunto 2
-
-### news.xbox.com (2026-11-23), selo sugerido confirmado
-Manchete: How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-Link: https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/
-
-Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
-Stories Untold Is Now Available For Xbox One
-Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
-Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
-Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
-An Alligator Swallowed an XBOX Series X – You Can Win It
-How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
-Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
-Select Game Pass plans include a monthly allotment of up to 15 play hours, and you can buy more cloud playtime if you need it, giving you the opportunity to experience one of the biggest games of the year on the consoles you already own. The game uses XBOX Series S graphics settings when cloud-streamed with XBOX Cloud Gaming.
-You can also access Remote Play to enjoy Grand Theft Auto VI wherever you want to play, allowing you to stream gameplay directly from your XBOX Series X|S console to devices you already own, like your mobile phone, laptops, PCs, or even a handheld gaming PC like the XBOX ROG Ally.
-Here’s how to get these features up and running (a copy of Grand Theft Auto VI from the XBOX Store is required):
-How to Start Playing Grand Theft Auto VI via the Cloud
-To start your Cloud gaming session in Grand Theft Auto VI, you can use the controllers that are connected to your console following these steps:
-From your XBOX Wireless Controller, press the XBOX button to open the guide, then search for Grand Theft Auto VI
-Select the “Manage” button and then “See in Microsoft Store”
-From the Store listing, select “Play With Cloud”
-When possible, connecting a wired Ethernet cable is the best option for gaming quality. FYI, even wireless networks with high bandwidth can occasionally have a dip in audio and video quality.
-How To Start Playing Grand Theft Auto VI via Remote Play
-Remote Play allows you to stream gameplay from your XBOX Series X|S to devices you already own, like mobile devices, PCs, and handheld gaming PCs. Here’s how to enable it:
-From your XBOX Series X|S, go to Settings -> Devices & connections -> Remote features, and then check the box to “Enable remote features”
-Optional: Select “Test remote play” from this same menu to get a sense of the quality you can expect from your connection.
-Once you’ve completed those steps above, you can move forward with Remote Play on one of your devices:
-Play from mobile device: From your browser go to play.xbox.com/remoteplay and select the console you want to connect to and select “Remote Play on This Device.”
-Play from PC or XBOX ROG Ally: Open the XBOX on PC app, click on your profile icon in the top right, go to “Accessories & remote play,” and select “Remote play” from the console to play from.
-Whether you’re streaming from the Cloud to save space or picking up right where you left off on your handheld PC, XBOX Cloud Gaming and Remote Play give you more ways to play Grand Theft Auto VI on the devices you already own. For more info, visit XBOX Cloud Gaming and Grand Theft Auto VI on the XBOX Store.
-
-### news.xbox.com (2026-11-23), selo sugerido confirmado
-Manchete: How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-Link: https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/
-
-Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
-Stories Untold Is Now Available For Xbox One
-Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
-Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
-Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
-An Alligator Swallowed an XBOX Series X – You Can Win It
-How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
-Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
-Select Game Pass plans include a monthly allotment of up to 15 play hours, and you can buy more cloud playtime if you need it, giving you the opportunity to experience one of the biggest games of the year on the consoles you already own. The game uses XBOX Series S graphics settings when cloud-streamed with XBOX Cloud Gaming.
-You can also access Remote Play to enjoy Grand Theft Auto VI wherever you want to play, allowing you to stream gameplay directly from your XBOX Series X|S console to devices you already own, like your mobile phone, laptops, PCs, or even a handheld gaming PC like the XBOX ROG Ally.
-Here’s how to get these features up and running (a copy of Grand Theft Auto VI from the XBOX Store is required):
-How to Start Playing Grand Theft Auto VI via the Cloud
-To start your Cloud gaming session in Grand Theft Auto VI, you can use the controllers that are connected to your console following these steps:
-From your XBOX Wireless Controller, press the XBOX button to open the guide, then search for Grand Theft Auto VI
-Select the “Manage” button and then “See in Microsoft Store”
-From the Store listing, select “Play With Cloud”
-When possible, connecting a wired Ethernet cable is the best option for gaming quality. FYI, even wireless networks with high bandwidth can occasionally have a dip in audio and video quality.
-How To Start Playing Grand Theft Auto VI via Remote Play
-Remote Play allows you to stream gameplay from your XBOX Series X|S to devices you already own, like mobile devices, PCs, and handheld gaming PCs. Here’s how to enable it:
-From your XBOX Series X|S, go to Settings -> Devices & connections -> Remote features, and then check the box to “Enable remote features”
-Optional: Select “Test remote play” from this same menu to get a sense of the quality you can expect from your connection.
-Once you’ve completed those steps above, you can move forward with Remote Play on one of your devices:
-Play from mobile device: From your browser go to play.xbox.com/remoteplay and select the console you want to connect to and select “Remote Play on This Device.”
-Play from PC or XBOX ROG Ally: Open the XBOX on PC app, click on your profile icon in the top right, go to “Accessories & remote play,” and select “Remote play” from the console to play from.
-Whether you’re streaming from the Cloud to save space or picking up right where you left off on your handheld PC, XBOX Cloud Gaming and Remote Play give you more ways to play Grand Theft Auto VI on the devices you already own. For more info, visit XBOX Cloud Gaming and Grand Theft Auto VI on the XBOX Store.
-
-### news.xbox.com (2026-11-23), selo sugerido confirmado
-Manchete: How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-Link: https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/
-
-Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
-Stories Untold Is Now Available For Xbox One
-Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
-Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
-Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More
-An Alligator Swallowed an XBOX Series X – You Can Win It
-How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-With XBOX Cloud Gaming and Remote Play you can enjoy your adventures throughout Leonida on the devices you already own.
-Grand Theft Auto VI supports XBOX Cloud Gaming, making it available to play even without a current-gen console. With XBOX Cloud Gaming, you can play by streaming it straight from the cloud to your XBOX One, or XBOX Series X|S if you’d like to save some hard drive space.
-Select Game Pass plans include a monthly allotment of up to 15 play hours, and you can buy more cloud playtime if you need it, giving you the opportunity to experience one of the biggest games of the year on the consoles you already own. The game uses XBOX Series S graphics settings when cloud-streamed with XBOX Cloud Gaming.
-You can also access Remote Play to enjoy Grand Theft Auto VI wherever you want to play, allowing you to stream gameplay directly from your XBOX Series X|S console to devices you already own, like your mobile phone, laptops, PCs, or even a handheld gaming PC like the XBOX ROG Ally.
-Here’s how to get these features up and running (a copy of Grand Theft Auto VI from the XBOX Store is required):
-How to Start Playing Grand Theft Auto VI via the Cloud
-To start your Cloud gaming session in Grand Theft Auto VI, you can use the controllers that are connected to your console following these steps:
-From your XBOX Wireless Controller, press the XBOX button to open the guide, then search for Grand Theft Auto VI
-Select the “Manage” button and then “See in Microsoft Store”
-From the Store listing, select “Play With Cloud”
-When possible, connecting a wired Ethernet cable is the best option for gaming quality. FYI, even wireless networks with high bandwidth can occasionally have a dip in audio and video quality.
-How To Start Playing Grand Theft Auto VI via Remote Play
-Remote Play allows you to stream gameplay from your XBOX Series X|S to devices you already own, like mobile devices, PCs, and handheld gaming PCs. Here’s how to enable it:
-From your XBOX Series X|S, go to Settings -> Devices & connections -> Remote features, and then check the box to “Enable remote features”
-Optional: Select “Test remote play” from this same menu to get a sense of the quality you can expect from your connection.
-Once you’ve completed those steps above, you can move forward with Remote Play on one of your devices:
-Play from mobile device: From your browser go to play.xbox.com/remoteplay and select the console you want to connect to and select “Remote Play on This Device.”
-Play from PC or XBOX ROG Ally: Open the XBOX on PC app, click on your profile icon in the top right, go to “Accessories & remote play,” and select “Remote play” from the console to play from.
-Whether you’re streaming from the Cloud to save space or picking up right where you left off on your handheld PC, XBOX Cloud Gaming and Remote Play give you more ways to play Grand Theft Auto VI on the devices you already own. For more info, visit XBOX Cloud Gaming and Grand Theft Auto VI on the XBOX Store.
-
-Outras manchetes: How to Play Grand Theft Auto VI in the Cloud and with Remote Play | How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-
-
 ## Assunto 3
 
-### FullCleared (2026-12-01), selo sugerido rumor
-Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+### IGN Brasil (2026-12-01), selo sugerido relato
+Manchete: Rockstar confirma que GTA 6 foi desenvolvido com atualizações futuras em mente - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaE1Tc2g1VGkwWjlwQWRWSDNTdmQtSlVlM05rSXJLUF9rZzlTVGN0Y0JGcUdSd3NFM09rZWl1SGdfTFNSdWRnOG01bGNSNFF1YlZaVFFQUVZNMHVsQVdzSUhNNG4zcUFiUWtRZXJ5eWN0U0pTN1ROQ3d5Qm1vdGpuVmtnbFk3OS1Ic05iQm5fWTFfb0Y5djNiWDlzSUFqcWIzMU5tc0dJSTMzdTZaWERrOVZZYm5fY2UyTkVQYWhkR1dudw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FullCleared (2026-12-01), selo sugerido rumor
-Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+### IGN Portugal (2026-12-01), selo sugerido relato
+Manchete: Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal
+Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWNtY3VPSnZHdTVDbkIteEFGWlBRd1YtbXpLZEhwNHNVTjRQSWFJNFN3SGFUSmZwdU9rS1RwTm5BRmF4QUJfT2hZLUlqelZNREo0QktFWmRFOThZNUVGY19LTHNOaVd1c2MybHVTeTljVkNQYl9td2Y1a2lTMEpackFGeV9Lb0hLU1JVcDg3eVB4bnhrZWN6OGpZTzFSbERIVEJ5VmJRLTNSWU5MWXBYQWZMbXlnX0xhOHJtRlpXcnJKdw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FullCleared (2026-12-01), selo sugerido rumor
-Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+### IGN Portugal (2026-12-01), selo sugerido relato
+Manchete: Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal
+Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWNtY3VPSnZHdTVDbkIteEFGWlBRd1YtbXpLZEhwNHNVTjRQSWFJNFN3SGFUSmZwdU9rS1RwTm5BRmF4QUJfT2hZLUlqelZNREo0QktFWmRFOThZNUVGY19LTHNOaVd1c2MybHVTeTljVkNQYl9td2Y1a2lTMEpackFGeV9Lb0hLU1JVcDg3eVB4bnhrZWN6OGpZTzFSbERIVEJ5VmJRLTNSWU5MWXBYQWZMbXlnX0xhOHJtRlpXcnJKdw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: TOMB RAIDER TITLES NOMINATED IN PLAYSTATION BLOG GAME OF THE YEAR AWARDS 2026 - TombRaiderChronicles | TOMB RAIDER TITLES NOMINATED IN PLAYSTATION BLOG GAME OF THE YEAR AWARDS 2026 - TombRaiderChronicles
+Outras manchetes: Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal | Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal
 
 
 ## Assunto 4
 
-### GamerBraves (2026-12-01), selo sugerido rumor
-Manchete: Grand Theft Auto VI Soundtrack Hits Number 1 on the Billboard 200, a First for a Video Game Album - GamerBraves
-Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHl6NFVJVHY2X1lzVlQ0c2pyOHFCQWU5cnhIVjFNSTBrVmtfS0ZxTWJmLXFOUDRoanN1YzNqMTBTRV9PQ3Azbk1JaEFDNHZyVEhURjBRYjdzb0JaODdkUXJVZDN5NEFlVjVvUHNxWnJpUUVkLWFPU3AxTVNkbUJiOGxaNjFLNEJqdE1EUGN0RkoyaG5EMEVfM0dhZ0tUdnB1cEVCbzBHU3hGeEJnbmEtS0d2d3BadmVQR2pWOGFqLVVKUnM?oc=5
+### Riviera Radio (2026-12-02), selo sugerido rumor
+Manchete: Grand Theft Auto VI makes history as first video game soundtrack to top the Billboard 200 - Riviera Radio
+Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxQekJObmhUdGFqOWF0WmJiTXRzWTVTekgwaERLRGNaMGdjeG5JOWdFRzdaVUlyajZMOWp1OEZaaDBxdnlkWU5NRWFrOWJDTjdVR0Y1LVcxaUVETzhQUkRxWElwa3JMZFVNa2U0TTRoNkhyR3hIQVVHbGo4bVM1cUhWMWtVaUh1aXJSdFJuTTNTX2hjVWFfNTJSYTZKam12QUd1a2d2UWRmRmlFdXJyRThYWjNrUVpveUZkdVdxbHR3dk5nNzkyQUE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Africa (2026-12-01), selo sugerido relato
-Manchete: GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1 - IGN Africa
-Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaFFBMXUyRVhUaFExajl3VnhVT1h1M2tCdjdsZHR2TE1xbmtNRXA0ZkN1eFV0c2pGdV9mNG5YZ3dnd3Y5SjBkRkJXRWpiQzdBWFQ4U2Nlc2l3RmdGdFBQYnNtNnJkR0otb1NUaGRzbkxVRXZTSzVZVDgyMlE2Yzk0Mmw0cndsWE5LczQxVUpDMW9adWNWYTU2bXRRWmNTRWt4SU1fRUdBblBNSVlyMHJ3RzJZTGtJYTdwRE9xTk8zRDk4UHpmWDJIOQ?oc=5
+### NewsOne (2026-12-01), selo sugerido rumor
+Manchete: GTA VI Becomes First Video Game Soundtrack To Top Billboard 200 - NewsOne
+Link: https://news.google.com/rss/articles/CBMibEFVX3lxTFA3LXlEMWFZeGU3dzZwR3JJeEZvU1pvUkc5OERuMzkwR0dzaFRvNk9qSWdwZTI1cU1LZ3hmLUJzMnp4eUVGSl9VQnBoTDlhNGRCTHFvNlIxZjYzak8tTE81Q3JHYjd2Z0lFWU44cw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Africa (2026-12-01), selo sugerido relato
-Manchete: GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1 - IGN Africa
-Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaFFBMXUyRVhUaFExajl3VnhVT1h1M2tCdjdsZHR2TE1xbmtNRXA0ZkN1eFV0c2pGdV9mNG5YZ3dnd3Y5SjBkRkJXRWpiQzdBWFQ4U2Nlc2l3RmdGdFBQYnNtNnJkR0otb1NUaGRzbkxVRXZTSzVZVDgyMlE2Yzk0Mmw0cndsWE5LczQxVUpDMW9adWNWYTU2bXRRWmNTRWt4SU1fRUdBblBNSVlyMHJ3RzJZTGtJYTdwRE9xTk8zRDk4UHpmWDJIOQ?oc=5
+### NewsOne (2026-12-01), selo sugerido rumor
+Manchete: GTA VI Becomes First Video Game Soundtrack To Top Billboard 200 - NewsOne
+Link: https://news.google.com/rss/articles/CBMibEFVX3lxTFA3LXlEMWFZeGU3dzZwR3JJeEZvU1pvUkc5OERuMzkwR0dzaFRvNk9qSWdwZTI1cU1LZ3hmLUJzMnp4eUVGSl9VQnBoTDlhNGRCTHFvNlIxZjYzak8tTE81Q3JHYjd2Z0lFWU44cw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart - PC Gamer | Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart - PC Gamer
+Outras manchetes: How Did the 'Grand Theft Auto VI' Soundtrack Top the Billboard 200? - Billboard | Grand Theft Auto VI Soundtrack Makes History With No. 1 Billboard Debut - Indiana 105
 
 
 ## Assunto 5
 
-### IGN Southeast Asia (2026-12-01), selo sugerido relato
-Manchete: IGN Awards 2026: The Nominees - IGN Southeast Asia
-Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2NaZURYVllLY1F3djN5YmZxWWsyeXZxUlpuTDRDdXVidWdhQm1vb2MzVlhwZWg4UzZxSS1jQTJIYjlsZFAxQ2Q4aTJNcTlTX1RLSGREQ0ViUW1WLV9LdTZYTmZQSWdOR193YVFoc2xWQXlQUnVfSzlSUjBCVUhWM0pvTmVMbTZidFNKYjNRWkxTb2s?oc=5
+### Forbes (2026-12-02), selo sugerido rumor
+Manchete: GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes
+Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeFZZY1JvQjF2YS00WmU4ZXUybmFmY2R3bFUzWUVxdnF2aGhCYURaazUySmpaSVNpbTFrWmMtRDF6eVdnYjhncWpLeXhJb3haYmFrYW9KTjhuXzZHTG1fZk05TGhCeC0zd0ZUYTlFTGFiR2UyZmxxWHdDbEFzbDRBcjZuSXZqeHFhSlliWVV2dWV6Z0ljS1lBRV80anZsSTlFMFoxRzgyRVV4cFFuQjFPN2ptU3Jvd2pQU09oTU5aTDh6Q3FFWDFEc2p5Q2RRVHZiSnVQX2dIM1BZcnRzVDJNUUh0OGhhcFNUX1hreWk2Yw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### EGW.News (2026-12-01), selo sugerido rumor
-Manchete: PS Blog Game of the Year Awards 2026: All Nominees Revealed - EGW.News
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWFXbjdobVh1TE9DdVZmeVFBZUVXRk1obmNENkJkNWZXaTdtYWllUzQtQVBEN1NXRm9PamJseEU3TlF1WnhvM1lMNXhZNEZCWmd6QVF3S2d0NklfdHJ4cGkyYmJuc0FLZHA3dlI5X3ByV083RjZwNFNuS2tZVHBmLVRpUVJnYlhZU0lmbEFmRFZqc0JFTloydkxkOA?oc=5
+### IGN (2026-11-30), selo sugerido relato
+Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFBpcWlNRkdnZjFERUZaRjlkbm5UZ1pzUkdFeTJ4QzhhbWdnTDJUMDB5MkJBZWViaU9Jd0g5SDBpNjNEcEJuQUVEb3lVYm5SdUhrRC0yaXBZYzB5MjlnUkIwNGhMZHNYU2pUOWYtMnB6RUdGZ0x4R09MMzdn?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### EGW.News (2026-12-01), selo sugerido rumor
-Manchete: PS Blog Game of the Year Awards 2026: All Nominees Revealed - EGW.News
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWFXbjdobVh1TE9DdVZmeVFBZUVXRk1obmNENkJkNWZXaTdtYWllUzQtQVBEN1NXRm9PamJseEU3TlF1WnhvM1lMNXhZNEZCWmd6QVF3S2d0NklfdHJ4cGkyYmJuc0FLZHA3dlI5X3ByV083RjZwNFNuS2tZVHBmLVRpUVJnYlhZU0lmbEFmRFZqc0JFTloydkxkOA?oc=5
+### IGN (2026-11-30), selo sugerido relato
+Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFBpcWlNRkdnZjFERUZaRjlkbm5UZ1pzUkdFeTJ4QzhhbWdnTDJUMDB5MkJBZWViaU9Jd0g5SDBpNjNEcEJuQUVEb3lVYm5SdUhrRC0yaXBZYzB5MjlnUkIwNGhMZHNYU2pUOWYtMnB6RUdGZ0x4R09MMzdn?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: PS Blog Game of the Year Awards 2026: All Nominees Revealed - EGW.News | The Game Awards 2026: Nominees for Players' Voice Category Revealed - EGW.News
+Outras manchetes: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN | GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
 
 
 ## Assunto 6
 
-### IGN Southeast Asia (2026-11-30), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtaem9RdUVZcUUwRDdjeUZfY1VqUGlRQi1vYkpfdk9GZUxqZFBVLVJuVVdrbWNzNkhSaXdyQl82aEg4Tl8yeXVyRG92eW5pemdHdG5aZVNjenA0SGRKOHpVS3hrckZ5NDBZRmJwZ2tTT0ZwbEJTNE1MNXFDdmdoWmtyR1JmbWZ0cXhXbG9RSHFOT0VpVXVhQndnRl8wb2JQOWl3STlOY1prNm9B?oc=5
+### eurogamer.net (2026-11-27), selo sugerido relato
+Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
+Link: https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
 
-(só a manchete: a matéria não abriu)
+Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
+"Multiple times throughout development, people were like, 'Can it not be...'"
+If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch.
+It's somewhat miraculous they did, given the many leaks the studio has suffered until now. And while, frankly, the embargo restrictions around discussing it in our GTA 6 review made a deeper analysis of Jason and Lucia's story more than a little awkward, I'm also mostly glad it remained a surprise. It's one of the great twists delivered in a game of this kind.
+Speaking to Eurogamer in an interview shortly before GTA 6 was released, Rockstar Games' head of development Rob Nelson discussed the secret and, notably, the fact the team also discussed going another way entirely.
+Spoilers for GTA 6's opening half hour - and further backstory around that moment from later in the game - below.
+The big twist of course is that Jason and Lucia have a young child, Tomás, who we see Lucia abandoning in order to rob a store at gunpoint during the game's prologue.
+It's an astonishing moment, both in the complexity it immediately lends Lucia, who is at once painted in a more negative light as a result, and in the stakes it affords her and Jason. This is the first time GTA's protagonists have genuine, human stakes that underpin their actions during the game's story, and at the same time Rockstar, in doing so, opens a route for itself to offering a far more nuanced take on modern crime.
+But it was also something of a risk – and a hotly debated one, as Nelson told me during our conversation – as giving the game's protagonists that kind of narrative weight ran somewhat counter to the crime movie, straight-to-the-action thrills of previous GTAs.
+"I'm so grateful that we managed to keep that under wraps," Nelson said. The subversion of expectations was intentional. "You feel like you maybe know these characters, or what the game or the story is going to be about, and then in the first 10, 15 minutes, it takes on a completely different context."It was an idea that came about organically. "But the idea of the character wanting something that maybe is at odds with what you thought you wanted as a player coming in, which is amassing as much material wealth as possible, and as many cars, and as many things," he said, was something Rockstar found particularly compelling.
+The next point of the studio's focus then became the justification for Lucia's decision, Nelson explained. "The story was always, broadly, going to go through some of the major beats that it did," once Rockstar decided on the key points of the protagonists being a couple and them having a child. "But the details of the relationship, the narrative details of it, we dialled in a lot - because we're doing a lot there. She's leaving a kid early on – that's not a very sympathetic move to make."
+That led to the decision to show, later in the story, more about why Lucia opted to leave Tomás in that moment. "Many chapters later, where [Jason] is like: 'What? Why did you do that?' And she has a flashback to sort of being at her wit's end," Nelson said, which then flows into the question of why she left Jason in the first place. "Cal asks Jason, 'Why did she leave?' And so, well, she didn't know she was pregnant at the time. 'Okay, but why didn't she call you?' 'Well, because I might've told her I didn't want [to be a father].' So you have to just make sure that you can understand both of their perspectives."
+The tension from the fact they had a child, and that the two of them were away from their son as you play the game, was significant enough to become a point of discussion within the studio.
+"Multiple times throughout development, we had this child, and people are like, 'Can it not be, like, theirs?'" Nelson said. "'Could it be like her little sister? Could it be– because I really feel bad having a good time in Vice City…' and the questions are valid," he continued. "But it wouldn't be powerful if not. So it was up to us to figure out how [you resolve that tension]."
+Like with Lucia's justification for leaving Tomás - revealed in a striking dream-slash-flashback later in the game, that mixes typically exaggerated Rockstar satire with genuine social commentary - this then led to a cascade of other character moments. "How about he's in a better position than he would ever be with them, and so he's with her aunt, who's way more stable, and has a loving husband and other little kids, and he's always having a good time?" Nelson said.
+He points to a conversation between Jason and Lucia in the game's first chapter as another example. "Very early on, in chapter one, they have this chat where he's like, 'Let's FaceTime - FruitFace is the thing we use - and she's like, 'No, I don't want to confuse him. He's better off until we get our shit together.' And he's like 'Okay' and she's like, 'It's not a cop-out', and he's like, 'No, no, I met my father on the other side of a glass divider, so I'm kind of trying to break that cycle.' And that's right in chapter one, and so it's a thread all the way through."
+The result, then, is that the decision to add Tomás ultimately shaped many of the key parts of Jason and Lucia's characters, from their relationships with their own parents – Jason's being in jail, and Lucia's mother too narcissistic to help – to what is, really, the entire narrative arc of the story. And rightly so; a child is a big deal, and one of many reasons why GTA 6 is able to tap into something deeper than any of the previous games in the series before.
+We've much more from our interview with Rob Nelson to come over the following days. In the meantime, he discussed why Rockstar made a form of honour system a core part of GTA 6's design (spoiler: because thinking more deeply about your in-game choices is fun). And in other Rockstar news, the studio has surprised those keeping up with its ongoing unionisation efforts by voting against formal recognition of the Rockstar Game Workers' Union.
 
-### IGN Southeast Asia (2026-11-30), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtaem9RdUVZcUUwRDdjeUZfY1VqUGlRQi1vYkpfdk9GZUxqZFBVLVJuVVdrbWNzNkhSaXdyQl82aEg4Tl8yeXVyRG92eW5pemdHdG5aZVNjenA0SGRKOHpVS3hrckZ5NDBZRmJwZ2tTT0ZwbEJTNE1MNXFDdmdoWmtyR1JmbWZ0cXhXbG9RSHFOT0VpVXVhQndnRl8wb2JQOWl3STlOY1prNm9B?oc=5
+### eurogamer.net (2026-11-27), selo sugerido relato
+Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
+Link: https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
 
-(só a manchete: a matéria não abriu)
+Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
+"Multiple times throughout development, people were like, 'Can it not be...'"
+If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch.
+It's somewhat miraculous they did, given the many leaks the studio has suffered until now. And while, frankly, the embargo restrictions around discussing it in our GTA 6 review made a deeper analysis of Jason and Lucia's story more than a little awkward, I'm also mostly glad it remained a surprise. It's one of the great twists delivered in a game of this kind.
+Speaking to Eurogamer in an interview shortly before GTA 6 was released, Rockstar Games' head of development Rob Nelson discussed the secret and, notably, the fact the team also discussed going another way entirely.
+Spoilers for GTA 6's opening half hour - and further backstory around that moment from later in the game - below.
+The big twist of course is that Jason and Lucia have a young child, Tomás, who we see Lucia abandoning in order to rob a store at gunpoint during the game's prologue.
+It's an astonishing moment, both in the complexity it immediately lends Lucia, who is at once painted in a more negative light as a result, and in the stakes it affords her and Jason. This is the first time GTA's protagonists have genuine, human stakes that underpin their actions during the game's story, and at the same time Rockstar, in doing so, opens a route for itself to offering a far more nuanced take on modern crime.
+But it was also something of a risk – and a hotly debated one, as Nelson told me during our conversation – as giving the game's protagonists that kind of narrative weight ran somewhat counter to the crime movie, straight-to-the-action thrills of previous GTAs.
+"I'm so grateful that we managed to keep that under wraps," Nelson said. The subversion of expectations was intentional. "You feel like you maybe know these characters, or what the game or the story is going to be about, and then in the first 10, 15 minutes, it takes on a completely different context."It was an idea that came about organically. "But the idea of the character wanting something that maybe is at odds with what you thought you wanted as a player coming in, which is amassing as much material wealth as possible, and as many cars, and as many things," he said, was something Rockstar found particularly compelling.
+The next point of the studio's focus then became the justification for Lucia's decision, Nelson explained. "The story was always, broadly, going to go through some of the major beats that it did," once Rockstar decided on the key points of the protagonists being a couple and them having a child. "But the details of the relationship, the narrative details of it, we dialled in a lot - because we're doing a lot there. She's leaving a kid early on – that's not a very sympathetic move to make."
+That led to the decision to show, later in the story, more about why Lucia opted to leave Tomás in that moment. "Many chapters later, where [Jason] is like: 'What? Why did you do that?' And she has a flashback to sort of being at her wit's end," Nelson said, which then flows into the question of why she left Jason in the first place. "Cal asks Jason, 'Why did she leave?' And so, well, she didn't know she was pregnant at the time. 'Okay, but why didn't she call you?' 'Well, because I might've told her I didn't want [to be a father].' So you have to just make sure that you can understand both of their perspectives."
+The tension from the fact they had a child, and that the two of them were away from their son as you play the game, was significant enough to become a point of discussion within the studio.
+"Multiple times throughout development, we had this child, and people are like, 'Can it not be, like, theirs?'" Nelson said. "'Could it be like her little sister? Could it be– because I really feel bad having a good time in Vice City…' and the questions are valid," he continued. "But it wouldn't be powerful if not. So it was up to us to figure out how [you resolve that tension]."
+Like with Lucia's justification for leaving Tomás - revealed in a striking dream-slash-flashback later in the game, that mixes typically exaggerated Rockstar satire with genuine social commentary - this then led to a cascade of other character moments. "How about he's in a better position than he would ever be with them, and so he's with her aunt, who's way more stable, and has a loving husband and other little kids, and he's always having a good time?" Nelson said.
+He points to a conversation between Jason and Lucia in the game's first chapter as another example. "Very early on, in chapter one, they have this chat where he's like, 'Let's FaceTime - FruitFace is the thing we use - and she's like, 'No, I don't want to confuse him. He's better off until we get our shit together.' And he's like 'Okay' and she's like, 'It's not a cop-out', and he's like, 'No, no, I met my father on the other side of a glass divider, so I'm kind of trying to break that cycle.' And that's right in chapter one, and so it's a thread all the way through."
+The result, then, is that the decision to add Tomás ultimately shaped many of the key parts of Jason and Lucia's characters, from their relationships with their own parents – Jason's being in jail, and Lucia's mother too narcissistic to help – to what is, really, the entire narrative arc of the story. And rightly so; a child is a big deal, and one of many reasons why GTA 6 is able to tap into something deeper than any of the previous games in the series before.
+We've much more from our interview with Rob Nelson to come over the following days. In the meantime, he discussed why Rockstar made a form of honour system a core part of GTA 6's design (spoiler: because thinking more deeply about your in-game choices is fun). And in other Rockstar news, the studio has surprised those keeping up with its ongoing unionisation efforts by voting against formal recognition of the Rockstar Game Workers' Union.
 
-### IGN Southeast Asia (2026-11-30), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtaem9RdUVZcUUwRDdjeUZfY1VqUGlRQi1vYkpfdk9GZUxqZFBVLVJuVVdrbWNzNkhSaXdyQl82aEg4Tl8yeXVyRG92eW5pemdHdG5aZVNjenA0SGRKOHpVS3hrckZ5NDBZRmJwZ2tTT0ZwbEJTNE1MNXFDdmdoWmtyR1JmbWZ0cXhXbG9RSHFOT0VpVXVhQndnRl8wb2JQOWl3STlOY1prNm9B?oc=5
+### eurogamer.net (2026-11-27), selo sugerido relato
+Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
+Link: https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
 
-(só a manchete: a matéria não abriu)
+Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
+"Multiple times throughout development, people were like, 'Can it not be...'"
+If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch.
+It's somewhat miraculous they did, given the many leaks the studio has suffered until now. And while, frankly, the embargo restrictions around discussing it in our GTA 6 review made a deeper analysis of Jason and Lucia's story more than a little awkward, I'm also mostly glad it remained a surprise. It's one of the great twists delivered in a game of this kind.
+Speaking to Eurogamer in an interview shortly before GTA 6 was released, Rockstar Games' head of development Rob Nelson discussed the secret and, notably, the fact the team also discussed going another way entirely.
+Spoilers for GTA 6's opening half hour - and further backstory around that moment from later in the game - below.
+The big twist of course is that Jason and Lucia have a young child, Tomás, who we see Lucia abandoning in order to rob a store at gunpoint during the game's prologue.
+It's an astonishing moment, both in the complexity it immediately lends Lucia, who is at once painted in a more negative light as a result, and in the stakes it affords her and Jason. This is the first time GTA's protagonists have genuine, human stakes that underpin their actions during the game's story, and at the same time Rockstar, in doing so, opens a route for itself to offering a far more nuanced take on modern crime.
+But it was also something of a risk – and a hotly debated one, as Nelson told me during our conversation – as giving the game's protagonists that kind of narrative weight ran somewhat counter to the crime movie, straight-to-the-action thrills of previous GTAs.
+"I'm so grateful that we managed to keep that under wraps," Nelson said. The subversion of expectations was intentional. "You feel like you maybe know these characters, or what the game or the story is going to be about, and then in the first 10, 15 minutes, it takes on a completely different context."It was an idea that came about organically. "But the idea of the character wanting something that maybe is at odds with what you thought you wanted as a player coming in, which is amassing as much material wealth as possible, and as many cars, and as many things," he said, was something Rockstar found particularly compelling.
+The next point of the studio's focus then became the justification for Lucia's decision, Nelson explained. "The story was always, broadly, going to go through some of the major beats that it did," once Rockstar decided on the key points of the protagonists being a couple and them having a child. "But the details of the relationship, the narrative details of it, we dialled in a lot - because we're doing a lot there. She's leaving a kid early on – that's not a very sympathetic move to make."
+That led to the decision to show, later in the story, more about why Lucia opted to leave Tomás in that moment. "Many chapters later, where [Jason] is like: 'What? Why did you do that?' And she has a flashback to sort of being at her wit's end," Nelson said, which then flows into the question of why she left Jason in the first place. "Cal asks Jason, 'Why did she leave?' And so, well, she didn't know she was pregnant at the time. 'Okay, but why didn't she call you?' 'Well, because I might've told her I didn't want [to be a father].' So you have to just make sure that you can understand both of their perspectives."
+The tension from the fact they had a child, and that the two of them were away from their son as you play the game, was significant enough to become a point of discussion within the studio.
+"Multiple times throughout development, we had this child, and people are like, 'Can it not be, like, theirs?'" Nelson said. "'Could it be like her little sister? Could it be– because I really feel bad having a good time in Vice City…' and the questions are valid," he continued. "But it wouldn't be powerful if not. So it was up to us to figure out how [you resolve that tension]."
+Like with Lucia's justification for leaving Tomás - revealed in a striking dream-slash-flashback later in the game, that mixes typically exaggerated Rockstar satire with genuine social commentary - this then led to a cascade of other character moments. "How about he's in a better position than he would ever be with them, and so he's with her aunt, who's way more stable, and has a loving husband and other little kids, and he's always having a good time?" Nelson said.
+He points to a conversation between Jason and Lucia in the game's first chapter as another example. "Very early on, in chapter one, they have this chat where he's like, 'Let's FaceTime - FruitFace is the thing we use - and she's like, 'No, I don't want to confuse him. He's better off until we get our shit together.' And he's like 'Okay' and she's like, 'It's not a cop-out', and he's like, 'No, no, I met my father on the other side of a glass divider, so I'm kind of trying to break that cycle.' And that's right in chapter one, and so it's a thread all the way through."
+The result, then, is that the decision to add Tomás ultimately shaped many of the key parts of Jason and Lucia's characters, from their relationships with their own parents – Jason's being in jail, and Lucia's mother too narcissistic to help – to what is, really, the entire narrative arc of the story. And rightly so; a child is a big deal, and one of many reasons why GTA 6 is able to tap into something deeper than any of the previous games in the series before.
+We've much more from our interview with Rob Nelson to come over the following days. In the meantime, he discussed why Rockstar made a form of honour system a core part of GTA 6's design (spoiler: because thinking more deeply about your in-game choices is fun). And in other Rockstar news, the studio has surprised those keeping up with its ongoing unionisation efforts by voting against formal recognition of the Rockstar Game Workers' Union.
 
-Outras manchetes: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia | GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
+Outras manchetes: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different | Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
 
 
 ## Assunto 7
 
-### eGamers.io (2026-12-01), selo sugerido rumor
-Manchete: GTA 6’s ‘Terminator’ NPC: How Players Are Finding the Stranger Bullets Can’t Stop - eGamers.io
-Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlJtMjc0eEkwVVotcERudVY1WDJPM3pBU0M0S1lmNnFydmg0N3hyX3ZGdjY3Ymh2U0JOLWg2cTIwWU01a041WXlTZ2xuY2VNQm1hV2k5QUZxYjVSTGRiS1lWdE94QVA0RUZZb29NRlFmUktQNWpNVnkyc1ZkNWN0aFFuX0dJeFducm9JMEwxOWpEOGtYZXdydWIxNmo?oc=5
+### eurogamer.net (2026-11-25), selo sugerido relato
+Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
+Link: https://www.eurogamer.net/grand-theft-auto-6-gen-ai-chatbots-work-faster-prompts
 
-(só a manchete: a matéria não abriu)
+GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
+Things continue to get messy in the community of players working on getting Grand Theft Auto 6 working on PC. The previous frontrunner, Project Leonida, got their Discord server and GitHub repository taken down by Rockstar, but others have seemingly stepped in to finish the job.
+The most up-to-date build of GTA 6 was allegedly leaked earlier this week by notorious leaker CyberLeek. This is a supposedly near-final build of the game's Xbox version, and it's seemingly being used as the basis for the recent work to port the game to PC.
+Unsurprisingly, most of these communities of modders rely almost exclusively on generative-AI tools like Claude and Antigravity to decompile and recompile the console version of GTA 6. That has always been the case, but the CyberLeek build only invited even more to ask AI chatbots to make the PC port for them.
+X user chasm has been following developments in the GTA 6 decompile and recompile communities, and recently shared some of the prompts the so-called vibe-coders are using - a few of whom livestreamed the process.
+"Make no mistakes," one modder prompted the AI chatbot. "Keep finding more stuff and working and pushing," another eloquently asked. "Work faster," asked another. "There has to be a faster way to iterate than this," they continued.
+Rockstar, which successfully managed to DMCA take down Project Leonida - including all of its 3,006 forks on lead author NotRexed's GitHub - is seemingly also going after people online discussing the community's progress. The X user in question later revealed they may no longer be able to share these updates, as their posts have also been removed "in response to a report by the copyright owner".
+As for how far some of the remaining communities have managed to get, this video allegedly shows the game running on PC. This goes beyond the boot-up screen, which modders were able to reach within hours of CyberLeek's build alleged leaking.
+The footage runs at sub-5fps, but the visuals look to have rendered normally. Assuming Rockstar doesn't also shut down the modders who remain active, we may see another progress update.
+If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 walkthrough offers comprehensive guides on relationship mechanics, how the new Criminal Profile system works, a list of all safe codes and more.
 
-### eGamers.io (2026-12-01), selo sugerido rumor
-Manchete: GTA 6’s ‘Terminator’ NPC: How Players Are Finding the Stranger Bullets Can’t Stop - eGamers.io
-Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlJtMjc0eEkwVVotcERudVY1WDJPM3pBU0M0S1lmNnFydmg0N3hyX3ZGdjY3Ymh2U0JOLWg2cTIwWU01a041WXlTZ2xuY2VNQm1hV2k5QUZxYjVSTGRiS1lWdE94QVA0RUZZb29NRlFmUktQNWpNVnkyc1ZkNWN0aFFuX0dJeFducm9JMEwxOWpEOGtYZXdydWIxNmo?oc=5
+### eurogamer.net (2026-11-25), selo sugerido relato
+Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
+Link: https://www.eurogamer.net/grand-theft-auto-6-gen-ai-chatbots-work-faster-prompts
 
-(só a manchete: a matéria não abriu)
+GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
+Things continue to get messy in the community of players working on getting Grand Theft Auto 6 working on PC. The previous frontrunner, Project Leonida, got their Discord server and GitHub repository taken down by Rockstar, but others have seemingly stepped in to finish the job.
+The most up-to-date build of GTA 6 was allegedly leaked earlier this week by notorious leaker CyberLeek. This is a supposedly near-final build of the game's Xbox version, and it's seemingly being used as the basis for the recent work to port the game to PC.
+Unsurprisingly, most of these communities of modders rely almost exclusively on generative-AI tools like Claude and Antigravity to decompile and recompile the console version of GTA 6. That has always been the case, but the CyberLeek build only invited even more to ask AI chatbots to make the PC port for them.
+X user chasm has been following developments in the GTA 6 decompile and recompile communities, and recently shared some of the prompts the so-called vibe-coders are using - a few of whom livestreamed the process.
+"Make no mistakes," one modder prompted the AI chatbot. "Keep finding more stuff and working and pushing," another eloquently asked. "Work faster," asked another. "There has to be a faster way to iterate than this," they continued.
+Rockstar, which successfully managed to DMCA take down Project Leonida - including all of its 3,006 forks on lead author NotRexed's GitHub - is seemingly also going after people online discussing the community's progress. The X user in question later revealed they may no longer be able to share these updates, as their posts have also been removed "in response to a report by the copyright owner".
+As for how far some of the remaining communities have managed to get, this video allegedly shows the game running on PC. This goes beyond the boot-up screen, which modders were able to reach within hours of CyberLeek's build alleged leaking.
+The footage runs at sub-5fps, but the visuals look to have rendered normally. Assuming Rockstar doesn't also shut down the modders who remain active, we may see another progress update.
+If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 walkthrough offers comprehensive guides on relationship mechanics, how the new Criminal Profile system works, a list of all safe codes and more.
 
-### eGamers.io (2026-12-01), selo sugerido rumor
-Manchete: GTA 6’s ‘Terminator’ NPC: How Players Are Finding the Stranger Bullets Can’t Stop - eGamers.io
-Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlJtMjc0eEkwVVotcERudVY1WDJPM3pBU0M0S1lmNnFydmg0N3hyX3ZGdjY3Ymh2U0JOLWg2cTIwWU01a041WXlTZ2xuY2VNQm1hV2k5QUZxYjVSTGRiS1lWdE94QVA0RUZZb29NRlFmUktQNWpNVnkyc1ZkNWN0aFFuX0dJeFducm9JMEwxOWpEOGtYZXdydWIxNmo?oc=5
+### eurogamer.net (2026-11-25), selo sugerido relato
+Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
+Link: https://www.eurogamer.net/grand-theft-auto-6-gen-ai-chatbots-work-faster-prompts
 
-(só a manchete: a matéria não abriu)
+GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
+Things continue to get messy in the community of players working on getting Grand Theft Auto 6 working on PC. The previous frontrunner, Project Leonida, got their Discord server and GitHub repository taken down by Rockstar, but others have seemingly stepped in to finish the job.
+The most up-to-date build of GTA 6 was allegedly leaked earlier this week by notorious leaker CyberLeek. This is a supposedly near-final build of the game's Xbox version, and it's seemingly being used as the basis for the recent work to port the game to PC.
+Unsurprisingly, most of these communities of modders rely almost exclusively on generative-AI tools like Claude and Antigravity to decompile and recompile the console version of GTA 6. That has always been the case, but the CyberLeek build only invited even more to ask AI chatbots to make the PC port for them.
+X user chasm has been following developments in the GTA 6 decompile and recompile communities, and recently shared some of the prompts the so-called vibe-coders are using - a few of whom livestreamed the process.
+"Make no mistakes," one modder prompted the AI chatbot. "Keep finding more stuff and working and pushing," another eloquently asked. "Work faster," asked another. "There has to be a faster way to iterate than this," they continued.
+Rockstar, which successfully managed to DMCA take down Project Leonida - including all of its 3,006 forks on lead author NotRexed's GitHub - is seemingly also going after people online discussing the community's progress. The X user in question later revealed they may no longer be able to share these updates, as their posts have also been removed "in response to a report by the copyright owner".
+As for how far some of the remaining communities have managed to get, this video allegedly shows the game running on PC. This goes beyond the boot-up screen, which modders were able to reach within hours of CyberLeek's build alleged leaking.
+The footage runs at sub-5fps, but the visuals look to have rendered normally. Assuming Rockstar doesn't also shut down the modders who remain active, we may see another progress update.
+If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 walkthrough offers comprehensive guides on relationship mechanics, how the new Criminal Profile system works, a list of all safe codes and more.
 
-Outras manchetes: GTA 6 Players Work Out How to Find the 'Unkillable' Terminator NPC - IGN Africa | GTA 6 Players Work Out How to Find the 'Unkillable' Terminator NPC - IGN Africa
+Outras manchetes: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC | GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
 
 
 ## Assunto 8
 
-### BigGo Finance (2026-11-30), selo sugerido rumor
-Manchete: Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance
-Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWWEyN1VSajhwVmQ0WGhiMDRJU00yVFRfS1pHTHRfcUNydkg1RWN6WHJMSkUxdldJU2VPaUlhejlOWkJsRjBFSWFxdG1TNS00QmFLdVZLMk9UcTlZV0s4SkxsVUlELW5vdEQ2MTJpWDNVdnNhUkE?oc=5
+### eurogamer.net (2026-11-24), selo sugerido relato
+Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
+Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
 
-(só a manchete: a matéria não abriu)
+Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
+For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
+These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
+Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
+Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
+Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
+If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
 
-### BigGo Finance (2026-11-30), selo sugerido rumor
-Manchete: Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance
-Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWWEyN1VSajhwVmQ0WGhiMDRJU00yVFRfS1pHTHRfcUNydkg1RWN6WHJMSkUxdldJU2VPaUlhejlOWkJsRjBFSWFxdG1TNS00QmFLdVZLMk9UcTlZV0s4SkxsVUlELW5vdEQ2MTJpWDNVdnNhUkE?oc=5
+### eurogamer.net (2026-11-24), selo sugerido relato
+Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
+Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
 
-(só a manchete: a matéria não abriu)
+Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
+For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
+These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
+Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
+Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
+Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
+If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
 
-### BigGo Finance (2026-11-30), selo sugerido rumor
-Manchete: Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance
-Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWWEyN1VSajhwVmQ0WGhiMDRJU00yVFRfS1pHTHRfcUNydkg1RWN6WHJMSkUxdldJU2VPaUlhejlOWkJsRjBFSWFxdG1TNS00QmFLdVZLMk9UcTlZV0s4SkxsVUlELW5vdEQ2MTJpWDNVdnNhUkE?oc=5
+### eurogamer.net (2026-11-24), selo sugerido relato
+Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
+Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
 
-(só a manchete: a matéria não abriu)
+Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
+For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
+These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
+Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
+Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
+Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
+If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
 
-Outras manchetes: Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance | Red Dead Redemption 2 Hits Record 105,000 Steam Players as PC Gamers Wait on GTA 6 - BigGo Finance
+Outras manchetes: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more | Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more

@@ -866,5 +866,29 @@
     "situacao": "agendado",
     "message_id": 860,
     "enviado": "2026-12-01T08:12:37.380495"
+  },
+  "29f1d95eab": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-02_gg_explica.json",
+    "video": "radar_2026-12-02_policia_perfil_reel",
+    "impressao": "1a5ec9f0a0e0",
+    "situacao": "agendado",
+    "message_id": 875,
+    "enviado": "2026-12-02T07:15:35.539878"
+  },
+  "516c17a880": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-02_gg_explica.json",
+    "video": "radar_2026-12-02_patch_117_reel",
+    "impressao": "1574b4618b95",
+    "situacao": "agendado",
+    "message_id": 876,
+    "enviado": "2026-12-02T07:18:11.105236"
+  },
+  "789c262580": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-02_gg_explica.json",
+    "video": "radar_2026-12-02_dinheiro_banco_reel",
+    "impressao": "77069757a7f9",
+    "situacao": "agendado",
+    "message_id": 877,
+    "enviado": "2026-12-02T07:20:32.037376"
   }
 }
