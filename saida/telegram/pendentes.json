@@ -890,5 +890,13 @@
     "situacao": "agendado",
     "message_id": 877,
     "enviado": "2026-12-02T07:20:32.037376"
+  },
+  "ffae9311c8": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-02_gg_explica.json",
+    "video": "radar_2026-12-02_mapa_crescer_reel",
+    "impressao": "d5d1a977b42b",
+    "situacao": "agendado",
+    "message_id": 890,
+    "enviado": "2026-12-02T17:15:37.572469"
   }
 }

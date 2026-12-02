@@ -5,25 +5,25 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### FandomWire (2026-12-01), selo sugerido rumor
-Manchete: PlayStation Officially Reveals PS Blog Game of the Year Awards 2026 Nominees - FandomWire
-Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9TeXM3dWdKRkRNX1hCRmVxbnBaZUZ2MW5DelhtMzlTYkdNX2l5ZVV5bW5iV054LW9nZzhqM19Mb2JXOUtsRmpHcGlrRkF5MzZJXy03eC1SVlZCZElSRExvRmp6TGpoNEYzeUt1ZWtyeUVUUkw3aElKWnBNMkN1dw?oc=5
+### PlayStation.Blog (2026-12-01), selo sugerido confirmado
+Manchete: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3Z6bTlWbnRxd3dHbXVHSENSZmZqejgtNDV3dWs2WjNCbWZwZE9EcFFsaXE5SGZhM2MzcjQ4SHZUdjdaa2huaEFweVh1Z2k3UWJqNmxqdndEUE9DMjVGYWtRRlZnLUpJMEVTQUlSbTlqZ1hNRWZWWmZ6SnlSUjZfaG9wR3h2THo1Y2tYTGJCSjVSTDd1aHIyNkNiOFM4WTNCN2dXdUhmaEpQcXJpU2lzRXVmVEJES0Fzemw4S0xoaVU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FullCleared (2026-12-01), selo sugerido rumor
-Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+### PlayStation.Blog (2026-12-01), selo sugerido confirmado
+Manchete: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3Z6bTlWbnRxd3dHbXVHSENSZmZqejgtNDV3dWs2WjNCbWZwZE9EcFFsaXE5SGZhM2MzcjQ4SHZUdjdaa2huaEFweVh1Z2k3UWJqNmxqdndEUE9DMjVGYWtRRlZnLUpJMEVTQUlSbTlqZ1hNRWZWWmZ6SnlSUjZfaG9wR3h2THo1Y2tYTGJCSjVSTDd1aHIyNkNiOFM4WTNCN2dXdUhmaEpQcXJpU2lzRXVmVEJES0Fzemw4S0xoaVU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FullCleared (2026-12-01), selo sugerido rumor
-Manchete: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVNsOVlQYW4xX1NYVVZiZG1WVXEtc1N3bm5WM1h5Tk1SSmlaRHRnTk8wdVJJT3Bld2RNVVpCY0ZjczZ4emF1c1REY1BKY0h4ZEp5Q2hLOUdTSnFNOGN1bDFXeG04RmV6Ul9teUlVVE1HT3VKckNhNEhGRW16cGlZSG1yd1R4QklEN0xlTEFB?oc=5
+### PlayStation.Blog (2026-12-01), selo sugerido confirmado
+Manchete: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3Z6bTlWbnRxd3dHbXVHSENSZmZqejgtNDV3dWs2WjNCbWZwZE9EcFFsaXE5SGZhM2MzcjQ4SHZUdjdaa2huaEFweVh1Z2k3UWJqNmxqdndEUE9DMjVGYWtRRlZnLUpJMEVTQUlSbTlqZ1hNRWZWWmZ6SnlSUjZfaG9wR3h2THo1Y2tYTGJCSjVSTDd1aHIyNkNiOFM4WTNCN2dXdUhmaEpQcXJpU2lzRXVmVEJES0Fzemw4S0xoaVU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared | Voting Opens for PlayStation Blog Game of the Year 2026 - FullCleared
+Outras manchetes: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog | PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
 
 
 ## Assunto 2
@@ -54,10 +54,10 @@ Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
 Julia Galus Marketing Specialist, Silver Lining Interactive
 Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
+O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Jake Blunt Senior Community Manager, Jagex
 Anton Söderberg PR and Marketing Lead, Skyward Entertainment
 Eric Zheng Head of Where Winds Meet Publishing
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-11-18), selo sugerido confirmado
 Manchete: Grand Theft Auto VI launches tomorrow, November 19
@@ -85,10 +85,10 @@ Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
 Julia Galus Marketing Specialist, Silver Lining Interactive
 Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
+O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Jake Blunt Senior Community Manager, Jagex
 Anton Söderberg PR and Marketing Lead, Skyward Entertainment
 Eric Zheng Head of Where Winds Meet Publishing
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-11-18), selo sugerido confirmado
 Manchete: Grand Theft Auto VI launches tomorrow, November 19
@@ -116,15 +116,82 @@ Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
 Julia Galus Marketing Specialist, Silver Lining Interactive
 Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
+O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Jake Blunt Senior Community Manager, Jagex
 Anton Söderberg PR and Marketing Lead, Skyward Entertainment
 Eric Zheng Head of Where Winds Meet Publishing
-Kristen Zitani (she/her) Manager, Content Communications, Sony Interactive Entertainment
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 
 Outras manchetes: Grand Theft Auto VI launches tomorrow, November 19 | Grand Theft Auto VI launches tomorrow, November 19
 
 
 ## Assunto 3
+
+### Forbes (2026-12-02), selo sugerido rumor
+Manchete: GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes
+Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeFZZY1JvQjF2YS00WmU4ZXUybmFmY2R3bFUzWUVxdnF2aGhCYURaazUySmpaSVNpbTFrWmMtRDF6eVdnYjhncWpLeXhJb3haYmFrYW9KTjhuXzZHTG1fZk05TGhCeC0zd0ZUYTlFTGFiR2UyZmxxWHdDbEFzbDRBcjZuSXZqeHFhSlliWVV2dWV6Z0ljS1lBRV80anZsSTlFMFoxRzgyRVV4cFFuQjFPN2ptU3Jvd2pQU09oTU5aTDh6Q3FFWDFEc2p5Q2RRVHZiSnVQX2dIM1BZcnRzVDJNUUh0OGhhcFNUX1hreWk2Yw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Southeast Asia (2026-11-30), selo sugerido relato
+Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtaem9RdUVZcUUwRDdjeUZfY1VqUGlRQi1vYkpfdk9GZUxqZFBVLVJuVVdrbWNzNkhSaXdyQl82aEg4Tl8yeXVyRG92eW5pemdHdG5aZVNjenA0SGRKOHpVS3hrckZ5NDBZRmJwZ2tTT0ZwbEJTNE1MNXFDdmdoWmtyR1JmbWZ0cXhXbG9RSHFOT0VpVXVhQndnRl8wb2JQOWl3STlOY1prNm9B?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN (2026-11-30), selo sugerido relato
+Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFBpcWlNRkdnZjFERUZaRjlkbm5UZ1pzUkdFeTJ4QzhhbWdnTDJUMDB5MkJBZWViaU9Jd0g5SDBpNjNEcEJuQUVEb3lVYm5SdUhrRC0yaXBZYzB5MjlnUkIwNGhMZHNYU2pUOWYtMnB6RUdGZ0x4R09MMzdn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN | GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
+
+
+## Assunto 4
+
+### ign.com (2026-12-02), selo sugerido relato
+Manchete: GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline
+Link: https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline
+
+GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline
+Rockstar parent company Take-Two has filed a number of fresh DMCA notices with GitHub as part of a purge of unofficial GTA 6 PC port projects.
+Among the various takedowns is a DMCA takedown notice regarding Marvisak's VIctory repository, which was the code many of the GTA 6 PC port builds that were being worked on started from. Three of the projects that grew out of it (VIctory-NVIDIA, hyphennn's victory-fork, and a version for Apple Silicon Macs) were also targeted. GitHub has complied with Take-Two’s requests, shutting down 11 GTA 6 PC port projects all on December 1. GitHub applied each notice to the project's whole fork network, knocking out about 7,900 repositories in total.
+Fueled by AI, the homebrew scene is currently racing to release a PC port of GTA 6 using the leaked Xbox build that Cyberleek unleashed upon the internet last month as the starting point. Progress has been swift, with clips showing GTA 6 running on PC at a higher frame rate than on console, and one video even showing basic multiplayer.
+GitHub’s DMCA notices all include the same wording:
+“While GitHub did not find sufficient information to determine a valid anti-circumvention claim, we determined that this takedown notice contains other valid copyright claim(s).”
+There is also wording from Take-Two’s DMCA notices that hints at plans to release an official PC version of GTA 6 — something we all know is coming at some point — as well as the leak of a PS5 build in addition to the Xbox build from Cyberleek.
+“Beginning on or about November 20, 2026, unauthorized third parties have unlawfully obtained and distributed online proprietary Xbox and PlayStation 5 builds of GRAND THEFT AUTO VI. Furthermore, third parties are actively using GitHub to host and distribute the proceeds of their work to decompile, translate, and recompile these leaked console binaries into an unauthorized, functioning PC build of GRAND THEFT AUTO VI prior to Take-Two's commercial release.”
+Last week, the 15-year-old vibecoder behind one of the GTA 6 PC port projects Take-Two had previously shut down vowed to continue their work despite the potential for further action from the company. It remains unclear how these leaked builds of GTA 6 were obtained. Cyberleek, meanwhile, appears to remain at large.
+Take-Two takes issue with the common “bring your own files” defence we’ve seen so often from the homebrew community when it comes to unofficial ports of video games. The company insists the various projects all stem from the unauthorized GTA 6 Xbox build Cyberleek leaked online:
+"The instruction to ‘bring your own files’ attempts to shift the responsibility for supplying files to the user and to make it seems as if this is a general-purpose project. This is intentionally misleading — the timing of the project and its explicit focus on Grand Theft Auto establish that the 'files' the user must provide are the unauthorized GRAND THEFT AUTO VI files (Take-Two’s IP) in open distribution, and that the developers of the project are aware of this fact."
+It's not just GTA 6 itself that people are trying to port to PC. One of the projects Take-Two targeted was a remake of Street Trash 3 Dezombifier, one of the games Jason can play on his in-game PS5-alike JoySystem.
+Has Take-Two actually put a stop to the GTA 6 PC port effort? GitHub takedowns can only go so far, but it’s now up to the people behind the projects to consider filing counter notices to have their repos reinstated. According to GitHub’s DMCA policy, it will wait 10-14 days after receiving a counter notice then re-enable the content “unless the copyright owner initiates a legal action against you before then.” GitHub also advises anyone who plans to file a counter notice speak with a lawyer first.
+Take-Two stands to make billions of dollars more from the official PC release of GTA 6, so any unofficial version is a business risk. In a recent interview with IGN sister site RPS, former Rockstar North technical director Obbe Vermeij said Rockstar may be keen to port GTA 6 to PC as soon as possible due to the explosion of AI-generated clones and ports.
+Last month, ahead of the launch of GTA 6, Take-Two boss Strauss Zelnick responded to the threat of AI-assisted reverse-engineering and decompilation of games in an interview with IGN. He said he was taking the issue seriously, and insisted that fans will prefer to play GTA 6 officially, as Rockstar intended, over an unofficial PC version.
+IGN: We've seen hackers using AI to clone games much faster than ever before, even try to jailbreak consoles. And there is some concern about this leading to potentially GTA 6 being made available on PC unofficially or places that you aren't releasing it. I was just wondering how much of a threat this is to your business? And, is there anything meaningful you can do about it?
+Strauss Zelnick: I don't think it’s a financial matter, in terms of a threat to our business. I do think it’s a creative matter. It's important to everyone, our developers and our consumers alike, to deliver the experience Rockstar envisions. And at the same time, of course, we protect our intellectual property vigilantly. So we are focused on these concerns. We're not in the least cavalier about them. Technology is advancing quickly. And at the same time, I do think that pretty much everyone wants the Rockstar experience as Rockstar intended.
+IGN: Related, last week Anthropic confirmed they took steps to block Claude from reverse engineering video games. I would assume you would welcome that. And would you like to see other AI companies like OpenAI do the same thing to prevent people from using these powerful AI models to clone your games?
+Strauss Zelnick: I think all companies should be protecting intellectual property, their own and everyone else's. And if you're in the intellectual property business, which Anthropic is and OpenAI is, then it seems ironic on the one hand to stomp on someone else's IP and hope that yours is protected.
+During an investor-focused Q&A following the release of Take-Two’s latest financial report, attended by IGN, Zelnick was asked multiple times about the AI reverse-engineering problem. He, again, had strong words in response, suggesting Take-Two was ready to lawyer up.
+“This business has been largely immune to piracy concerns forever because of file sizes, complexity of piracy, being connected to servers and the like,” he began. “And undoubtedly, it would be very difficult to replicate the experience of consuming our game as intended because of technical limitations.
+“That said, it's going to become more of a challenge, as you said, and we're aware of that. So we are utterly focused on enhancing our technical defenses and enhancing our legal activities appropriately. And at the same time, without in any way being cavalier, every entertainment business that exists is subject to some element of piracy. So this is lik
+
+### IGN Portugal (2026-12-02), selo sugerido relato
+Manchete: GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub - IGN Portugal
+Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEFQNVA3YjZCcTIwcGYwWklfTEVBdms4Y1hHUTZUQUIyVm1EaktoRVRvSFc3LW51bW40UHpwWVJwNFpza3JUb2prMEdET2dJNXA5bXJRNmZvYWI4emVjSVBxSV85cmdKV0N6LWdqVE1zeHMzbV9takZRRTBPSWtTZjQ4R2cyWm9HeDNKZzBUSjNvbDlpY0ZHLVBkWGQ3d2NBRVNIUFVEazkyeHpZdTBvQ2NuWlY4QnYxcVV5ZmVoU1czV0lYN0MzN1kxYmttSExI?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Portugal (2026-12-02), selo sugerido relato
+Manchete: GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub - IGN Portugal
+Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEFQNVA3YjZCcTIwcGYwWklfTEVBdms4Y1hHUTZUQUIyVm1EaktoRVRvSFc3LW51bW40UHpwWVJwNFpza3JUb2prMEdET2dJNXA5bXJRNmZvYWI4emVjSVBxSV85cmdKV0N6LWdqVE1zeHMzbV9takZRRTBPSWtTZjQ4R2cyWm9HeDNKZzBUSjNvbDlpY0ZHLVBkWGQ3d2NBRVNIUFVEazkyeHpZdTBvQ2NuWlY4QnYxcVV5ZmVoU1czV0lYN0MzN1kxYmttSExI?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub - IGN Portugal | GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline
+
+
+## Assunto 5
 
 ### IGN Brasil (2026-12-01), selo sugerido relato
 Manchete: Rockstar confirma que GTA 6 foi desenvolvido com atualizações futuras em mente - IGN Brasil
@@ -145,52 +212,6 @@ Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWNtY3VPSnZHdTVDbkIte
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal | Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal
-
-
-## Assunto 4
-
-### Riviera Radio (2026-12-02), selo sugerido rumor
-Manchete: Grand Theft Auto VI makes history as first video game soundtrack to top the Billboard 200 - Riviera Radio
-Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxQekJObmhUdGFqOWF0WmJiTXRzWTVTekgwaERLRGNaMGdjeG5JOWdFRzdaVUlyajZMOWp1OEZaaDBxdnlkWU5NRWFrOWJDTjdVR0Y1LVcxaUVETzhQUkRxWElwa3JMZFVNa2U0TTRoNkhyR3hIQVVHbGo4bVM1cUhWMWtVaUh1aXJSdFJuTTNTX2hjVWFfNTJSYTZKam12QUd1a2d2UWRmRmlFdXJyRThYWjNrUVpveUZkdVdxbHR3dk5nNzkyQUE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### NewsOne (2026-12-01), selo sugerido rumor
-Manchete: GTA VI Becomes First Video Game Soundtrack To Top Billboard 200 - NewsOne
-Link: https://news.google.com/rss/articles/CBMibEFVX3lxTFA3LXlEMWFZeGU3dzZwR3JJeEZvU1pvUkc5OERuMzkwR0dzaFRvNk9qSWdwZTI1cU1LZ3hmLUJzMnp4eUVGSl9VQnBoTDlhNGRCTHFvNlIxZjYzak8tTE81Q3JHYjd2Z0lFWU44cw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### NewsOne (2026-12-01), selo sugerido rumor
-Manchete: GTA VI Becomes First Video Game Soundtrack To Top Billboard 200 - NewsOne
-Link: https://news.google.com/rss/articles/CBMibEFVX3lxTFA3LXlEMWFZeGU3dzZwR3JJeEZvU1pvUkc5OERuMzkwR0dzaFRvNk9qSWdwZTI1cU1LZ3hmLUJzMnp4eUVGSl9VQnBoTDlhNGRCTHFvNlIxZjYzak8tTE81Q3JHYjd2Z0lFWU44cw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: How Did the 'Grand Theft Auto VI' Soundtrack Top the Billboard 200? - Billboard | Grand Theft Auto VI Soundtrack Makes History With No. 1 Billboard Debut - Indiana 105
-
-
-## Assunto 5
-
-### Forbes (2026-12-02), selo sugerido rumor
-Manchete: GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes
-Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeFZZY1JvQjF2YS00WmU4ZXUybmFmY2R3bFUzWUVxdnF2aGhCYURaazUySmpaSVNpbTFrWmMtRDF6eVdnYjhncWpLeXhJb3haYmFrYW9KTjhuXzZHTG1fZk05TGhCeC0zd0ZUYTlFTGFiR2UyZmxxWHdDbEFzbDRBcjZuSXZqeHFhSlliWVV2dWV6Z0ljS1lBRV80anZsSTlFMFoxRzgyRVV4cFFuQjFPN2ptU3Jvd2pQU09oTU5aTDh6Q3FFWDFEc2p5Q2RRVHZiSnVQX2dIM1BZcnRzVDJNUUh0OGhhcFNUX1hreWk2Yw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-11-30), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFBpcWlNRkdnZjFERUZaRjlkbm5UZ1pzUkdFeTJ4QzhhbWdnTDJUMDB5MkJBZWViaU9Jd0g5SDBpNjNEcEJuQUVEb3lVYm5SdUhrRC0yaXBZYzB5MjlnUkIwNGhMZHNYU2pUOWYtMnB6RUdGZ0x4R09MMzdn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-11-30), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFBpcWlNRkdnZjFERUZaRjlkbm5UZ1pzUkdFeTJ4QzhhbWdnTDJUMDB5MkJBZWViaU9Jd0g5SDBpNjNEcEJuQUVEb3lVYm5SdUhrRC0yaXBZYzB5MjlnUkIwNGhMZHNYU2pUOWYtMnB6RUdGZ0x4R09MMzdn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN | GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
 
 
 ## Assunto 6
