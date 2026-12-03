@@ -23,7 +23,7 @@ Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOTV9OUm1kNXZJMngxcVlne
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent | Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
+Outras manchetes: PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent | PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent
 
 
 ## Assunto 2
@@ -53,7 +53,7 @@ Outras manchetes: The Game Awards 2026 Players’ Voice voting opens — Genshin
 
 ### Rockstar Games (2026-12-03), selo sugerido confirmado
 Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
+Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTBZbkp2X0NsdHM5ZUl0UU9nNTdMUXJwTEVUN1BmTDlpV0oxRkhmYlRxbzdqQ3B4LVhTdTdBbEN1M2dBV2dVZGxjSmp2cnIzSHp4YXp3UVFmYXdsamlFWlZydG81d2JrMU9SMFFjU29UX3J3NEh6a1VuYy1DVDQ3akFjclVmN2d6RjYtVjEwdzlVUGVnV0k5MndtYUdkUGMxZTBWbWNuVU9OVXhqVk9MU0hqbHc4bDdOU0szMnVkT1hsQmRsYWsxS2swaFZBamJGdmxqWE5uaVNYcVRWT09LaEQyT2prQjRIOWd0bFozNDJPUHZ3YXNoaWFyaENvaWlOTzFJdndsdFdVZkQyZWpTSXNvclFCN0FTZFJfYnJBQXdoeWpBVTNnNG1GV05oaVM2b0lERmFEM1Q?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -92,7 +92,7 @@ Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2FfREpYaW9qTDUwdEhNQ
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games
+Outras manchetes: Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games | Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games
 
 
 ## Assunto 5
@@ -142,6 +142,29 @@ Outras manchetes: GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Not
 
 
 ## Assunto 7
+
+### Limapagi (2026-12-03), selo sugerido rumor
+Manchete: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
+Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NWVGNDI4dk9aUFUyYWI1ZG5kaklkcnVENWttbnZyLURUTlQ1RDFWN1ZYY1dPU0NrMVFEN1I0RVV2aDY5dmk5VkVPRVFBRmloc20wZHlXN2FtLVBwTDlnWExBQ2FHNE9E?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Limapagi (2026-12-03), selo sugerido rumor
+Manchete: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
+Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NWVGNDI4dk9aUFUyYWI1ZG5kaklkcnVENWttbnZyLURUTlQ1RDFWN1ZYY1dPU0NrMVFEN1I0RVV2aDY5dmk5VkVPRVFBRmloc20wZHlXN2FtLVBwTDlnWExBQ2FHNE9E?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Limapagi (2026-12-03), selo sugerido rumor
+Manchete: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
+Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NWVGNDI4dk9aUFUyYWI1ZG5kaklkcnVENWttbnZyLURUTlQ1RDFWN1ZYY1dPU0NrMVFEN1I0RVV2aDY5dmk5VkVPRVFBRmloc20wZHlXN2FtLVBwTDlnWExBQ2FHNE9E?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The Witcher 4 New Trailer Expected At The Game Awards 2026 - Tech4Gamers | The Witcher 4 New Trailer Expected At The Game Awards 2026 - Tech4Gamers
+
+
+## Assunto 8
 
 ### eurogamer.net (2026-11-27), selo sugerido relato
 Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
@@ -213,53 +236,3 @@ The result, then, is that the decision to add Tomás ultimately shaped many of t
 We've much more from our interview with Rob Nelson to come over the following days. In the meantime, he discussed why Rockstar made a form of honour system a core part of GTA 6's design (spoiler: because thinking more deeply about your in-game choices is fun). And in other Rockstar news, the studio has surprised those keeping up with its ongoing unionisation efforts by voting against formal recognition of the Rockstar Game Workers' Union.
 
 Outras manchetes: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different | Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-
-
-## Assunto 8
-
-### eurogamer.net (2026-11-25), selo sugerido relato
-Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
-Link: https://www.eurogamer.net/grand-theft-auto-6-gen-ai-chatbots-work-faster-prompts
-
-GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
-Things continue to get messy in the community of players working on getting Grand Theft Auto 6 working on PC. The previous frontrunner, Project Leonida, got their Discord server and GitHub repository taken down by Rockstar, but others have seemingly stepped in to finish the job.
-The most up-to-date build of GTA 6 was allegedly leaked earlier this week by notorious leaker CyberLeek. This is a supposedly near-final build of the game's Xbox version, and it's seemingly being used as the basis for the recent work to port the game to PC.
-Unsurprisingly, most of these communities of modders rely almost exclusively on generative-AI tools like Claude and Antigravity to decompile and recompile the console version of GTA 6. That has always been the case, but the CyberLeek build only invited even more to ask AI chatbots to make the PC port for them.
-X user chasm has been following developments in the GTA 6 decompile and recompile communities, and recently shared some of the prompts the so-called vibe-coders are using - a few of whom livestreamed the process.
-"Make no mistakes," one modder prompted the AI chatbot. "Keep finding more stuff and working and pushing," another eloquently asked. "Work faster," asked another. "There has to be a faster way to iterate than this," they continued.
-Rockstar, which successfully managed to DMCA take down Project Leonida - including all of its 3,006 forks on lead author NotRexed's GitHub - is seemingly also going after people online discussing the community's progress. The X user in question later revealed they may no longer be able to share these updates, as their posts have also been removed "in response to a report by the copyright owner".
-As for how far some of the remaining communities have managed to get, this video allegedly shows the game running on PC. This goes beyond the boot-up screen, which modders were able to reach within hours of CyberLeek's build alleged leaking.
-The footage runs at sub-5fps, but the visuals look to have rendered normally. Assuming Rockstar doesn't also shut down the modders who remain active, we may see another progress update.
-If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 walkthrough offers comprehensive guides on relationship mechanics, how the new Criminal Profile system works, a list of all safe codes and more.
-
-### eurogamer.net (2026-11-25), selo sugerido relato
-Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
-Link: https://www.eurogamer.net/grand-theft-auto-6-gen-ai-chatbots-work-faster-prompts
-
-GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
-Things continue to get messy in the community of players working on getting Grand Theft Auto 6 working on PC. The previous frontrunner, Project Leonida, got their Discord server and GitHub repository taken down by Rockstar, but others have seemingly stepped in to finish the job.
-The most up-to-date build of GTA 6 was allegedly leaked earlier this week by notorious leaker CyberLeek. This is a supposedly near-final build of the game's Xbox version, and it's seemingly being used as the basis for the recent work to port the game to PC.
-Unsurprisingly, most of these communities of modders rely almost exclusively on generative-AI tools like Claude and Antigravity to decompile and recompile the console version of GTA 6. That has always been the case, but the CyberLeek build only invited even more to ask AI chatbots to make the PC port for them.
-X user chasm has been following developments in the GTA 6 decompile and recompile communities, and recently shared some of the prompts the so-called vibe-coders are using - a few of whom livestreamed the process.
-"Make no mistakes," one modder prompted the AI chatbot. "Keep finding more stuff and working and pushing," another eloquently asked. "Work faster," asked another. "There has to be a faster way to iterate than this," they continued.
-Rockstar, which successfully managed to DMCA take down Project Leonida - including all of its 3,006 forks on lead author NotRexed's GitHub - is seemingly also going after people online discussing the community's progress. The X user in question later revealed they may no longer be able to share these updates, as their posts have also been removed "in response to a report by the copyright owner".
-As for how far some of the remaining communities have managed to get, this video allegedly shows the game running on PC. This goes beyond the boot-up screen, which modders were able to reach within hours of CyberLeek's build alleged leaking.
-The footage runs at sub-5fps, but the visuals look to have rendered normally. Assuming Rockstar doesn't also shut down the modders who remain active, we may see another progress update.
-If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 walkthrough offers comprehensive guides on relationship mechanics, how the new Criminal Profile system works, a list of all safe codes and more.
-
-### eurogamer.net (2026-11-25), selo sugerido relato
-Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
-Link: https://www.eurogamer.net/grand-theft-auto-6-gen-ai-chatbots-work-faster-prompts
-
-GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
-Things continue to get messy in the community of players working on getting Grand Theft Auto 6 working on PC. The previous frontrunner, Project Leonida, got their Discord server and GitHub repository taken down by Rockstar, but others have seemingly stepped in to finish the job.
-The most up-to-date build of GTA 6 was allegedly leaked earlier this week by notorious leaker CyberLeek. This is a supposedly near-final build of the game's Xbox version, and it's seemingly being used as the basis for the recent work to port the game to PC.
-Unsurprisingly, most of these communities of modders rely almost exclusively on generative-AI tools like Claude and Antigravity to decompile and recompile the console version of GTA 6. That has always been the case, but the CyberLeek build only invited even more to ask AI chatbots to make the PC port for them.
-X user chasm has been following developments in the GTA 6 decompile and recompile communities, and recently shared some of the prompts the so-called vibe-coders are using - a few of whom livestreamed the process.
-"Make no mistakes," one modder prompted the AI chatbot. "Keep finding more stuff and working and pushing," another eloquently asked. "Work faster," asked another. "There has to be a faster way to iterate than this," they continued.
-Rockstar, which successfully managed to DMCA take down Project Leonida - including all of its 3,006 forks on lead author NotRexed's GitHub - is seemingly also going after people online discussing the community's progress. The X user in question later revealed they may no longer be able to share these updates, as their posts have also been removed "in response to a report by the copyright owner".
-As for how far some of the remaining communities have managed to get, this video allegedly shows the game running on PC. This goes beyond the boot-up screen, which modders were able to reach within hours of CyberLeek's build alleged leaking.
-The footage runs at sub-5fps, but the visuals look to have rendered normally. Assuming Rockstar doesn't also shut down the modders who remain active, we may see another progress update.
-If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 walkthrough offers comprehensive guides on relationship mechanics, how the new Criminal Profile system works, a list of all safe codes and more.
-
-Outras manchetes: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC | GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
