@@ -5,12 +5,6 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### PlayStation.Blog (2026-12-03), selo sugerido confirmado
-Manchete: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
-Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBWThNbUpIQUhJMEMwd3JCRGNHcV9peFBPZzBYbGVTbFVOLTJGNzhDYUExdVBsSmdMMkthM2xLLWY5OW1td0VOVmF0SVUtQWdwZ1hrR1c0UHRLUzZ4ZndnSnY3TGZ2TEFNTWltSXlTUlMyazZrSWJiMWxQLTJOV2tnellIZ01fc0xNNjNGM25BVXRvblFB?oc=5
-
-(só a manchete: a matéria não abriu)
-
 ### PC Guide (2026-12-03), selo sugerido rumor
 Manchete: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
 Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzBidVo1VjJvOXdqaXlDWXdUQmRCTTN5MWdBN00zWi1GVm9Ra0ZsdlZ4VHAzYzMyMHNOOVZZQnlBNFpCTHdRel81TkFBS1p5eGVjczRSN0ZmcVVxSjIxZ1hOcHpLSWhTay1xN1IzOWhHUmJGdWZTX0QzNFZHWVQtQnl3MmFJRGk1WW5sYXB4LXd5RE9yMzRxbnk0UmhoWGsxTmNBdWcySGtXaE5RWFRJem9PVDlYZFZzYUJnbA?oc=5
@@ -23,7 +17,13 @@ Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzBidVo1VjJvOXdqaXlDW
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide | PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
+### PC Guide (2026-12-03), selo sugerido rumor
+Manchete: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
+Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzBidVo1VjJvOXdqaXlDWXdUQmRCTTN5MWdBN00zWi1GVm9Ra0ZsdlZ4VHAzYzMyMHNOOVZZQnlBNFpCTHdRel81TkFBS1p5eGVjczRSN0ZmcVVxSjIxZ1hOcHpLSWhTay1xN1IzOWhHUmJGdWZTX0QzNFZHWVQtQnl3MmFJRGk1WW5sYXB4LXd5RE9yMzRxbnk0UmhoWGsxTmNBdWcySGtXaE5RWFRJem9PVDlYZFZzYUJnbA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide | Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
 
 
 ## Assunto 2
@@ -63,12 +63,18 @@ Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2Jmd
 
 (só a manchete: a matéria não abriu)
 
+### Rockstar Games (2026-12-03), selo sugerido confirmado
+Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
+
+(só a manchete: a matéria não abriu)
+
 
 ## Assunto 4
 
-### gamepad.com.br (2026-12-02), selo sugerido rumor
-Manchete: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
-Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3em1oaFJuaFY3Xy16YWhabTNVd0E2RFB5bTFSeHhnRy0zVXJrVnU5NERxY0xwNzdwd2RZekxabWRHZmVUeFE?oc=5
+### IGN Brasil (2026-12-03), selo sugerido relato
+Manchete: Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWmRoY05JYzh2aTI1Z1plVTdTU1NTekdXRGc0MTlQNmxtYnl2d3haYm1CVXJIY3Y1bmYxMmtkbmJkOHRKV2JxNktpdS1YLThpVlZSay1lTHk0NjZDaW53dTNFNTlnajluVXM1TGtCRTZhSlJzNkRnVE9XbHZQeHNoaWUwQ0JFNlc2UHFZSGcwaWctR2Etd0NGdi1DbXV5bF9Sekpzcmo5ck1kdEV2OFZYSjFpWUZKYW1CQlVwUGgxbEVZdl9ETDBNeUd6QWxROG5qTzM4cjdBWXhOMWhBUjlR?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -88,6 +94,29 @@ Outras manchetes: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofens
 
 
 ## Assunto 5
+
+### ComicBook.com (2026-12-03), selo sugerido rumor
+Manchete: New The Witcher 4 Teaser Revealed Ahead of The Game Awards - ComicBook.com
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxObUZnYVIwMHVTcWI3dkU1ZjJZak5MZlpIbUpDMFg3c3JqSVVrRm9wTFJtcEZBbE9YN3BSbDRjN2VOREg4enRMRVVEYWtZTVJGc2g2ZlhKWE9vTXExcGhMTmFzNDVlTFBXZkVBWUJGQ3VVZGQySXdtTlZQNU9NcW5fbzFUUDh4ZVI3VVFWbGo2ZnVEMW9hMUllTA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Final Weapon (2026-12-03), selo sugerido rumor
+Manchete: The Witcher IV Announcement Teased for The Game Awards 2026 - Final Weapon
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVVTcmNmLXZ4blhDMEtvWGlmT3M5R2l6TkRnTmNPZHdXUFFFMlh0QWdvRkN1S0ZuTmF1aC14NWRqcnVwbFdoajRLYXNXZm5xdWR1NXNUcmVaWEFVVnBQVERDRFVFTjBIZHpZalNHSjgxTWhQSDROaGNqa3FrN2ZCUkYzb18xNkRROG5GNTRuQXlZaXVvNmowRnp1VQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Final Weapon (2026-12-03), selo sugerido rumor
+Manchete: The Witcher IV Announcement Teased for The Game Awards 2026 - Final Weapon
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVVTcmNmLXZ4blhDMEtvWGlmT3M5R2l6TkRnTmNPZHdXUFFFMlh0QWdvRkN1S0ZuTmF1aC14NWRqcnVwbFdoajRLYXNXZm5xdWR1NXNUcmVaWEFVVnBQVERDRFVFTjBIZHpZalNHSjgxTWhQSDROaGNqa3FrN2ZCUkYzb18xNkRROG5GNTRuQXlZaXVvNmowRnp1VQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The Witcher 4 Seemingly Teased for The Game Awards 2026 - GamingBolt | The Witcher 4 Confirmed For Game Awards In New Teaser - ScreenRant
+
+
+## Assunto 6
 
 ### Forbes (2026-12-02), selo sugerido rumor
 Manchete: GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes
@@ -110,7 +139,7 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtae
 Outras manchetes: GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE | GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE
 
 
-## Assunto 6
+## Assunto 7
 
 ### eurogamer.net (2026-11-27), selo sugerido relato
 Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
@@ -184,7 +213,7 @@ We've much more from our interview with Rob Nelson to come over the following da
 Outras manchetes: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different | Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
 
 
-## Assunto 7
+## Assunto 8
 
 ### eurogamer.net (2026-11-25), selo sugerido relato
 Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
@@ -232,26 +261,3 @@ The footage runs at sub-5fps, but the visuals look to have rendered normally. As
 If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 walkthrough offers comprehensive guides on relationship mechanics, how the new Criminal Profile system works, a list of all safe codes and more.
 
 Outras manchetes: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC | GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
-
-
-## Assunto 8
-
-### cinebuzz.com.br (2026-12-03), selo sugerido rumor
-Manchete: O Assalto, longa de Fernando Meirelles com Robert Pattinson, ganha trailer à la GTA 6 - cinebuzz.com.br
-Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVE1NGQtTjlTTU9NR2hfbnQ0OWRMd3NTanprS0szUTFXVjFUd0Y4M00xcktlZDExWHlTMFo3VWRJVzNsX3FXOU9JcFA2bkllbXloOXNkQ1A1Q2VWclRLek1LQkVLMnJJVkh4eDZvcElXOU1hTUxYTHBvWWRmU3IwRXZ6X0l5WG1SOURXZG9reWxSVzVYWFNxamRjd08tT29sVERodXJfdXBuWGljNHhDeUJCdlppX1dSTFpFRHpYZGlFc0pVZVBneQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### tmc.com.br (2026-12-02), selo sugerido rumor
-Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e lembra GTA 6 - tmc.com.br
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnpDN3VhTFJrOVEwSk0yX053anV1eEFRa3NqVVlGRFFHZGhvSmJQSklxQkdQTFYzV2lyOXppRW1kWjhYRlNXUHJUaHd4YV9XcHEtN3hDbWF4SjNOUi1LcUZXdFNyMTNTSVozS1dMbjQ5b1VOVXdtMk50WlFtRDl0SG9BN3dzeDBZMlVuS0Zn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### UOL (2026-12-01), selo sugerido relato
-Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL | Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL

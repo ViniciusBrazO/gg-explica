@@ -922,5 +922,13 @@
     "situacao": "agendado",
     "message_id": 900,
     "enviado": "2026-12-03T07:20:08.113227"
+  },
+  "49a1fd4cad": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-03_gg_explica.json",
+    "video": "radar_2026-12-03_monstrociti_gratis_reel",
+    "impressao": "8be8f7886570",
+    "situacao": "agendado",
+    "message_id": 921,
+    "enviado": "2026-12-03T15:18:43.320147"
   }
 }
