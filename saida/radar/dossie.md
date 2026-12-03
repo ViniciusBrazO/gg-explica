@@ -11,11 +11,19 @@ Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBW
 
 (só a manchete: a matéria não abriu)
 
+### PlayStation.Blog (2026-12-03), selo sugerido confirmado
+Manchete: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBWThNbUpIQUhJMEMwd3JCRGNHcV9peFBPZzBYbGVTbFVOLTJGNzhDYUExdVBsSmdMMkthM2xLLWY5OW1td0VOVmF0SVUtQWdwZ1hrR1c0UHRLUzZ4ZndnSnY3TGZ2TEFNTWltSXlTUlMyazZrSWJiMWxQLTJOV2tnellIZ01fc0xNNjNGM25BVXRvblFB?oc=5
+
+(só a manchete: a matéria não abriu)
+
 ### PC Guide (2026-12-03), selo sugerido rumor
 Manchete: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
 Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzBidVo1VjJvOXdqaXlDWXdUQmRCTTN5MWdBN00zWi1GVm9Ra0ZsdlZ4VHAzYzMyMHNOOVZZQnlBNFpCTHdRel81TkFBS1p5eGVjczRSN0ZmcVVxSjIxZ1hOcHpLSWhTay1xN1IzOWhHUmJGdWZTX0QzNFZHWVQtQnl3MmFJRGk1WW5sYXB4LXd5RE9yMzRxbnk0UmhoWGsxTmNBdWcySGtXaE5RWFRJem9PVDlYZFZzYUJnbA?oc=5
 
 (só a manchete: a matéria não abriu)
+
+Outras manchetes: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
 
 
 ## Assunto 2
@@ -213,6 +221,29 @@ Outras manchetes: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work
 
 ## Assunto 7
 
+### cinebuzz.com.br (2026-12-03), selo sugerido rumor
+Manchete: O Assalto, longa de Fernando Meirelles com Robert Pattinson, ganha trailer à la GTA 6 - cinebuzz.com.br
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVE1NGQtTjlTTU9NR2hfbnQ0OWRMd3NTanprS0szUTFXVjFUd0Y4M00xcktlZDExWHlTMFo3VWRJVzNsX3FXOU9JcFA2bkllbXloOXNkQ1A1Q2VWclRLek1LQkVLMnJJVkh4eDZvcElXOU1hTUxYTHBvWWRmU3IwRXZ6X0l5WG1SOURXZG9reWxSVzVYWFNxamRjd08tT29sVERodXJfdXBuWGljNHhDeUJCdlppX1dSTFpFRHpYZGlFc0pVZVBneQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### tmc.com.br (2026-12-02), selo sugerido rumor
+Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e lembra GTA 6 - tmc.com.br
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnpDN3VhTFJrOVEwSk0yX053anV1eEFRa3NqVVlGRFFHZGhvSmJQSklxQkdQTFYzV2lyOXppRW1kWjhYRlNXUHJUaHd4YV9XcHEtN3hDbWF4SjNOUi1LcUZXdFNyMTNTSVozS1dMbjQ5b1VOVXdtMk50WlFtRDl0SG9BN3dzeDBZMlVuS0Zn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### UOL (2026-12-01), selo sugerido relato
+Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL | Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
+
+
+## Assunto 8
+
 ### ign.com (2026-12-02), selo sugerido relato
 Manchete: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
 Link: https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses
@@ -289,26 +320,3 @@ We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with com
 Rhiannon (she/her) is a freelance journalist who has been in the industry since 2019. She won MCV's Women in Games award in 2025 and adores RPGs. You can follow her on Bluesky at @rhithewitch.
 
 Outras manchetes: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them | GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
-
-
-## Assunto 8
-
-### tmc.com.br (2026-12-02), selo sugerido rumor
-Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e lembra GTA 6 - tmc.com.br
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnpDN3VhTFJrOVEwSk0yX053anV1eEFRa3NqVVlGRFFHZGhvSmJQSklxQkdQTFYzV2lyOXppRW1kWjhYRlNXUHJUaHd4YV9XcHEtN3hDbWF4SjNOUi1LcUZXdFNyMTNTSVozS1dMbjQ5b1VOVXdtMk50WlFtRDl0SG9BN3dzeDBZMlVuS0Zn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### UOL (2026-12-01), selo sugerido relato
-Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### UOL (2026-12-01), selo sugerido relato
-Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL | Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
