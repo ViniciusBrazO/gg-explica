@@ -11,9 +11,9 @@ Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBW
 
 (só a manchete: a matéria não abriu)
 
-### PlayStation.Blog (2026-12-03), selo sugerido confirmado
-Manchete: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
-Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBWThNbUpIQUhJMEMwd3JCRGNHcV9peFBPZzBYbGVTbFVOLTJGNzhDYUExdVBsSmdMMkthM2xLLWY5OW1td0VOVmF0SVUtQWdwZ1hrR1c0UHRLUzZ4ZndnSnY3TGZ2TEFNTWltSXlTUlMyazZrSWJiMWxQLTJOV2tnellIZ01fc0xNNjNGM25BVXRvblFB?oc=5
+### PC Guide (2026-12-03), selo sugerido rumor
+Manchete: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
+Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzBidVo1VjJvOXdqaXlDWXdUQmRCTTN5MWdBN00zWi1GVm9Ra0ZsdlZ4VHAzYzMyMHNOOVZZQnlBNFpCTHdRel81TkFBS1p5eGVjczRSN0ZmcVVxSjIxZ1hOcHpLSWhTay1xN1IzOWhHUmJGdWZTX0QzNFZHWVQtQnl3MmFJRGk1WW5sYXB4LXd5RE9yMzRxbnk0UmhoWGsxTmNBdWcySGtXaE5RWFRJem9PVDlYZFZzYUJnbA?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -23,7 +23,7 @@ Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzBidVo1VjJvOXdqaXlDW
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog | PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
+Outras manchetes: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide | PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
 
 
 ## Assunto 2
@@ -50,6 +50,12 @@ Outras manchetes: The Game Awards 2026 Players’ Voice voting opens — Genshin
 
 
 ## Assunto 3
+
+### Rockstar Games (2026-12-03), selo sugerido confirmado
+Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
+
+(só a manchete: a matéria não abriu)
 
 ### Rockstar Games (2026-12-03), selo sugerido confirmado
 Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
