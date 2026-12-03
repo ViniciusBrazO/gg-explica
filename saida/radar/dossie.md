@@ -23,7 +23,7 @@ Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOTV9OUm1kNXZJMngxcVlne
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide | Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
+Outras manchetes: PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent | Sony announces PlayStation Partner Awards 2026 winners, with Capcom celebrating five awards - PC Guide
 
 
 ## Assunto 2
@@ -92,6 +92,8 @@ Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2FfREpYaW9qTDUwdEhNQ
 
 (só a manchete: a matéria não abriu)
 
+Outras manchetes: Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games
+
 
 ## Assunto 5
 
@@ -113,7 +115,7 @@ Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWmRoY05JYzh2aTI1Z1plV
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub - IGN Brasil | GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
+Outras manchetes: Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub - IGN Brasil | Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub - IGN Brasil
 
 
 ## Assunto 6
