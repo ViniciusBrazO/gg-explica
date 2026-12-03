@@ -23,7 +23,7 @@ Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzBidVo1VjJvOXdqaXlDW
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
+Outras manchetes: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog | PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
 
 
 ## Assunto 2
@@ -51,6 +51,15 @@ Outras manchetes: The Game Awards 2026 Players’ Voice voting opens — Genshin
 
 ## Assunto 3
 
+### Rockstar Games (2026-12-03), selo sugerido confirmado
+Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 4
+
 ### gamepad.com.br (2026-12-02), selo sugerido rumor
 Manchete: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
 Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3em1oaFJuaFY3Xy16YWhabTNVd0E2RFB5bTFSeHhnRy0zVXJrVnU5NERxY0xwNzdwd2RZekxabWRHZmVUeFE?oc=5
@@ -72,7 +81,7 @@ Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3em1oaFJuaFY3Xy16YWhab
 Outras manchetes: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br | GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
 
 
-## Assunto 4
+## Assunto 5
 
 ### Forbes (2026-12-02), selo sugerido rumor
 Manchete: GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes
@@ -95,7 +104,7 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtae
 Outras manchetes: GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE | GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE
 
 
-## Assunto 5
+## Assunto 6
 
 ### eurogamer.net (2026-11-27), selo sugerido relato
 Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
@@ -169,7 +178,7 @@ We've much more from our interview with Rob Nelson to come over the following da
 Outras manchetes: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different | Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
 
 
-## Assunto 6
+## Assunto 7
 
 ### eurogamer.net (2026-11-25), selo sugerido relato
 Manchete: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
@@ -219,7 +228,7 @@ If you're already playing Rockstar's latest on consoles, the Eurogamer GTA 6 wal
 Outras manchetes: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC | GTA 6 recompilers and vibe-coders implore AI chatbots to 'work faster' and 'make no mistakes' as they race to get the game running on PC
 
 
-## Assunto 7
+## Assunto 8
 
 ### cinebuzz.com.br (2026-12-03), selo sugerido rumor
 Manchete: O Assalto, longa de Fernando Meirelles com Robert Pattinson, ganha trailer à la GTA 6 - cinebuzz.com.br
@@ -240,83 +249,3 @@ Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL | Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
-
-
-## Assunto 8
-
-### ign.com (2026-12-02), selo sugerido relato
-Manchete: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
-Link: https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses
-
-GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs to Get Them
-"Bouta put this guy in a coffin for his fit."
-GTA 6 is full of so many customisation options that it's easy to lose yourself in them. Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees.
-However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat.
-But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs.
-For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently.
-The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses.
-This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store.
-"That poor fella is about to get decked endlessly for this tweet," said @AbeStopPlayin. "Bouta put this guy in a coffin for his fit," added @OKiZEMEdoki.
-This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly.
-more jason with glasses #GTAVI https://t.co/jzlKmR1WRH
-For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands.
-hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN
-It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened.
-@huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy
-The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim.
-@sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye
-So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but right now, it looks like the devs are just focused on bug fixes.
-We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5, guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1? Check out our Beginner's Guide - 67 Tips and Tricks, and make a note of the Best Free Weapons to Find Early. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.
-Rhiannon (she/her) is a freelance journalist who has been in the industry since 2019. She won MCV's Women in Games award in 2025 and adores RPGs. You can follow her on Bluesky at @rhithewitch.
-
-### ign.com (2026-12-02), selo sugerido relato
-Manchete: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
-Link: https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses
-
-GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs to Get Them
-"Bouta put this guy in a coffin for his fit."
-GTA 6 is full of so many customisation options that it's easy to lose yourself in them. Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees.
-However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat.
-But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs.
-For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently.
-The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses.
-This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store.
-"That poor fella is about to get decked endlessly for this tweet," said @AbeStopPlayin. "Bouta put this guy in a coffin for his fit," added @OKiZEMEdoki.
-This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly.
-more jason with glasses #GTAVI https://t.co/jzlKmR1WRH
-For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands.
-hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN
-It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened.
-@huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy
-The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim.
-@sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye
-So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but right now, it looks like the devs are just focused on bug fixes.
-We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5, guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1? Check out our Beginner's Guide - 67 Tips and Tricks, and make a note of the Best Free Weapons to Find Early. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.
-Rhiannon (she/her) is a freelance journalist who has been in the industry since 2019. She won MCV's Women in Games award in 2025 and adores RPGs. You can follow her on Bluesky at @rhithewitch.
-
-### ign.com (2026-12-02), selo sugerido relato
-Manchete: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
-Link: https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses
-
-GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs to Get Them
-"Bouta put this guy in a coffin for his fit."
-GTA 6 is full of so many customisation options that it's easy to lose yourself in them. Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees.
-However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat.
-But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs.
-For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently.
-The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses.
-This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store.
-"That poor fella is about to get decked endlessly for this tweet," said @AbeStopPlayin. "Bouta put this guy in a coffin for his fit," added @OKiZEMEdoki.
-This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly.
-more jason with glasses #GTAVI https://t.co/jzlKmR1WRH
-For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands.
-hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN
-It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened.
-@huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy
-The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim.
-@sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye
-So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but right now, it looks like the devs are just focused on bug fixes.
-We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5, guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1? Check out our Beginner's Guide - 67 Tips and Tricks, and make a note of the Best Free Weapons to Find Early. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.
-Rhiannon (she/her) is a freelance journalist who has been in the industry since 2019. She won MCV's Women in Games award in 2025 and adores RPGs. You can follow her on Bluesky at @rhithewitch.
-
-Outras manchetes: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them | GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
