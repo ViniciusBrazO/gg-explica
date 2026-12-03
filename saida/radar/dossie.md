@@ -1,134 +1,96 @@
-# Dossiê do radar (02/12/2026)
+# Dossiê do radar (03/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
 
 ## Assunto 1
 
-### PlayStation.Blog (2026-12-01), selo sugerido confirmado
-Manchete: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
-Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3Z6bTlWbnRxd3dHbXVHSENSZmZqejgtNDV3dWs2WjNCbWZwZE9EcFFsaXE5SGZhM2MzcjQ4SHZUdjdaa2huaEFweVh1Z2k3UWJqNmxqdndEUE9DMjVGYWtRRlZnLUpJMEVTQUlSbTlqZ1hNRWZWWmZ6SnlSUjZfaG9wR3h2THo1Y2tYTGJCSjVSTDd1aHIyNkNiOFM4WTNCN2dXdUhmaEpQcXJpU2lzRXVmVEJES0Fzemw4S0xoaVU?oc=5
+### Wotpack.ru (2026-12-01), selo sugerido rumor
+Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### PlayStation.Blog (2026-12-01), selo sugerido confirmado
-Manchete: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
-Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3Z6bTlWbnRxd3dHbXVHSENSZmZqejgtNDV3dWs2WjNCbWZwZE9EcFFsaXE5SGZhM2MzcjQ4SHZUdjdaa2huaEFweVh1Z2k3UWJqNmxqdndEUE9DMjVGYWtRRlZnLUpJMEVTQUlSbTlqZ1hNRWZWWmZ6SnlSUjZfaG9wR3h2THo1Y2tYTGJCSjVSTDd1aHIyNkNiOFM4WTNCN2dXdUhmaEpQcXJpU2lzRXVmVEJES0Fzemw4S0xoaVU?oc=5
+### Wotpack.ru (2026-12-01), selo sugerido rumor
+Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### PlayStation.Blog (2026-12-01), selo sugerido confirmado
-Manchete: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
-Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3Z6bTlWbnRxd3dHbXVHSENSZmZqejgtNDV3dWs2WjNCbWZwZE9EcFFsaXE5SGZhM2MzcjQ4SHZUdjdaa2huaEFweVh1Z2k3UWJqNmxqdndEUE9DMjVGYWtRRlZnLUpJMEVTQUlSbTlqZ1hNRWZWWmZ6SnlSUjZfaG9wR3h2THo1Y2tYTGJCSjVSTDd1aHIyNkNiOFM4WTNCN2dXdUhmaEpQcXJpU2lzRXVmVEJES0Fzemw4S0xoaVU?oc=5
+### Wotpack.ru (2026-12-01), selo sugerido rumor
+Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog | PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open - PlayStation.Blog
+Outras manchetes: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru | The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
 
 
 ## Assunto 2
 
-### blog.playstation.com (2026-11-18), selo sugerido confirmado
-Manchete: Grand Theft Auto VI launches tomorrow, November 19
-Link: https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/
+### gamepad.com.br (2026-12-02), selo sugerido rumor
+Manchete: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
+Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3em1oaFJuaFY3Xy16YWhabTNVd0E2RFB5bTFSeHhnRy0zVXJrVnU5NERxY0xwNzdwd2RZekxabWRHZmVUeFE?oc=5
 
-Grand Theft Auto VI launches tomorrow, November 19
-The latest installment in the Grand Theft Auto series heads to the state of Leonida, home to the neon-soaked streets of Vice City and beyond.
-Jason and Lucia have always known the deck is stacked against them. But when an easy score goes wrong, they find themselves on the darkest side of the sunniest place in America, in the middle of a criminal conspiracy stretching across the state of Leonida — forced to rely on each other more than ever if they want to make it out alive.
-Grand Theft Auto VI arrives on PlayStation 5 Thursday, November 19, available at PlayStation Store.
-When the sun fades and the neon glows, everyone has something to gain — and more to lose
-The game is set in the state of Leonida, home to the neon-soaked streets of Vice City and beyond in the biggest, most immersive evolution of the series yet.
-Jason grew up around grifters and crooks. After a stint in the Army trying to shake off his troubled teens, he found himself in the Keys doing what he knows best, working for local drug runners. Meeting Lucia could be the best or worst thing to ever happen to him. Jason knows how he’d like it to turn out but right now, it’s hard to tell.
-Lucia’s father taught her to fight as soon as she could walk, and life has been coming at her swinging ever since. Fighting for her family landed her in the Leonida Penitentiary. Sheer luck got her out but now more than anything, Lucia wants the good life her mom has dreamed of since their days in Liberty City. Instead of half-baked fantasies, Lucia is prepared to take matters into her own hands.
-Leonida is made up of six regions: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, and Mount Kalaga. Here’s a closer look at what makes each region unique.
-The glamour, hustle, and greed of America captured in a single city. Each neighborhood has something to offer, from the pastel art deco hotels and bright white sands of Ocean Beach, to the bustling panaderías of Little Cuba and the bootleg brands of the Tisha-Wocka flea market, out to the VC Port, the cruise ship capital of the world. We’re a long way from the ’80s, but Vice City is still the sun and fun capital of America
-Life in this tropical archipelago isn’t flashy but it’s easy. Get your buzz on and pull up a deck chair but look out — you are right on the doorstep of some of the most beautiful and dangerous waters in all of America.
-You never know what lies beneath the surface of this primordial expanse. The gators may be the most famous attraction, but there are far deadlier predators and weirder discoveries among the mangroves.
-Cheap motels, shut-down attractions, and empty strip malls won’t bring the tourists back, but there’s a new economy in this once-popular vacation spot. It’s fueled by malt liquor, painkillers, and truck stop energy drinks.
-In the heart of Leonida, American industry and old school values still reign supreme — whatever the cost. The Allied Crystal sugar refinery provides the jobs, while the local biker gang provides almost everything else.
-A national landmark up against the state’s northern border, Mount Kalaga offers prime hunting, fishing, and off-road trails. In the lush surrounding backwoods, hillbilly mystics and paranoid radicals live far from the prying eyes of the government.
-Spanning stations including Classic Rock, Modern Hip-Hop, Pop, Metal, Dance, Latin, ‘80s, Electronic, Blues, Ballads, Talk Radio, and much more, Grand Theft Auto VI features the biggest and widest-ranging selection of in-game radio yet.
-Plus, for the first time ever, Grand Theft Auto VI introduces a series of on-demand podcasts for Jason and Lucia to experience beyond Leonida’s terrestrial radio, with both radio and podcasts available to listen to in vehicles and on foot through newly introduced headphones and earbuds connected to their smartphones.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
-Julia Galus Marketing Specialist, Silver Lining Interactive
-Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
-O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
-Jake Blunt Senior Community Manager, Jagex
-Anton Söderberg PR and Marketing Lead, Skyward Entertainment
-Eric Zheng Head of Where Winds Meet Publishing
+(só a manchete: a matéria não abriu)
 
-### blog.playstation.com (2026-11-18), selo sugerido confirmado
-Manchete: Grand Theft Auto VI launches tomorrow, November 19
-Link: https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/
+### gamepad.com.br (2026-12-02), selo sugerido rumor
+Manchete: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
+Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3em1oaFJuaFY3Xy16YWhabTNVd0E2RFB5bTFSeHhnRy0zVXJrVnU5NERxY0xwNzdwd2RZekxabWRHZmVUeFE?oc=5
 
-Grand Theft Auto VI launches tomorrow, November 19
-The latest installment in the Grand Theft Auto series heads to the state of Leonida, home to the neon-soaked streets of Vice City and beyond.
-Jason and Lucia have always known the deck is stacked against them. But when an easy score goes wrong, they find themselves on the darkest side of the sunniest place in America, in the middle of a criminal conspiracy stretching across the state of Leonida — forced to rely on each other more than ever if they want to make it out alive.
-Grand Theft Auto VI arrives on PlayStation 5 Thursday, November 19, available at PlayStation Store.
-When the sun fades and the neon glows, everyone has something to gain — and more to lose
-The game is set in the state of Leonida, home to the neon-soaked streets of Vice City and beyond in the biggest, most immersive evolution of the series yet.
-Jason grew up around grifters and crooks. After a stint in the Army trying to shake off his troubled teens, he found himself in the Keys doing what he knows best, working for local drug runners. Meeting Lucia could be the best or worst thing to ever happen to him. Jason knows how he’d like it to turn out but right now, it’s hard to tell.
-Lucia’s father taught her to fight as soon as she could walk, and life has been coming at her swinging ever since. Fighting for her family landed her in the Leonida Penitentiary. Sheer luck got her out but now more than anything, Lucia wants the good life her mom has dreamed of since their days in Liberty City. Instead of half-baked fantasies, Lucia is prepared to take matters into her own hands.
-Leonida is made up of six regions: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, and Mount Kalaga. Here’s a closer look at what makes each region unique.
-The glamour, hustle, and greed of America captured in a single city. Each neighborhood has something to offer, from the pastel art deco hotels and bright white sands of Ocean Beach, to the bustling panaderías of Little Cuba and the bootleg brands of the Tisha-Wocka flea market, out to the VC Port, the cruise ship capital of the world. We’re a long way from the ’80s, but Vice City is still the sun and fun capital of America
-Life in this tropical archipelago isn’t flashy but it’s easy. Get your buzz on and pull up a deck chair but look out — you are right on the doorstep of some of the most beautiful and dangerous waters in all of America.
-You never know what lies beneath the surface of this primordial expanse. The gators may be the most famous attraction, but there are far deadlier predators and weirder discoveries among the mangroves.
-Cheap motels, shut-down attractions, and empty strip malls won’t bring the tourists back, but there’s a new economy in this once-popular vacation spot. It’s fueled by malt liquor, painkillers, and truck stop energy drinks.
-In the heart of Leonida, American industry and old school values still reign supreme — whatever the cost. The Allied Crystal sugar refinery provides the jobs, while the local biker gang provides almost everything else.
-A national landmark up against the state’s northern border, Mount Kalaga offers prime hunting, fishing, and off-road trails. In the lush surrounding backwoods, hillbilly mystics and paranoid radicals live far from the prying eyes of the government.
-Spanning stations including Classic Rock, Modern Hip-Hop, Pop, Metal, Dance, Latin, ‘80s, Electronic, Blues, Ballads, Talk Radio, and much more, Grand Theft Auto VI features the biggest and widest-ranging selection of in-game radio yet.
-Plus, for the first time ever, Grand Theft Auto VI introduces a series of on-demand podcasts for Jason and Lucia to experience beyond Leonida’s terrestrial radio, with both radio and podcasts available to listen to in vehicles and on foot through newly introduced headphones and earbuds connected to their smartphones.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
-Julia Galus Marketing Specialist, Silver Lining Interactive
-Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
-O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
-Jake Blunt Senior Community Manager, Jagex
-Anton Söderberg PR and Marketing Lead, Skyward Entertainment
-Eric Zheng Head of Where Winds Meet Publishing
+(só a manchete: a matéria não abriu)
 
-### blog.playstation.com (2026-11-18), selo sugerido confirmado
-Manchete: Grand Theft Auto VI launches tomorrow, November 19
-Link: https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/
+### gamepad.com.br (2026-12-02), selo sugerido rumor
+Manchete: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
+Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3em1oaFJuaFY3Xy16YWhabTNVd0E2RFB5bTFSeHhnRy0zVXJrVnU5NERxY0xwNzdwd2RZekxabWRHZmVUeFE?oc=5
 
-Grand Theft Auto VI launches tomorrow, November 19
-The latest installment in the Grand Theft Auto series heads to the state of Leonida, home to the neon-soaked streets of Vice City and beyond.
-Jason and Lucia have always known the deck is stacked against them. But when an easy score goes wrong, they find themselves on the darkest side of the sunniest place in America, in the middle of a criminal conspiracy stretching across the state of Leonida — forced to rely on each other more than ever if they want to make it out alive.
-Grand Theft Auto VI arrives on PlayStation 5 Thursday, November 19, available at PlayStation Store.
-When the sun fades and the neon glows, everyone has something to gain — and more to lose
-The game is set in the state of Leonida, home to the neon-soaked streets of Vice City and beyond in the biggest, most immersive evolution of the series yet.
-Jason grew up around grifters and crooks. After a stint in the Army trying to shake off his troubled teens, he found himself in the Keys doing what he knows best, working for local drug runners. Meeting Lucia could be the best or worst thing to ever happen to him. Jason knows how he’d like it to turn out but right now, it’s hard to tell.
-Lucia’s father taught her to fight as soon as she could walk, and life has been coming at her swinging ever since. Fighting for her family landed her in the Leonida Penitentiary. Sheer luck got her out but now more than anything, Lucia wants the good life her mom has dreamed of since their days in Liberty City. Instead of half-baked fantasies, Lucia is prepared to take matters into her own hands.
-Leonida is made up of six regions: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, and Mount Kalaga. Here’s a closer look at what makes each region unique.
-The glamour, hustle, and greed of America captured in a single city. Each neighborhood has something to offer, from the pastel art deco hotels and bright white sands of Ocean Beach, to the bustling panaderías of Little Cuba and the bootleg brands of the Tisha-Wocka flea market, out to the VC Port, the cruise ship capital of the world. We’re a long way from the ’80s, but Vice City is still the sun and fun capital of America
-Life in this tropical archipelago isn’t flashy but it’s easy. Get your buzz on and pull up a deck chair but look out — you are right on the doorstep of some of the most beautiful and dangerous waters in all of America.
-You never know what lies beneath the surface of this primordial expanse. The gators may be the most famous attraction, but there are far deadlier predators and weirder discoveries among the mangroves.
-Cheap motels, shut-down attractions, and empty strip malls won’t bring the tourists back, but there’s a new economy in this once-popular vacation spot. It’s fueled by malt liquor, painkillers, and truck stop energy drinks.
-In the heart of Leonida, American industry and old school values still reign supreme — whatever the cost. The Allied Crystal sugar refinery provides the jobs, while the local biker gang provides almost everything else.
-A national landmark up against the state’s northern border, Mount Kalaga offers prime hunting, fishing, and off-road trails. In the lush surrounding backwoods, hillbilly mystics and paranoid radicals live far from the prying eyes of the government.
-Spanning stations including Classic Rock, Modern Hip-Hop, Pop, Metal, Dance, Latin, ‘80s, Electronic, Blues, Ballads, Talk Radio, and much more, Grand Theft Auto VI features the biggest and widest-ranging selection of in-game radio yet.
-Plus, for the first time ever, Grand Theft Auto VI introduces a series of on-demand podcasts for Jason and Lucia to experience beyond Leonida’s terrestrial radio, with both radio and podcasts available to listen to in vehicles and on foot through newly introduced headphones and earbuds connected to their smartphones.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-Daniel Craig Principal Engineer, Graphics R&D, Sony Interactive Entertainment
-Julia Galus Marketing Specialist, Silver Lining Interactive
-Dongseok Oh Lead Director, Vindictus: Defying Fate, NEXON Korea
-O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
-Jake Blunt Senior Community Manager, Jagex
-Anton Söderberg PR and Marketing Lead, Skyward Entertainment
-Eric Zheng Head of Where Winds Meet Publishing
+(só a manchete: a matéria não abriu)
 
-Outras manchetes: Grand Theft Auto VI launches tomorrow, November 19 | Grand Theft Auto VI launches tomorrow, November 19
+Outras manchetes: GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br | GTA 6: Take-Two derruba 7.900 repositórios no GitHub em ofensiva contra portes para PC - gamepad.com.br
 
 
 ## Assunto 3
 
+### canaltech.com.br (2026-12-02), selo sugerido relato
+Manchete: Take-Two derruba 7.800 ports de GTA 6 para PC que estavam no GitHub
+Link: https://canaltech.com.br/games/take-two-derruba-7800-ports-de-gta-6-para-pc-que-estavam-no-github/
+
+Take-Two derruba 7.800 ports de GTA 6 para PC que estavam no GitHub
+Em uma ação sem precedentes, a Take-Two Interactive derrubou mais de 7.800 ports de GTA 6 para PC, principalmente na plataforma GitHub. Projetos conhecidos como “Leonida” e “Victory” tiveram de ser removidos por causa das leis de direitos autorais e licença de uso.
+Segundo o usuário “H4NK” nas redes sociais, o serviço da Microsoft recebeu 11 notificações oficiais da produtora. Além disso, desta vez a companhia mirou tanto em iniciativas grandes quanto pequenas do seu mais recente Grand Theft Auto — com o objetivo de não “sobrar nada”.
+Essas edições para os computadores se destacavam na comunidade. O Victory, por exemplo, aproveitava-se das tecnologias das GPUs NVIDIA GeForce RTX para apresentar recursos como o frame generation (o que ajuda a impulsionar o desempenho do título).
+Agora, os ports de GTA 6 buscam um novo lar. Entre eles, ScarlettPort já tem seu próprio launcher de Windows para burlar a decisão da Take-Two e do GitHub. AnyXboxX, Vice-Tray, klbf-lab e muitos outros esforços criados pelos fãs ainda estão sem um destino certo.
+Um aspecto curioso é que parte dessas versões foram criadas com base em uma build vazada do XBOX. Ainda assim, a publisher e a Rockstar Games também miraram em possíveis projetos feitos a partir do jogo de PlayStation 5 — o que pode envolver o desbloqueio do console da Sony.
+Ainda que o GitHub tenha aceitado a remoção dos mais de 7.800 projetos, ele não deixou a Take-Two Interactive em posição confortável. Alguns dos argumentos do documento formal foram rejeitados pela plataforma e isso ajudou a manter os ports disponíveis por algum tempo a mais do que o esperado.
+O ponto central da companhia norte-americana é que, para serem disponibilizados, as proteções de segurança do código do game no XBOX foram violadas. Como não foi apenas um pedido “simples” de direitos autorais, as exigências tiveram de passar por uma análise mais minuciosa.
+A Take-Two e a Rockstar investem bastante para manter o seu game disponível apenas no PlayStation 5 e XBOX Series. Contudo, o tiro saiu pela culatra, já que um site deixa jogar GTA 6 de graça pelo navegador, sem precisar de PS5 ou assinatura.
+
+### gamepad.com.br (2026-12-03), selo sugerido rumor
+Manchete: GitHub derruba 7.800 repositórios de GTA 6 enquanto Take-Two aperta o cerco - gamepad.com.br
+Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mWVY2dHlERU82THRQYVVBN0NpZUhBbWt6X3Vrbm5mQXJhbm9HclNnQ1VfbTJsNUdXNUgtRG9HVjk2dWVBMHc?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### gamepad.com.br (2026-12-03), selo sugerido rumor
+Manchete: GitHub derruba 7.800 repositórios de GTA 6 enquanto Take-Two aperta o cerco - gamepad.com.br
+Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mWVY2dHlERU82THRQYVVBN0NpZUhBbWt6X3Vrbm5mQXJhbm9HclNnQ1VfbTJsNUdXNUgtRG9HVjk2dWVBMHc?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Take-Two derruba 7.800 ports de GTA 6 para PC que estavam no GitHub | GTA 6 para PC: Take-Two derruba 7.800 repositórios do GitHub em ofensiva recorde - Adrenaline
+
+
+## Assunto 4
+
 ### Forbes (2026-12-02), selo sugerido rumor
 Manchete: GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes
 Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeFZZY1JvQjF2YS00WmU4ZXUybmFmY2R3bFUzWUVxdnF2aGhCYURaazUySmpaSVNpbTFrWmMtRDF6eVdnYjhncWpLeXhJb3haYmFrYW9KTjhuXzZHTG1fZk05TGhCeC0zd0ZUYTlFTGFiR2UyZmxxWHdDbEFzbDRBcjZuSXZqeHFhSlliWVV2dWV6Z0ljS1lBRV80anZsSTlFMFoxRzgyRVV4cFFuQjFPN2ptU3Jvd2pQU09oTU5aTDh6Q3FFWDFEc2p5Q2RRVHZiSnVQX2dIM1BZcnRzVDJNUUh0OGhhcFNUX1hreWk2Yw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Africa (2026-12-01), selo sugerido relato
+Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Africa
+Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQcWQzWlpZVlNpRmhianRncVAtRUpCY3c1b1lVNXVoTnFrVmoxeWZjM0dKeEZxam92UXBxLWpIenEzTC12NGxNZjB4T0FVai1UaGVVUUxZMVdQa2huTmFtREdhQ3M2WHBvSmVyajh3NS1uS0l2Y2lSbFRCY2VXU3QtMHo2cTUweFlEQkNnVHhiblVyUWVrYmhXMndjRzZodnE5N29tdUVvbnJJanZKMm41X0pQcXpwWE5IMzZTWjRYTQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -138,80 +100,87 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtae
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-11-30), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFBpcWlNRkdnZjFERUZaRjlkbm5UZ1pzUkdFeTJ4QzhhbWdnTDJUMDB5MkJBZWViaU9Jd0g5SDBpNjNEcEJuQUVEb3lVYm5SdUhrRC0yaXBZYzB5MjlnUkIwNGhMZHNYU2pUOWYtMnB6RUdGZ0x4R09MMzdn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN | GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN
-
-
-## Assunto 4
-
-### ign.com (2026-12-02), selo sugerido relato
-Manchete: GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline
-Link: https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline
-
-GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline
-Rockstar parent company Take-Two has filed a number of fresh DMCA notices with GitHub as part of a purge of unofficial GTA 6 PC port projects.
-Among the various takedowns is a DMCA takedown notice regarding Marvisak's VIctory repository, which was the code many of the GTA 6 PC port builds that were being worked on started from. Three of the projects that grew out of it (VIctory-NVIDIA, hyphennn's victory-fork, and a version for Apple Silicon Macs) were also targeted. GitHub has complied with Take-Two’s requests, shutting down 11 GTA 6 PC port projects all on December 1. GitHub applied each notice to the project's whole fork network, knocking out about 7,900 repositories in total.
-Fueled by AI, the homebrew scene is currently racing to release a PC port of GTA 6 using the leaked Xbox build that Cyberleek unleashed upon the internet last month as the starting point. Progress has been swift, with clips showing GTA 6 running on PC at a higher frame rate than on console, and one video even showing basic multiplayer.
-GitHub’s DMCA notices all include the same wording:
-“While GitHub did not find sufficient information to determine a valid anti-circumvention claim, we determined that this takedown notice contains other valid copyright claim(s).”
-There is also wording from Take-Two’s DMCA notices that hints at plans to release an official PC version of GTA 6 — something we all know is coming at some point — as well as the leak of a PS5 build in addition to the Xbox build from Cyberleek.
-“Beginning on or about November 20, 2026, unauthorized third parties have unlawfully obtained and distributed online proprietary Xbox and PlayStation 5 builds of GRAND THEFT AUTO VI. Furthermore, third parties are actively using GitHub to host and distribute the proceeds of their work to decompile, translate, and recompile these leaked console binaries into an unauthorized, functioning PC build of GRAND THEFT AUTO VI prior to Take-Two's commercial release.”
-Last week, the 15-year-old vibecoder behind one of the GTA 6 PC port projects Take-Two had previously shut down vowed to continue their work despite the potential for further action from the company. It remains unclear how these leaked builds of GTA 6 were obtained. Cyberleek, meanwhile, appears to remain at large.
-Take-Two takes issue with the common “bring your own files” defence we’ve seen so often from the homebrew community when it comes to unofficial ports of video games. The company insists the various projects all stem from the unauthorized GTA 6 Xbox build Cyberleek leaked online:
-"The instruction to ‘bring your own files’ attempts to shift the responsibility for supplying files to the user and to make it seems as if this is a general-purpose project. This is intentionally misleading — the timing of the project and its explicit focus on Grand Theft Auto establish that the 'files' the user must provide are the unauthorized GRAND THEFT AUTO VI files (Take-Two’s IP) in open distribution, and that the developers of the project are aware of this fact."
-It's not just GTA 6 itself that people are trying to port to PC. One of the projects Take-Two targeted was a remake of Street Trash 3 Dezombifier, one of the games Jason can play on his in-game PS5-alike JoySystem.
-Has Take-Two actually put a stop to the GTA 6 PC port effort? GitHub takedowns can only go so far, but it’s now up to the people behind the projects to consider filing counter notices to have their repos reinstated. According to GitHub’s DMCA policy, it will wait 10-14 days after receiving a counter notice then re-enable the content “unless the copyright owner initiates a legal action against you before then.” GitHub also advises anyone who plans to file a counter notice speak with a lawyer first.
-Take-Two stands to make billions of dollars more from the official PC release of GTA 6, so any unofficial version is a business risk. In a recent interview with IGN sister site RPS, former Rockstar North technical director Obbe Vermeij said Rockstar may be keen to port GTA 6 to PC as soon as possible due to the explosion of AI-generated clones and ports.
-Last month, ahead of the launch of GTA 6, Take-Two boss Strauss Zelnick responded to the threat of AI-assisted reverse-engineering and decompilation of games in an interview with IGN. He said he was taking the issue seriously, and insisted that fans will prefer to play GTA 6 officially, as Rockstar intended, over an unofficial PC version.
-IGN: We've seen hackers using AI to clone games much faster than ever before, even try to jailbreak consoles. And there is some concern about this leading to potentially GTA 6 being made available on PC unofficially or places that you aren't releasing it. I was just wondering how much of a threat this is to your business? And, is there anything meaningful you can do about it?
-Strauss Zelnick: I don't think it’s a financial matter, in terms of a threat to our business. I do think it’s a creative matter. It's important to everyone, our developers and our consumers alike, to deliver the experience Rockstar envisions. And at the same time, of course, we protect our intellectual property vigilantly. So we are focused on these concerns. We're not in the least cavalier about them. Technology is advancing quickly. And at the same time, I do think that pretty much everyone wants the Rockstar experience as Rockstar intended.
-IGN: Related, last week Anthropic confirmed they took steps to block Claude from reverse engineering video games. I would assume you would welcome that. And would you like to see other AI companies like OpenAI do the same thing to prevent people from using these powerful AI models to clone your games?
-Strauss Zelnick: I think all companies should be protecting intellectual property, their own and everyone else's. And if you're in the intellectual property business, which Anthropic is and OpenAI is, then it seems ironic on the one hand to stomp on someone else's IP and hope that yours is protected.
-During an investor-focused Q&A following the release of Take-Two’s latest financial report, attended by IGN, Zelnick was asked multiple times about the AI reverse-engineering problem. He, again, had strong words in response, suggesting Take-Two was ready to lawyer up.
-“This business has been largely immune to piracy concerns forever because of file sizes, complexity of piracy, being connected to servers and the like,” he began. “And undoubtedly, it would be very difficult to replicate the experience of consuming our game as intended because of technical limitations.
-“That said, it's going to become more of a challenge, as you said, and we're aware of that. So we are utterly focused on enhancing our technical defenses and enhancing our legal activities appropriately. And at the same time, without in any way being cavalier, every entertainment business that exists is subject to some element of piracy. So this is lik
-
-### IGN Portugal (2026-12-02), selo sugerido relato
-Manchete: GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub - IGN Portugal
-Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEFQNVA3YjZCcTIwcGYwWklfTEVBdms4Y1hHUTZUQUIyVm1EaktoRVRvSFc3LW51bW40UHpwWVJwNFpza3JUb2prMEdET2dJNXA5bXJRNmZvYWI4emVjSVBxSV85cmdKV0N6LWdqVE1zeHMzbV9takZRRTBPSWtTZjQ4R2cyWm9HeDNKZzBUSjNvbDlpY0ZHLVBkWGQ3d2NBRVNIUFVEazkyeHpZdTBvQ2NuWlY4QnYxcVV5ZmVoU1czV0lYN0MzN1kxYmttSExI?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Portugal (2026-12-02), selo sugerido relato
-Manchete: GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub - IGN Portugal
-Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEFQNVA3YjZCcTIwcGYwWklfTEVBdms4Y1hHUTZUQUIyVm1EaktoRVRvSFc3LW51bW40UHpwWVJwNFpza3JUb2prMEdET2dJNXA5bXJRNmZvYWI4emVjSVBxSV85cmdKV0N6LWdqVE1zeHMzbV9takZRRTBPSWtTZjQ4R2cyWm9HeDNKZzBUSjNvbDlpY0ZHLVBkWGQ3d2NBRVNIUFVEazkyeHpZdTBvQ2NuWlY4QnYxcVV5ZmVoU1czV0lYN0MzN1kxYmttSExI?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub - IGN Portugal | GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline
+Outras manchetes: GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE | GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE
 
 
 ## Assunto 5
 
-### IGN Brasil (2026-12-01), selo sugerido relato
-Manchete: Rockstar confirma que GTA 6 foi desenvolvido com atualizações futuras em mente - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaE1Tc2g1VGkwWjlwQWRWSDNTdmQtSlVlM05rSXJLUF9rZzlTVGN0Y0JGcUdSd3NFM09rZWl1SGdfTFNSdWRnOG01bGNSNFF1YlZaVFFQUVZNMHVsQVdzSUhNNG4zcUFiUWtRZXJ5eWN0U0pTN1ROQ3d5Qm1vdGpuVmtnbFk3OS1Ic05iQm5fWTFfb0Y5djNiWDlzSUFqcWIzMU5tc0dJSTMzdTZaWERrOVZZYm5fY2UyTkVQYWhkR1dudw?oc=5
+### ign.com (2026-12-02), selo sugerido relato
+Manchete: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
+Link: https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses
 
-(só a manchete: a matéria não abriu)
+GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs to Get Them
+"Bouta put this guy in a coffin for his fit."
+GTA 6 is full of so many customisation options that it's easy to lose yourself in them. Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees.
+However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat.
+But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs.
+For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently.
+The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses.
+This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store.
+"That poor fella is about to get decked endlessly for this tweet," said @AbeStopPlayin. "Bouta put this guy in a coffin for his fit," added @OKiZEMEdoki.
+This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly.
+more jason with glasses #GTAVI https://t.co/jzlKmR1WRH
+For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands.
+hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN
+It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened.
+@huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy
+The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim.
+@sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye
+So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but right now, it looks like the devs are just focused on bug fixes.
+We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5, guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1? Check out our Beginner's Guide - 67 Tips and Tricks, and make a note of the Best Free Weapons to Find Early. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.
+Rhiannon (she/her) is a freelance journalist who has been in the industry since 2019. She won MCV's Women in Games award in 2025 and adores RPGs. You can follow her on Bluesky at @rhithewitch.
 
-### IGN Portugal (2026-12-01), selo sugerido relato
-Manchete: Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal
-Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWNtY3VPSnZHdTVDbkIteEFGWlBRd1YtbXpLZEhwNHNVTjRQSWFJNFN3SGFUSmZwdU9rS1RwTm5BRmF4QUJfT2hZLUlqelZNREo0QktFWmRFOThZNUVGY19LTHNOaVd1c2MybHVTeTljVkNQYl9td2Y1a2lTMEpackFGeV9Lb0hLU1JVcDg3eVB4bnhrZWN6OGpZTzFSbERIVEJ5VmJRLTNSWU5MWXBYQWZMbXlnX0xhOHJtRlpXcnJKdw?oc=5
+### ign.com (2026-12-02), selo sugerido relato
+Manchete: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
+Link: https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses
 
-(só a manchete: a matéria não abriu)
+GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs to Get Them
+"Bouta put this guy in a coffin for his fit."
+GTA 6 is full of so many customisation options that it's easy to lose yourself in them. Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees.
+However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat.
+But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs.
+For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently.
+The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses.
+This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store.
+"That poor fella is about to get decked endlessly for this tweet," said @AbeStopPlayin. "Bouta put this guy in a coffin for his fit," added @OKiZEMEdoki.
+This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly.
+more jason with glasses #GTAVI https://t.co/jzlKmR1WRH
+For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands.
+hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN
+It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened.
+@huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy
+The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim.
+@sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye
+So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but right now, it looks like the devs are just focused on bug fixes.
+We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5, guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1? Check out our Beginner's Guide - 67 Tips and Tricks, and make a note of the Best Free Weapons to Find Early. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.
+Rhiannon (she/her) is a freelance journalist who has been in the industry since 2019. She won MCV's Women in Games award in 2025 and adores RPGs. You can follow her on Bluesky at @rhithewitch.
 
-### IGN Portugal (2026-12-01), selo sugerido relato
-Manchete: Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal
-Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWNtY3VPSnZHdTVDbkIteEFGWlBRd1YtbXpLZEhwNHNVTjRQSWFJNFN3SGFUSmZwdU9rS1RwTm5BRmF4QUJfT2hZLUlqelZNREo0QktFWmRFOThZNUVGY19LTHNOaVd1c2MybHVTeTljVkNQYl9td2Y1a2lTMEpackFGeV9Lb0hLU1JVcDg3eVB4bnhrZWN6OGpZTzFSbERIVEJ5VmJRLTNSWU5MWXBYQWZMbXlnX0xhOHJtRlpXcnJKdw?oc=5
+### ign.com (2026-12-02), selo sugerido relato
+Manchete: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
+Link: https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses
 
-(só a manchete: a matéria não abriu)
+GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs to Get Them
+"Bouta put this guy in a coffin for his fit."
+GTA 6 is full of so many customisation options that it's easy to lose yourself in them. Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees.
+However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat.
+But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs.
+For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently.
+The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses.
+This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store.
+"That poor fella is about to get decked endlessly for this tweet," said @AbeStopPlayin. "Bouta put this guy in a coffin for his fit," added @OKiZEMEdoki.
+This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly.
+more jason with glasses #GTAVI https://t.co/jzlKmR1WRH
+For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands.
+hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN
+It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened.
+@huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy
+The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim.
+@sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye
+So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but right now, it looks like the devs are just focused on bug fixes.
+We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5, guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1? Check out our Beginner's Guide - 67 Tips and Tricks, and make a note of the Best Free Weapons to Find Early. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.
+Rhiannon (she/her) is a freelance journalist who has been in the industry since 2019. She won MCV's Women in Games award in 2025 and adores RPGs. You can follow her on Bluesky at @rhithewitch.
 
-Outras manchetes: Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal | Mapa de GTA 6 foi desenhado para receber expansões no futuro, confirma Rockstar - IGN Portugal
+Outras manchetes: GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them | GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them
 
 
 ## Assunto 6
@@ -340,40 +309,22 @@ Outras manchetes: GTA 6 recompilers and vibe-coders implore AI chatbots to 'work
 
 ## Assunto 8
 
-### eurogamer.net (2026-11-24), selo sugerido relato
-Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
+### tmc.com.br (2026-12-02), selo sugerido rumor
+Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e lembra GTA 6 - tmc.com.br
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnpDN3VhTFJrOVEwSk0yX053anV1eEFRa3NqVVlGRFFHZGhvSmJQSklxQkdQTFYzV2lyOXppRW1kWjhYRlNXUHJUaHd4YV9XcHEtN3hDbWF4SjNOUi1LcUZXdFNyMTNTSVozS1dMbjQ5b1VOVXdtMk50WlFtRDl0SG9BN3dzeDBZMlVuS0Zn?oc=5
 
-Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
-These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
-Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
-Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
-Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
-If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
+(só a manchete: a matéria não abriu)
 
-### eurogamer.net (2026-11-24), selo sugerido relato
-Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
+### UOL (2026-12-01), selo sugerido relato
+Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5
 
-Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
-These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
-Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
-Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
-Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
-If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
+(só a manchete: a matéria não abriu)
 
-### eurogamer.net (2026-11-24), selo sugerido relato
-Manchete: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-Link: https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks
+### UOL (2026-12-01), selo sugerido relato
+Manchete: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5
 
-Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
-For those of you out there in love with Grand Theft Auto 6's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album.
-These tracks, available via streaming services, include songs from artists like HEALTH, Denzel Curry, Playboi Carti, and more. You can find the full track list on the official Rockstar Games music website.
-Some of these artists played a significant role in the game. Justice, for example, helped compose the game's original soundtrack and several of their tracks appear throughout the game. There are others, too.
-Both Sexyy Red and Denzel Curry voice characters in the game's later chapters. Others like Kodack Black and Freddie Gibbs also show up, too - that's not to mention the huge number of musicians who make an appearance in the game's many radio stations. If you listen through those, you'll hear the voices of Keith Richards, Lana Del Ray, The Alchemist and others.
-Musical talent also played an additional role in creating the TV advertisements and shows you can watch in the game. Zack Fox is one example, as is Weird Al Yankovic. Both wrote parts of the game's enticing and absurd big screen entertainment - which makes sense given the pair's shared comedy background.
-If you're playing through the game right now, you may benefit from Eurogamer's GTA 6 walkthrough, as well as the full list of GTA 6 cheats.
+(só a manchete: a matéria não abriu)
 
-Outras manchetes: Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more | Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more
+Outras manchetes: Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL | Filme de Fernando Meirelles com Pattinson ganha trailer e 'lembra' GTA 6 - UOL
