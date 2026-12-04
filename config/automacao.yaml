@@ -10,6 +10,10 @@ radar:
     - {q: "GTA VI Rockstar", idioma: en}
     - {q: "Grand Theft Auto VI", idioma: en}
     - {q: "The Game Awards 2026", idioma: en}
+    # GTA Online (03/12): carro grátis, bônus e desconto da semana viraram o Reel mais visto da página
+    - {q: "GTA Online", idioma: pt}
+    - {q: "GTA Online bonuses this week", idioma: en}
+    - {q: "GTA Online free car", idioma: en}
   # Feeds dos próprios sites (o link abre a matéria; o redator lê o texto). Só entra o que fala de GTA 6.
   feeds_diretos:
     - https://blog.playstation.com/feed/
@@ -25,7 +29,7 @@ radar:
     - https://www.gamesradar.com/feeds/all/
     - https://www.pushsquare.com/feeds/latest
     - https://www.pcgamer.com/rss/
-  filtro_diretos: 'gta\s*(6|vi)\b|grand theft auto vi|rockstar games'
+  filtro_diretos: 'gta\s*(6|vi)\b|grand theft auto vi|rockstar games|gta\s*online'
   # Domínio da fonte -> selo sugerido. O Claude confere antes de usar.
   fontes:
     confirmado: [rockstargames.com, take2games.com, blog.playstation.com, playstation.com, news.xbox.com,

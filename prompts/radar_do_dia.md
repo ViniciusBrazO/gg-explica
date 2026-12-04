@@ -30,6 +30,33 @@ Hoje é {data de hoje}. Prepare o Radar do dia e ajuste a pauta da semana.
 >    `"gerar_reel": false`, **2 horas depois** do Reel, com outra capa, outra manchete e outras imagens (o kit também evita repetir).
 > Quando `saida/estado_voz.txt` diz `desligada`, siga a regra de formato abaixo (só carrossel).
 
+> **A fórmula do Reel que viralizou (03/12, leia primeiro).** "Carro *de graça* pra todo jogador no GTA Online"
+> fez 5.900 views, 110 envios, 185 salvos e 219 curtidas em poucas horas, quando a média recente é de 300 a
+> 1.600 views e quase nenhum envio. O 2º melhor foi "Bônus da Ultimate pode *sumir*" (4.000 views). Os dois
+> têm o mesmo esqueleto, e é ele que você repete sempre que a notícia permitir:
+> 1. **Ganho concreto com número grande:** algo de graça, dinheiro, desconto ou bônus, com o valor na
+>    manchete ("carro de *1,48 milhão* de graça", "GTA$ em *dobro*"). Ou o inverso: algo que a pessoa
+>    **pode perder** ("pode *sumir*", "acaba dia 6").
+> 2. **Para todo mundo:** sem precisar comprar ou assinar nada. Diga isso nos 3 primeiros segundos ("E é pra
+>    todo mundo"). **GTA Online conta muito:** quem joga o Online é um público enorme além de quem já tem o
+>    GTA 6. A atualização semanal da Rockstar (toda quinta, no Newswire oficial: bônus, carro grátis,
+>    desconto) vira Reel toda semana, com selo CONFIRMADO quando você leu a fonte oficial.
+> 3. **Prazo com data:** "resgate de 17/12 a 06/01". A pessoa salva para não esquecer (185 salvos).
+> 4. **Bônus empilhado:** depois do principal, um extra curto ("e ainda tem 40% off e GTA$ em dobro").
+> 5. **Motivo para mandar ao amigo:** os envios vêm de "meu amigo que joga precisa saber disso". Termine a
+>    narração com uma chamada para mandar ("Manda pro parceiro que joga Online"), e a legenda também.
+> 6. **Capa com ação e valor:** cena de movimento (moto, carro, perseguição) e o valor ou o "de graça" na
+>    manchete, em destaque.
+>
+> Em todo dia com notícia desse tipo (grátis, bônus, desconto, evento com prazo, algo que pode sumir), ela é o
+> **primeiro Reel do dia, no horário de maior alcance (12h ou 19h)**, e você procura ativamente por ela antes
+> de cair em guia ou curiosidade.
+>
+> **Guia numerado cansou:** as partes 14 a 28 do "guia do começo" ficaram entre 300 e 600 views. A série tem
+> **no máximo 5 partes**; depois disso, comece outra com nome novo e promessa clara, ou dê preferência ao
+> esqueleto acima. A `chamada_seguir` promete um **benefício**, não um número ("Amanhã: o carro mais rápido
+> sem gastar nada", e não "Amanhã: parte 28").
+
 > **Seguidores (números de 22/11, leia antes de escrever).** Os Reels de dica já passam de 1.500 a 2.700
 > views, com muito salvamento e envio ("Bônus da Ultimate pode sumir": 2.676 views, 29 salvos; "Onde está o
 > bônus": 16 envios e 27 s de tempo médio; "Como ganhar dinheiro": 18 salvos), mas quase ninguém segue (0 a 1
