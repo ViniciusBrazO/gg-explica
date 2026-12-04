@@ -954,5 +954,13 @@
     "situacao": "agendado",
     "message_id": 936,
     "enviado": "2026-12-04T07:20:25.942346"
+  },
+  "691272f92f": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-04_gg_explica.json",
+    "video": "radar_2026-12-04_atalhos_controle_reel",
+    "impressao": "09758bb25204",
+    "situacao": "agendado",
+    "message_id": 954,
+    "enviado": "2026-12-04T17:15:03.513542"
   }
 }

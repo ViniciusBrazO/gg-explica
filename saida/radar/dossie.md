@@ -5,25 +5,25 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### PlayStation.Blog (2026-12-03), selo sugerido confirmado
-Manchete: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
-Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBWThNbUpIQUhJMEMwd3JCRGNHcV9peFBPZzBYbGVTbFVOLTJGNzhDYUExdVBsSmdMMkthM2xLLWY5OW1td0VOVmF0SVUtQWdwZ1hrR1c0UHRLUzZ4ZndnSnY3TGZ2TEFNTWltSXlTUlMyazZrSWJiMWxQLTJOV2tnellIZ01fc0xNNjNGM25BVXRvblFB?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### PlayStation.Blog (2026-12-03), selo sugerido confirmado
-Manchete: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
-Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBWThNbUpIQUhJMEMwd3JCRGNHcV9peFBPZzBYbGVTbFVOLTJGNzhDYUExdVBsSmdMMkthM2xLLWY5OW1td0VOVmF0SVUtQWdwZ1hrR1c0UHRLUzZ4ZndnSnY3TGZ2TEFNTWltSXlTUlMyazZrSWJiMWxQLTJOV2tnellIZ01fc0xNNjNGM25BVXRvblFB?oc=5
-
-(só a manchete: a matéria não abriu)
-
 ### Saiga NAK (2026-12-04), selo sugerido rumor
 Manchete: Winners of the “PlayStation Partner Awards 2026 Japan Asia” Announced! “ARC Raiders,” “Red Desert,” and “BIOHAZARD requiem” Win the GRAND AWARD - Saiga NAK
 Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOVXJLbXVBazJSOGt5NzctajU5dHF2M3RWdXlPMWVvelEtQkYwejFQN25kSW94WDlSbFYtUE56eHVJN1JrLXJxbjZ4QWNFdkh2TWdlWUtVWWVGenVNYS1pdWxkeGhRN3JsdVhpUzhkOFpjcmlBaVVwdFEwOWNySW10SU9SU215YWRyRlVLZ3pleVljOUFJbjhaaFdRVnJzR3lCeDFJbk5XZU9zZ1gzMDhjWtIBtgFBVV95cUxOeGZ0OGVlZU9RalllbW1MSF8wVXZEdnRtTElhVE5mQXdBOTBEbUh3UGlmY05OQjlybVdPM01vVjVoeGsxSHZjc09ib21FTzYwcnc5VExNeDdTUENPWFVMTXBhcnVDRHgyQmYzOEtOQzZSRTE0OHcydjl1aVhMWVVkUmpmZXNhQzZFZXNIZml6eFF3RDBmMDVxVnF6SWVJektPeHRlMG54Rl9SWEdUdE1KcExvMVplZw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog | PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
+### Saiga NAK (2026-12-04), selo sugerido rumor
+Manchete: Winners of the “PlayStation Partner Awards 2026 Japan Asia” Announced! “ARC Raiders,” “Red Desert,” and “BIOHAZARD requiem” Win the GRAND AWARD - Saiga NAK
+Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGZ0OGVlZU9RalllbW1MSF8wVXZEdnRtTElhVE5mQXdBOTBEbUh3UGlmY05OQjlybVdPM01vVjVoeGsxSHZjc09ib21FTzYwcnc5VExNeDdTUENPWFVMTXBhcnVDRHgyQmYzOEtOQzZSRTE0OHcydjl1aVhMWVVkUmpmZXNhQzZFZXNIZml6eFF3RDBmMDVxVnF6SWVJektPeHRlMG54Rl9SWEdUdE1KcExvMVplZ9IBtgFBVV95cUxOeGZ0OGVlZU9RalllbW1MSF8wVXZEdnRtTElhVE5mQXdBOTBEbUh3UGlmY05OQjlybVdPM01vVjVoeGsxSHZjc09ib21FTzYwcnc5VExNeDdTUENPWFVMTXBhcnVDRHgyQmYzOEtOQzZSRTE0OHcydjl1aVhMWVVkUmpmZXNhQzZFZXNIZml6eFF3RDBmMDVxVnF6SWVJektPeHRlMG54Rl9SWEdUdE1KcExvMVplZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Saiga NAK (2026-12-04), selo sugerido rumor
+Manchete: Winners of the “PlayStation Partner Awards 2026 Japan Asia” Announced! “ARC Raiders,” “Red Desert,” and “BIOHAZARD requiem” Win the GRAND AWARD - Saiga NAK
+Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGZ0OGVlZU9RalllbW1MSF8wVXZEdnRtTElhVE5mQXdBOTBEbUh3UGlmY05OQjlybVdPM01vVjVoeGsxSHZjc09ib21FTzYwcnc5VExNeDdTUENPWFVMTXBhcnVDRHgyQmYzOEtOQzZSRTE0OHcydjl1aVhMWVVkUmpmZXNhQzZFZXNIZml6eFF3RDBmMDVxVnF6SWVJektPeHRlMG54Rl9SWEdUdE1KcExvMVplZ9IBtgFBVV95cUxOeGZ0OGVlZU9RalllbW1MSF8wVXZEdnRtTElhVE5mQXdBOTBEbUh3UGlmY05OQjlybVdPM01vVjVoeGsxSHZjc09ib21FTzYwcnc5VExNeDdTUENPWFVMTXBhcnVDRHgyQmYzOEtOQzZSRTE0OHcydjl1aVhMWVVkUmpmZXNhQzZFZXNIZml6eFF3RDBmMDVxVnF6SWVJektPeHRlMG54Rl9SWEdUdE1KcExvMVplZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Winners of the “PlayStation Partner Awards 2026 Japan Asia” Announced! “ARC Raiders,” “Red Desert,” and “BIOHAZARD requiem” Win the GRAND AWARD - Saiga NAK | Winners of the “PlayStation Partner Awards 2026 Japan Asia” Announced! “ARC Raiders,” “Red Desert,” and “BIOHAZARD requiem” Win the GRAND AWARD - Saiga NAK
 
 
 ## Assunto 2
@@ -42,7 +42,7 @@ Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTBZbkp2X0NsdHM5ZUl0U
 
 ### Rockstar Games (2026-12-03), selo sugerido confirmado
 Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
+Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTBZbkp2X0NsdHM5ZUl0UU9nNTdMUXJwTEVUN1BmTDlpV0oxRkhmYlRxbzdqQ3B4LVhTdTdBbEN1M2dBV2dVZGxjSmp2cnIzSHp4YXp3UVFmYXdsamlFWlZydG81d2JrMU9SMFFjU29UX3J3NEh6a1VuYy1DVDQ3akFjclVmN2d6RjYtVjEwdzlVUGVnV0k5MndtYUdkUGMxZTBWbWNuVU9OVXhqVk9MU0hqbHc4bDdOU0szMnVkT1hsQmRsYWsxS2swaFZBamJGdmxqWE5uaVNYcVRWT09LaEQyT2prQjRIOWd0bFozNDJPUHZ3YXNoaWFyaENvaWlOTzFJdndsdFdVZkQyZWpTSXNvclFCN0FTZFJfYnJBQXdoeWpBVTNnNG1GV05oaVM2b0lERmFEM1Q?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -50,29 +50,6 @@ Outras manchetes: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroC
 
 
 ## Assunto 3
-
-### Wotpack.ru (2026-12-01), selo sugerido rumor
-Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
-Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Wotpack.ru (2026-12-01), selo sugerido rumor
-Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
-Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Wotpack.ru (2026-12-01), selo sugerido rumor
-Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
-Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru | The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
-
-
-## Assunto 4
 
 ### Rockstar Games (2026-12-03), selo sugerido confirmado
 Manchete: Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games
@@ -93,6 +70,29 @@ Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2FfREpYaW9qTDUwdEhNQ
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games | Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games
+
+
+## Assunto 4
+
+### Wotpack.ru (2026-12-01), selo sugerido rumor
+Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Wotpack.ru (2026-12-01), selo sugerido rumor
+Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Wotpack.ru (2026-12-01), selo sugerido rumor
+Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEUkdGOFU0Tkl1bUFqMUtRenFLMmhJR0VlcUlIellubzV6THNjX0JBcG12ekpqRHRuTGJNaTljcGhhd0d3RHhydUpzV0RINWJaalozQ1hIRGtvMldkVERDUjh0eUQwSUJtTFFkbkVSclpvcEh0LTZHVzZiQ2hkRTlVN3JWU1VrTHRXbA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru | The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
 
 
 ## Assunto 5
@@ -120,48 +120,48 @@ Outras manchetes: Rockstar intensifica ação contra versões de GTA 6 para PC: 
 
 ## Assunto 6
 
-### GameWatcher (2026-12-04), selo sugerido rumor
-Manchete: The Witcher 4 Teased for The Game Awards – What Should We Expect? - GameWatcher
-Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1wdUR4a2MxekNNaXRyWDhDbEhMWUhucFRYVDVfM0JoOElmVkloQUFvdWlYaHg0RmlaM1l2WnRqTDAxODRTNUtIZmhtX0VmcnFackI0ZXBSTTZmS3k3TnBXZ1QxdWU2R0JhX1FVLWVXRjd5Zw?oc=5
+### GameRant (2026-12-04), selo sugerido rumor
+Manchete: Predicting the MAJOR Game Reveals at The Game Awards 2026 - GameRant
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3NkaTE0VUZsbjlRNHBPQ1BLVVd6RURhQzBFNTJ5Nzc4bGJYOV8wVWRWc1pOcjhGNHJhVDVUQmJQVE96SmhqaEVTTzJSc1RCSVQ4SDRBMEh4TGZmcWMxUXU4ekNQZjBuR3kxY2dMc202Zl9HZWI3b000RnRCbHotdHZlRHlXa1lZOEsxdjNR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### NeoTeo (2026-12-03), selo sugerido rumor
-Manchete: The Witcher 4 Game Awards Tease: What It Suggests - NeoTeo
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1wS0tMbzBrcTlZcUZIOTJpX0N1VlhRelM4SEQ2d0FPZzROd2pBX1k1c0NyYXp4SWtCVVFFb3l3YkRBbVNCMU1NOWNEYUxwdm1FRnplZm9pekxUVUpmU3F0QnB5QzJGc18tYWNvYWs2SGNJaFlnMFVNSy1xTjBadHM?oc=5
+### IGN India (2026-12-04), selo sugerido relato
+Manchete: We Predict What Will Be Revealed at The Game Awards 2026 - Next-Gen Console Watch - IGN India
+Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxOUnh6ZXhKTENqdzNrcUdSZkIyNkotTkVkb0RLOG4tek5qMlkzNUJhTVF1aFFqTE9GVDNoSkFvOUZFZGx3TjhUS1VtN0M1cmtxTEtZNW51TzVEel9IT2NDMHNoeEdRSEM2UTlpOE9vMjNKZDVxRnVrWFZoNmRIcnBDSExmc1BhQ0xsX3VGUDN0cUdYeWowQUcyb2oydjlFRlU3bHZYU3AyeWRsQWw0aU1HN1RFdGE0VkV1bnhwd0dqanBhTl8xcGc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### NeoTeo (2026-12-03), selo sugerido rumor
-Manchete: The Witcher 4 Game Awards Tease: What It Suggests - NeoTeo
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1wS0tMbzBrcTlZcUZIOTJpX0N1VlhRelM4SEQ2d0FPZzROd2pBX1k1c0NyYXp4SWtCVVFFb3l3YkRBbVNCMU1NOWNEYUxwdm1FRnplZm9pekxUVUpmU3F0QnB5QzJGc18tYWNvYWs2SGNJaFlnMFVNSy1xTjBadHM?oc=5
+### IGN India (2026-12-04), selo sugerido relato
+Manchete: We Predict What Will Be Revealed at The Game Awards 2026 - Next-Gen Console Watch - IGN India
+Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxOUnh6ZXhKTENqdzNrcUdSZkIyNkotTkVkb0RLOG4tek5qMlkzNUJhTVF1aFFqTE9GVDNoSkFvOUZFZGx3TjhUS1VtN0M1cmtxTEtZNW51TzVEel9IT2NDMHNoeEdRSEM2UTlpOE9vMjNKZDVxRnVrWFZoNmRIcnBDSExmc1BhQ0xsX3VGUDN0cUdYeWowQUcyb2oydjlFRlU3bHZYU3AyeWRsQWw0aU1HN1RFdGE0VkV1bnhwd0dqanBhTl8xcGc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Witcher 4 Game Awards Tease: What It Suggests - NeoTeo | The Witcher 4 New Trailer Expected At The Game Awards 2026 - Tech4Gamers
+Outras manchetes: We Predict What Will Be Revealed at The Game Awards 2026 - Next-Gen Console Watch - IGN India | We Predict What Will Be Revealed at The Game Awards 2026 - Next-Gen Console Watch - IGN
 
 
 ## Assunto 7
 
-### GameDaily (2026-12-04), selo sugerido rumor
-Manchete: Will The Game Awards Finally Reveal Gameplay for The Witcher 4? - GameDaily
-Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE9fSnJrU0FwNkFfVlFmc2pNNFFWMVRFSGpsSGZocjBGNW9jV2oyajB0TjJ3aEZZMmNPaU5GSVEtbUt5WlJGejNpS1hadEUxcTlXRi0wbGFnSFpMemY4bmo4NEIyQ04xZVAyLW9QQmcxU1VCcHMyR09GTHEwNEY?oc=5
+### Game News Plus (2026-12-04), selo sugerido rumor
+Manchete: The Witcher 4 Hinted for The Game Awards 2026 on December 10 - Game News Plus
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW1ONzlTU2dzWkJiS196WDBuNFctb29qd090WGNfWUNxZzBkYlhNaHVmYzBpN1pFR2k3OWplOE9VNmZiUl9TWXZITWFES3FqbWZSMTNjYkx3S2RTWjZXOEdwX3pib0NkSC1VVTE5VEVCYjlxTjROakZzeHpBUm9ENFU5LTY2WTVNR3d1T1BMczRCVmNfZW5GdU1QQ3BrZ1hERzNEakVDaFl6RHQ4TGNiR2tNb2g0TXhR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Limapagi (2026-12-03), selo sugerido rumor
-Manchete: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
-Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NWVGNDI4dk9aUFUyYWI1ZG5kaklkcnVENWttbnZyLURUTlQ1RDFWN1ZYY1dPU0NrMVFEN1I0RVV2aDY5dmk5VkVPRVFBRmloc20wZHlXN2FtLVBwTDlnWExBQ2FHNE9E?oc=5
+### Digg (2026-12-04), selo sugerido rumor
+Manchete: The Game Awards 2026 starts December 10. UK bedtimes, look away - Digg
+Link: https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsT0h0VTAxaUZuR1Q5MlJ4QUJ1cmV4dDdVSDg3aGVtYk9NUmcxblZzWkUwenRGcjBVVmlITjdWdDJ5UnU5Qkg0?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Limapagi (2026-12-03), selo sugerido rumor
-Manchete: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
-Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NWVGNDI4dk9aUFUyYWI1ZG5kaklkcnVENWttbnZyLURUTlQ1RDFWN1ZYY1dPU0NrMVFEN1I0RVV2aDY5dmk5VkVPRVFBRmloc20wZHlXN2FtLVBwTDlnWExBQ2FHNE9E?oc=5
+### Digg (2026-12-04), selo sugerido rumor
+Manchete: The Game Awards 2026 starts December 10. UK bedtimes, look away - Digg
+Link: https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsT0h0VTAxaUZuR1Q5MlJ4QUJ1cmV4dDdVSDg3aGVtYk9NUmcxblZzWkUwenRGcjBVVmlITjdWdDJ5UnU5Qkg0?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi | Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
+Outras manchetes: The Game Awards 2026 starts December 10. UK bedtimes, look away - Digg | The Game Awards 2026 starts December 10. UK bedtimes, look away - Digg
 
 
 ## Assunto 8
