@@ -1,32 +1,55 @@
-# Dossiê do radar (03/12/2026)
+# Dossiê do radar (04/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
 
 ## Assunto 1
 
-### FinancialContent (2026-12-03), selo sugerido rumor
-Manchete: PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent
-Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOTV9OUm1kNXZJMngxcVlneEQ5MThlSDNXTzdDamRZNS15MWt3eTMwUmt4M0ItNHBscnB0dXBqa1Jyc05RbS1FVU5lSG1yUkZVeFdGWXUzdGc5d09ITEpnOGFtV2lxaDNpa3pXaFIzc0ZQTVJJb19nNzljSDYzZ0ZxZE5yMTFEdENfY0ZsUFJrQlZoQ00xdHRETE1Zaml6MFpycGw0OUs0eUotZF9MU3RLak5USGNpSW9aSll5NXhR?oc=5
+### PlayStation.Blog (2026-12-03), selo sugerido confirmado
+Manchete: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBWThNbUpIQUhJMEMwd3JCRGNHcV9peFBPZzBYbGVTbFVOLTJGNzhDYUExdVBsSmdMMkthM2xLLWY5OW1td0VOVmF0SVUtQWdwZ1hrR1c0UHRLUzZ4ZndnSnY3TGZ2TEFNTWltSXlTUlMyazZrSWJiMWxQLTJOV2tnellIZ01fc0xNNjNGM25BVXRvblFB?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FinancialContent (2026-12-03), selo sugerido rumor
-Manchete: PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent
-Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOTV9OUm1kNXZJMngxcVlneEQ5MThlSDNXTzdDamRZNS15MWt3eTMwUmt4M0ItNHBscnB0dXBqa1Jyc05RbS1FVU5lSG1yUkZVeFdGWXUzdGc5d09ITEpnOGFtV2lxaDNpa3pXaFIzc0ZQTVJJb19nNzljSDYzZ0ZxZE5yMTFEdENfY0ZsUFJrQlZoQ00xdHRETE1Zaml6MFpycGw0OUs0eUotZF9MU3RLak5USGNpSW9aSll5NXhR?oc=5
+### PlayStation.Blog (2026-12-03), selo sugerido confirmado
+Manchete: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXMzUlQ2aTQ4R01qaXFBWThNbUpIQUhJMEMwd3JCRGNHcV9peFBPZzBYbGVTbFVOLTJGNzhDYUExdVBsSmdMMkthM2xLLWY5OW1td0VOVmF0SVUtQWdwZ1hrR1c0UHRLUzZ4ZndnSnY3TGZ2TEFNTWltSXlTUlMyazZrSWJiMWxQLTJOV2tnellIZ01fc0xNNjNGM25BVXRvblFB?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FinancialContent (2026-12-03), selo sugerido rumor
-Manchete: PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent
-Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOTV9OUm1kNXZJMngxcVlneEQ5MThlSDNXTzdDamRZNS15MWt3eTMwUmt4M0ItNHBscnB0dXBqa1Jyc05RbS1FVU5lSG1yUkZVeFdGWXUzdGc5d09ITEpnOGFtV2lxaDNpa3pXaFIzc0ZQTVJJb19nNzljSDYzZ0ZxZE5yMTFEdENfY0ZsUFJrQlZoQ00xdHRETE1Zaml6MFpycGw0OUs0eUotZF9MU3RLak5USGNpSW9aSll5NXhR?oc=5
+### Saiga NAK (2026-12-04), selo sugerido rumor
+Manchete: Winners of the “PlayStation Partner Awards 2026 Japan Asia” Announced! “ARC Raiders,” “Red Desert,” and “BIOHAZARD requiem” Win the GRAND AWARD - Saiga NAK
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOVXJLbXVBazJSOGt5NzctajU5dHF2M3RWdXlPMWVvelEtQkYwejFQN25kSW94WDlSbFYtUE56eHVJN1JrLXJxbjZ4QWNFdkh2TWdlWUtVWWVGenVNYS1pdWxkeGhRN3JsdVhpUzhkOFpjcmlBaVVwdFEwOWNySW10SU9SU215YWRyRlVLZ3pleVljOUFJbjhaaFdRVnJzR3lCeDFJbk5XZU9zZ1gzMDhjWtIBtgFBVV95cUxOeGZ0OGVlZU9RalllbW1MSF8wVXZEdnRtTElhVE5mQXdBOTBEbUh3UGlmY05OQjlybVdPM01vVjVoeGsxSHZjc09ib21FTzYwcnc5VExNeDdTUENPWFVMTXBhcnVDRHgyQmYzOEtOQzZSRTE0OHcydjl1aVhMWVVkUmpmZXNhQzZFZXNIZml6eFF3RDBmMDVxVnF6SWVJektPeHRlMG54Rl9SWEdUdE1KcExvMVplZw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent | PlayToEarn Blockchain Game Awards 2026: Winners Announced - FinancialContent
+Outras manchetes: PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog | PlayStation Partner Awards 2026 Japan Asia winners announced - PlayStation.Blog
 
 
 ## Assunto 2
+
+### Rockstar Games (2026-12-03), selo sugerido confirmado
+Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTBZbkp2X0NsdHM5ZUl0UU9nNTdMUXJwTEVUN1BmTDlpV0oxRkhmYlRxbzdqQ3B4LVhTdTdBbEN1M2dBV2dVZGxjSmp2cnIzSHp4YXp3UVFmYXdsamlFWlZydG81d2JrMU9SMFFjU29UX3J3NEh6a1VuYy1DVDQ3akFjclVmN2d6RjYtVjEwdzlVUGVnV0k5MndtYUdkUGMxZTBWbWNuVU9OVXhqVk9MU0hqbHc4bDdOU0szMnVkT1hsQmRsYWsxS2swaFZBamJGdmxqWE5uaVNYcVRWT09LaEQyT2prQjRIOWd0bFozNDJPUHZ3YXNoaWFyaENvaWlOTzFJdndsdFdVZkQyZWpTSXNvclFCN0FTZFJfYnJBQXdoeWpBVTNnNG1GV05oaVM2b0lERmFEM1Q?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-03), selo sugerido confirmado
+Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTBZbkp2X0NsdHM5ZUl0UU9nNTdMUXJwTEVUN1BmTDlpV0oxRkhmYlRxbzdqQ3B4LVhTdTdBbEN1M2dBV2dVZGxjSmp2cnIzSHp4YXp3UVFmYXdsamlFWlZydG81d2JrMU9SMFFjU29UX3J3NEh6a1VuYy1DVDQ3akFjclVmN2d6RjYtVjEwdzlVUGVnV0k5MndtYUdkUGMxZTBWbWNuVU9OVXhqVk9MU0hqbHc4bDdOU0szMnVkT1hsQmRsYWsxS2swaFZBamJGdmxqWE5uaVNYcVRWT09LaEQyT2prQjRIOWd0bFozNDJPUHZ3YXNoaWFyaENvaWlOTzFJdndsdFdVZkQyZWpTSXNvclFCN0FTZFJfYnJBQXdoeWpBVTNnNG1GV05oaVM2b0lERmFEM1Q?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-03), selo sugerido confirmado
+Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games | Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
+
+
+## Assunto 3
 
 ### Wotpack.ru (2026-12-01), selo sugerido rumor
 Manchete: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
@@ -47,29 +70,6 @@ Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFl1eTRSNGRlaWlTTVhEU
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru | The Game Awards 2026 Players’ Voice voting opens — Genshin Impact and Wuthering Waves among nominees - Wotpack.ru
-
-
-## Assunto 3
-
-### Rockstar Games (2026-12-03), selo sugerido confirmado
-Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTBZbkp2X0NsdHM5ZUl0UU9nNTdMUXJwTEVUN1BmTDlpV0oxRkhmYlRxbzdqQ3B4LVhTdTdBbEN1M2dBV2dVZGxjSmp2cnIzSHp4YXp3UVFmYXdsamlFWlZydG81d2JrMU9SMFFjU29UX3J3NEh6a1VuYy1DVDQ3akFjclVmN2d6RjYtVjEwdzlVUGVnV0k5MndtYUdkUGMxZTBWbWNuVU9OVXhqVk9MU0hqbHc4bDdOU0szMnVkT1hsQmRsYWsxS2swaFZBamJGdmxqWE5uaVNYcVRWT09LaEQyT2prQjRIOWd0bFozNDJPUHZ3YXNoaWFyaENvaWlOTzFJdndsdFdVZkQyZWpTSXNvclFCN0FTZFJfYnJBQXdoeWpBVTNnNG1GV05oaVM2b0lERmFEM1Q?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Rockstar Games (2026-12-03), selo sugerido confirmado
-Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Rockstar Games (2026-12-03), selo sugerido confirmado
-Manchete: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games | Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti - Rockstar Games
 
 
 ## Assunto 4
@@ -120,32 +120,32 @@ Outras manchetes: Rockstar intensifica ação contra versões de GTA 6 para PC: 
 
 ## Assunto 6
 
-### Forbes (2026-12-02), selo sugerido rumor
-Manchete: GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes
-Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeFZZY1JvQjF2YS00WmU4ZXUybmFmY2R3bFUzWUVxdnF2aGhCYURaazUySmpaSVNpbTFrWmMtRDF6eVdnYjhncWpLeXhJb3haYmFrYW9KTjhuXzZHTG1fZk05TGhCeC0zd0ZUYTlFTGFiR2UyZmxxWHdDbEFzbDRBcjZuSXZqeHFhSlliWVV2dWV6Z0ljS1lBRV80anZsSTlFMFoxRzgyRVV4cFFuQjFPN2ptU3Jvd2pQU09oTU5aTDh6Q3FFWDFEc2p5Q2RRVHZiSnVQX2dIM1BZcnRzVDJNUUh0OGhhcFNUX1hreWk2Yw?oc=5
+### GameWatcher (2026-12-04), selo sugerido rumor
+Manchete: The Witcher 4 Teased for The Game Awards – What Should We Expect? - GameWatcher
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1wdUR4a2MxekNNaXRyWDhDbEhMWUhucFRYVDVfM0JoOElmVkloQUFvdWlYaHg0RmlaM1l2WnRqTDAxODRTNUtIZmhtX0VmcnFackI0ZXBSTTZmS3k3TnBXZ1QxdWU2R0JhX1FVLWVXRjd5Zw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Africa (2026-12-01), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Africa
-Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQcWQzWlpZVlNpRmhianRncVAtRUpCY3c1b1lVNXVoTnFrVmoxeWZjM0dKeEZxam92UXBxLWpIenEzTC12NGxNZjB4T0FVai1UaGVVUUxZMVdQa2huTmFtREdhQ3M2WHBvSmVyajh3NS1uS0l2Y2lSbFRCY2VXU3QtMHo2cTUweFlEQkNnVHhiblVyUWVrYmhXMndjRzZodnE5N29tdUVvbnJJanZKMm41X0pQcXpwWE5IMzZTWjRYTQ?oc=5
+### NeoTeo (2026-12-03), selo sugerido rumor
+Manchete: The Witcher 4 Game Awards Tease: What It Suggests - NeoTeo
+Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1wS0tMbzBrcTlZcUZIOTJpX0N1VlhRelM4SEQ2d0FPZzROd2pBX1k1c0NyYXp4SWtCVVFFb3l3YkRBbVNCMU1NOWNEYUxwdm1FRnplZm9pekxUVUpmU3F0QnB5QzJGc18tYWNvYWs2SGNJaFlnMFVNSy1xTjBadHM?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Southeast Asia (2026-11-30), selo sugerido relato
-Manchete: GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes - IGN Southeast Asia
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtaem9RdUVZcUUwRDdjeUZfY1VqUGlRQi1vYkpfdk9GZUxqZFBVLVJuVVdrbWNzNkhSaXdyQl82aEg4Tl8yeXVyRG92eW5pemdHdG5aZVNjenA0SGRKOHpVS3hrckZ5NDBZRmJwZ2tTT0ZwbEJTNE1MNXFDdmdoWmtyR1JmbWZ0cXhXbG9RSHFOT0VpVXVhQndnRl8wb2JQOWl3STlOY1prNm9B?oc=5
+### NeoTeo (2026-12-03), selo sugerido rumor
+Manchete: The Witcher 4 Game Awards Tease: What It Suggests - NeoTeo
+Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1wS0tMbzBrcTlZcUZIOTJpX0N1VlhRelM4SEQ2d0FPZzROd2pBX1k1c0NyYXp4SWtCVVFFb3l3YkRBbVNCMU1NOWNEYUxwdm1FRnplZm9pekxUVUpmU3F0QnB5QzJGc18tYWNvYWs2SGNJaFlnMFVNSy1xTjBadHM?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE | GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes - VICE
+Outras manchetes: The Witcher 4 Game Awards Tease: What It Suggests - NeoTeo | The Witcher 4 New Trailer Expected At The Game Awards 2026 - Tech4Gamers
 
 
 ## Assunto 7
 
-### Limapagi (2026-12-03), selo sugerido rumor
-Manchete: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
-Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NWVGNDI4dk9aUFUyYWI1ZG5kaklkcnVENWttbnZyLURUTlQ1RDFWN1ZYY1dPU0NrMVFEN1I0RVV2aDY5dmk5VkVPRVFBRmloc20wZHlXN2FtLVBwTDlnWExBQ2FHNE9E?oc=5
+### GameDaily (2026-12-04), selo sugerido rumor
+Manchete: Will The Game Awards Finally Reveal Gameplay for The Witcher 4? - GameDaily
+Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE9fSnJrU0FwNkFfVlFmc2pNNFFWMVRFSGpsSGZocjBGNW9jV2oyajB0TjJ3aEZZMmNPaU5GSVEtbUt5WlJGejNpS1hadEUxcTlXRi0wbGFnSFpMemY4bmo4NEIyQ04xZVAyLW9QQmcxU1VCcHMyR09GTHEwNEY?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -161,7 +161,7 @@ Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NWVGNDI4dk9aUFUyYWI1Z
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Witcher 4 New Trailer Expected At The Game Awards 2026 - Tech4Gamers | The Witcher 4 New Trailer Expected At The Game Awards 2026 - Tech4Gamers
+Outras manchetes: Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi | Game Awards 2026 Teases Witcher 4 and Major Reveals - Limapagi
 
 
 ## Assunto 8

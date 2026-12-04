@@ -930,5 +930,29 @@
     "situacao": "agendado",
     "message_id": 921,
     "enviado": "2026-12-03T15:18:43.320147"
+  },
+  "4ddfdc9ceb": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-04_gg_explica.json",
+    "video": "radar_2026-12-04_dualsense_bateria_reel",
+    "impressao": "7e51d9df1930",
+    "situacao": "agendado",
+    "message_id": 934,
+    "enviado": "2026-12-04T07:16:23.971884"
+  },
+  "09e56d0092": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-04_gg_explica.json",
+    "video": "radar_2026-12-04_receptadores_parte28_reel",
+    "impressao": "e577cb4e9162",
+    "situacao": "agendado",
+    "message_id": 935,
+    "enviado": "2026-12-04T07:18:53.341056"
+  },
+  "4b23d82366": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-04_gg_explica.json",
+    "video": "radar_2026-12-04_esconderijo_flamingos_reel",
+    "impressao": "14e51d568cd7",
+    "situacao": "agendado",
+    "message_id": 936,
+    "enviado": "2026-12-04T07:20:25.942346"
   }
 }
