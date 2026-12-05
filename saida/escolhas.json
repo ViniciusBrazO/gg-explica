@@ -2530,5 +2530,71 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-04T17:14"
+  },
+  "2026-12-05|radar_2026-12-05_predios_azuis_reel": {
+    "data": "2026-12-05",
+    "horario": "09:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1111.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@639.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1562.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1309.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@379.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@933.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@676.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1282.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1427.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@17.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1048.9",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_05.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_VAPID_BUGGY_01.jpg"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-05T07:13"
+  },
+  "2026-12-05|radar_2026-12-05_roubo_fundos_reel": {
+    "data": "2026-12-05",
+    "horario": "12:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@681.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@667.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@155.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@927.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@544.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1392.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@291.1",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_GROTTI_CHEETAH_04.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+      "clipes/oficial/screenshots/Vice_City_16.jpg",
+      "clipes/oficial/vintage_vice_city_pack/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_02.jpg",
+      "clipes/oficial/screenshots/Vice_City_25.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-05T07:16"
+  },
+  "2026-12-05|radar_2026-12-05_pc_existe_reel": {
+    "data": "2026-12-05",
+    "horario": "15:00",
+    "imagens": [
+      "clipes/oficial/screenshots/Jason_Duval_10.jpg",
+      "clipes/oficial/screenshots/Jason_Duval_06.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/screenshots/Ambrosia_05.jpg",
+      "clipes/oficial/artes_e_wallpapers/Ambrosia_Postcard_tablet.jpg",
+      "clipes/oficial/artes_e_wallpapers/Ambrosia_Postcard_phone.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@347.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@778.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@778.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@778.5",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_02_square.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_10.jpg",
+      "clipes/oficial/screenshots/Lucia_Caminos_12.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_03.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-05T07:19"
   }
 }
