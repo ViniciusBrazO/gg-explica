@@ -994,5 +994,21 @@
     "situacao": "agendado",
     "message_id": 978,
     "enviado": "2026-12-05T17:15:09.974660"
+  },
+  "16e03e9260": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-06_gg_explica.json",
+    "video": "radar_2026-12-06_agua_detalhes_reel",
+    "impressao": "f50109acb9fc",
+    "situacao": "agendado",
+    "message_id": 982,
+    "enviado": "2026-12-06T07:14:27.617547"
+  },
+  "c78bff6ae1": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-06_gg_explica.json",
+    "video": "radar_2026-12-06_pista_gellhorn_reel",
+    "impressao": "5ad6a4a210da",
+    "situacao": "agendado",
+    "message_id": 983,
+    "enviado": "2026-12-06T07:17:45.140998"
   }
 }
