@@ -2662,5 +2662,27 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-06T07:17"
+  },
+  "2026-12-06|radar_2026-12-06_jason_lucia_detalhes_reel": {
+    "data": "2026-12-06",
+    "horario": "12:00",
+    "imagens": [
+      "clipes/oficial/screenshots/Lucia_Caminos_04.jpg",
+      "clipes/oficial/screenshots/Lucia_Caminos_05.jpg",
+      "clipes/oficial/screenshots/Lucia_Caminos_13.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_15.jpg",
+      "clipes/oficial/screenshots/Lucia_Caminos_06.jpg",
+      "clipes/oficial/screenshots/Jason_Duval_14.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_Motel_tablet.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_08.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_20.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_16.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_11.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_Motel_square.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_12.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_14.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-06T09:13"
   }
 }
