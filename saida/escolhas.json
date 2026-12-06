@@ -2684,5 +2684,30 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-06T09:13"
+  },
+  "2026-12-06|radar_2026-12-06_batida_danos_reel": {
+    "data": "2026-12-06",
+    "horario": "19:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1119.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1119.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@877.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@877.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@877.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@877.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@805.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@805.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@379.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@379.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@379.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@900.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@900.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@886.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@845.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@845.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@845.5"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-06T17:13"
   }
 }

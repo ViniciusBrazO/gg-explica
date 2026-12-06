@@ -74,6 +74,29 @@ Outras manchetes: Shop New Additions to the Grand Theft Auto VI Collection at th
 
 ## Assunto 4
 
+### Rockstar Games (2026-12-04), selo sugerido confirmado
+Manchete: CircoLoco Records Presents Vice City Dreamin’ - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0JUbkxWcVhLX1JfaGVPOWdJU0RhYXpTTUNZOGVkUVRpbHF4QjJjbTMyZFJ1V3p4RVJ1LXlqRTBqR1Q2LUlrV2cyTkczVWVuRENxREZ6dHpQY01TM1hEZThjOVV0Q09ocmY3MF9sTjkxNFROYTkwWERmLVFNNzRrVnE5UU1maEoxTEtmNXlxUldfZktTWTB0a01TNDlVQnhPUGhJMUFiSkJIdw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-04), selo sugerido confirmado
+Manchete: CircoLoco Records Presents Vice City Dreamin’ - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0JUbkxWcVhLX1JfaGVPOWdJU0RhYXpTTUNZOGVkUVRpbHF4QjJjbTMyZFJ1V3p4RVJ1LXlqRTBqR1Q2LUlrV2cyTkczVWVuRENxREZ6dHpQY01TM1hEZThjOVV0Q09ocmY3MF9sTjkxNFROYTkwWERmLVFNNzRrVnE5UU1maEoxTEtmNXlxUldfZktTWTB0a01TNDlVQnhPUGhJMUFiSkJIdw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-04), selo sugerido confirmado
+Manchete: CircoLoco Records Presents Vice City Dreamin’ - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0JUbkxWcVhLX1JfaGVPOWdJU0RhYXpTTUNZOGVkUVRpbHF4QjJjbTMyZFJ1V3p4RVJ1LXlqRTBqR1Q2LUlrV2cyTkczVWVuRENxREZ6dHpQY01TM1hEZThjOVV0Q09ocmY3MF9sTjkxNFROYTkwWERmLVFNNzRrVnE5UU1maEoxTEtmNXlxUldfZktTWTB0a01TNDlVQnhPUGhJMUFiSkJIdw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: CircoLoco Records Presents Vice City Dreamin’ - Rockstar Games
+
+
+## Assunto 5
+
 ### ign.com (2026-12-05), selo sugerido relato
 Manchete: Another 99 Incredible Details in GTA 6
 Link: https://www.ign.com/articles/another-99-incredible-details-in-gta-6
@@ -149,7 +172,7 @@ Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXh2NHRqaVJiUmtwXzNTU
 Outras manchetes: Another 99 Incredible Details in GTA 6 – From Gameplay Secrets and Easter Eggs to Astonishing Animations - IGN | Another 99 Incredible Little Details in Grand Theft Auto 6 - IGN Pakistan
 
 
-## Assunto 5
+## Assunto 6
 
 ### Kotaku (2026-12-04), selo sugerido relato
 Manchete: EA’s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked - Kotaku
@@ -172,30 +195,30 @@ Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXB4NS16LW1BZFhVRUJpc
 Outras manchetes: EA’s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked - Kotaku | EA’s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked - Kotaku
 
 
-## Assunto 6
-
-### Tbreak UAE (2026-12-04), selo sugerido rumor
-Manchete: The Witcher 4 looks set to return to The Game Awards - Tbreak UAE
-Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kSENhRlc3dHRXZkxQc0VjamZDb3dWTU9PZ1h4UUZ0cWdtbE90UnZKc3V4ZEZ1YjJ3SFRTN182M1M3R3k5RWROU00wVzlST252VzBwdDBZUFpzSEJsMUJraE5yQQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Tbreak UAE (2026-12-04), selo sugerido rumor
-Manchete: The Witcher 4 looks set to return to The Game Awards - Tbreak UAE
-Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kSENhRlc3dHRXZkxQc0VjamZDb3dWTU9PZ1h4UUZ0cWdtbE90UnZKc3V4ZEZ1YjJ3SFRTN182M1M3R3k5RWROU00wVzlST252VzBwdDBZUFpzSEJsMUJraE5yQQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Tbreak UAE (2026-12-04), selo sugerido rumor
-Manchete: The Witcher 4 looks set to return to The Game Awards - Tbreak UAE
-Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kSENhRlc3dHRXZkxQc0VjamZDb3dWTU9PZ1h4UUZ0cWdtbE90UnZKc3V4ZEZ1YjJ3SFRTN182M1M3R3k5RWROU00wVzlST252VzBwdDBZUFpzSEJsMUJraE5yQQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Witcher 4 looks set to return to The Game Awards - Tbreak UAE | The Witcher 4 looks set to return to The Game Awards - Tbreak UAE
-
-
 ## Assunto 7
+
+### GTA BOOM (2026-12-06), selo sugerido rumor
+Manchete: Stephen Root Says He Recorded 15,000 Lines for His GTA 6 Role as Brian Heder - GTA BOOM
+Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOU09BdlBFNDdvOGZualNJUnd1anMzaEZpT1J1d1UyQTNLNkdoZEM4bTFJMnFqMlQ5amV4M3I0a0FJMlF1WS1lanh4UGEzUHBwdnlIX1duSWFtOVZGbGRWSjVhbTJ4NVdlT3NLeHdzN01jOG53UFBHbXhwM0xBWU5ab2RqeWpOSk8ybVRvbFdxWTdydVY3ZXItYUpuMkhaRHBMVzJ3Q0VJZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### GTA BOOM (2026-12-06), selo sugerido rumor
+Manchete: Stephen Root Says He Recorded 15,000 Lines for His GTA 6 Role as Brian Heder - GTA BOOM
+Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOU09BdlBFNDdvOGZualNJUnd1anMzaEZpT1J1d1UyQTNLNkdoZEM4bTFJMnFqMlQ5amV4M3I0a0FJMlF1WS1lanh4UGEzUHBwdnlIX1duSWFtOVZGbGRWSjVhbTJ4NVdlT3NLeHdzN01jOG53UFBHbXhwM0xBWU5ab2RqeWpOSk8ybVRvbFdxWTdydVY3ZXItYUpuMkhaRHBMVzJ3Q0VJZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### stupidDOPE (2026-12-06), selo sugerido rumor
+Manchete: GTA VI Stephen Root Recorded 15,000 Lines as Brian Heder: The TODAY Interview Explained - stupidDOPE
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM09zUXUwX0pGNWhIdFhucFRLMFVxMkJIUzJQWTJwQW1NVThYQVdWYW9jSE1hS2JuRU42VHNnT2JNUzFJNElYaklXX2lZdDJFWnZCZzZISkUxeXJDVzdsM3M1bDFMNi1jZTdTc1VKMkVVbXRuTUFwS09DSnN4TDg4VXlRcktPUC1RVUZ4SGROZnZ5dXhLVHBJVjh5UHp4b2s2S1d2S1dEZS1ra2c1enlya292dG4xYlFP?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA VI Stephen Root Recorded 15,000 Lines as Brian Heder: The TODAY Interview Explained - stupidDOPE | Stephen Root Recorded 15,000 ADR Lines for GTA 6's Brian Heder - destroy all fanboys!
+
+
+## Assunto 8
 
 ### canaltech.com.br (2026-12-04), selo sugerido relato
 Manchete: GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas
@@ -237,44 +260,3 @@ Por meio disso, muitos fãs já tiveram acesso ao game da Rockstar, com um launc
 Entenda por que o avanço de ports de GTA 6 desacelera; com mudanças pontuais no sistema de acompanhamento que determina se o game está jogável ou não.
 
 Outras manchetes: GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas | GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas
-
-
-## Assunto 8
-
-### canaltech.com.br (2026-12-04), selo sugerido relato
-Manchete: Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo
-Link: https://canaltech.com.br/games/avanco-de-ports-de-gta-6-no-pc-desacelera-entenda-o-que-esta-acontecendo/
-
-Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo
-Por Raphael Giannotti | 04/12/2026 às 12:07
-Os projetos de recompilação de GTA 6 para PC pareciam avançar rapidamente até a semana passada, chegando a mostrar 91,5% de conclusão no rastreador PortWatchVI. No entanto, a pontuação máxima do ranking caiu abruptamente para 77,7% após a plataforma reformular os critérios de avaliação e uma nova onda de bloqueios jurídicos da Take-Two.
-A mudança na metodologia entrou em vigor em 30 de novembro, depois que membros da comunidade criticaram os índices elevados por passarem uma impressão excessivamente otimista sobre o real estado jogável dos ports. Pelo novo sistema detalhado no GitHub, desempenho e qualidade gráfica passaram a representar 56% da nota total (contra apenas 22,5% anteriormente), enquanto o gameplay básico caiu de 50% para 30% e os requisitos de RAM e VRAM respondem pelos 14% restantes; critérios como progressão da história e estabilidade deixaram de ser contabilizados.
-Testes padronizados mostram realidade mais modesta
-Além de alterar os pesos, o PortWatchVI abandonou as estimativas feitas pelos próprios administradores e passou a calcular as notas com base em mais de 4.400 relatórios enviados por cerca de 2.500 testadores da comunidade. Para garantir uma comparação justa, os resultados são normalizados matematicamente para um hardware de referência com uma GPU GeForce RTX 4070 e um processador Ryzen 7 7700X. Nesse cenário padronizado, o projeto líder atual, chamado VIctory-xmem, alcança uma média de apenas 20,5 FPS com ray tracing ativado.
-A queda nos números também reflete a pressão constante da Take-Two. Após uma nova rodada de notificações de direitos autorais (DMCA) enviada em 1º de dezembro, diversos projetos desapareceram da listagem ativa do rastreador. Embora o desenvolvimento das camadas de compatibilidade não tenha parado, os dados mostram que fazer o jogo abrir no PC foi a etapa mais rápida, enquanto otimizar o desempenho e corrigir falhas gráficas exigirá muito mais tempo do que os fãs esperavam.
-
-### canaltech.com.br (2026-12-04), selo sugerido relato
-Manchete: Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo
-Link: https://canaltech.com.br/games/avanco-de-ports-de-gta-6-no-pc-desacelera-entenda-o-que-esta-acontecendo/
-
-Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo
-Por Raphael Giannotti | 04/12/2026 às 12:07
-Os projetos de recompilação de GTA 6 para PC pareciam avançar rapidamente até a semana passada, chegando a mostrar 91,5% de conclusão no rastreador PortWatchVI. No entanto, a pontuação máxima do ranking caiu abruptamente para 77,7% após a plataforma reformular os critérios de avaliação e uma nova onda de bloqueios jurídicos da Take-Two.
-A mudança na metodologia entrou em vigor em 30 de novembro, depois que membros da comunidade criticaram os índices elevados por passarem uma impressão excessivamente otimista sobre o real estado jogável dos ports. Pelo novo sistema detalhado no GitHub, desempenho e qualidade gráfica passaram a representar 56% da nota total (contra apenas 22,5% anteriormente), enquanto o gameplay básico caiu de 50% para 30% e os requisitos de RAM e VRAM respondem pelos 14% restantes; critérios como progressão da história e estabilidade deixaram de ser contabilizados.
-Testes padronizados mostram realidade mais modesta
-Além de alterar os pesos, o PortWatchVI abandonou as estimativas feitas pelos próprios administradores e passou a calcular as notas com base em mais de 4.400 relatórios enviados por cerca de 2.500 testadores da comunidade. Para garantir uma comparação justa, os resultados são normalizados matematicamente para um hardware de referência com uma GPU GeForce RTX 4070 e um processador Ryzen 7 7700X. Nesse cenário padronizado, o projeto líder atual, chamado VIctory-xmem, alcança uma média de apenas 20,5 FPS com ray tracing ativado.
-A queda nos números também reflete a pressão constante da Take-Two. Após uma nova rodada de notificações de direitos autorais (DMCA) enviada em 1º de dezembro, diversos projetos desapareceram da listagem ativa do rastreador. Embora o desenvolvimento das camadas de compatibilidade não tenha parado, os dados mostram que fazer o jogo abrir no PC foi a etapa mais rápida, enquanto otimizar o desempenho e corrigir falhas gráficas exigirá muito mais tempo do que os fãs esperavam.
-
-### canaltech.com.br (2026-12-04), selo sugerido relato
-Manchete: Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo
-Link: https://canaltech.com.br/games/avanco-de-ports-de-gta-6-no-pc-desacelera-entenda-o-que-esta-acontecendo/
-
-Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo
-Por Raphael Giannotti | 04/12/2026 às 12:07
-Os projetos de recompilação de GTA 6 para PC pareciam avançar rapidamente até a semana passada, chegando a mostrar 91,5% de conclusão no rastreador PortWatchVI. No entanto, a pontuação máxima do ranking caiu abruptamente para 77,7% após a plataforma reformular os critérios de avaliação e uma nova onda de bloqueios jurídicos da Take-Two.
-A mudança na metodologia entrou em vigor em 30 de novembro, depois que membros da comunidade criticaram os índices elevados por passarem uma impressão excessivamente otimista sobre o real estado jogável dos ports. Pelo novo sistema detalhado no GitHub, desempenho e qualidade gráfica passaram a representar 56% da nota total (contra apenas 22,5% anteriormente), enquanto o gameplay básico caiu de 50% para 30% e os requisitos de RAM e VRAM respondem pelos 14% restantes; critérios como progressão da história e estabilidade deixaram de ser contabilizados.
-Testes padronizados mostram realidade mais modesta
-Além de alterar os pesos, o PortWatchVI abandonou as estimativas feitas pelos próprios administradores e passou a calcular as notas com base em mais de 4.400 relatórios enviados por cerca de 2.500 testadores da comunidade. Para garantir uma comparação justa, os resultados são normalizados matematicamente para um hardware de referência com uma GPU GeForce RTX 4070 e um processador Ryzen 7 7700X. Nesse cenário padronizado, o projeto líder atual, chamado VIctory-xmem, alcança uma média de apenas 20,5 FPS com ray tracing ativado.
-A queda nos números também reflete a pressão constante da Take-Two. Após uma nova rodada de notificações de direitos autorais (DMCA) enviada em 1º de dezembro, diversos projetos desapareceram da listagem ativa do rastreador. Embora o desenvolvimento das camadas de compatibilidade não tenha parado, os dados mostram que fazer o jogo abrir no PC foi a etapa mais rápida, enquanto otimizar o desempenho e corrigir falhas gráficas exigirá muito mais tempo do que os fãs esperavam.
-
-Outras manchetes: Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo | Avanço de ports de GTA 6 no PC desacelera; entenda o que está acontecendo

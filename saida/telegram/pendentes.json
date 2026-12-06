@@ -1018,5 +1018,13 @@
     "situacao": "agendado",
     "message_id": 984,
     "enviado": "2026-12-06T09:14:01.237605"
+  },
+  "319be9b4e6": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-06_gg_explica.json",
+    "video": "radar_2026-12-06_batida_danos_reel",
+    "impressao": "00df097a0d7e",
+    "situacao": "agendado",
+    "message_id": 989,
+    "enviado": "2026-12-06T17:13:59.860365"
   }
 }
