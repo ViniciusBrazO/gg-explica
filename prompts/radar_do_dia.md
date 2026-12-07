@@ -194,6 +194,13 @@ Hoje é {data de hoje}. Prepare o Radar do dia e ajuste a pauta da semana.
 > mesmo post sozinho: o Reel sai no horário e o carrossel 2 horas depois. Nada de `midia`/`tela_cheia` nesse modo: imagem só por
 > `fundo_clipe` com `"busca:..."`.
 
+> **Ferramentas (07/12: a rodada parou sem escrever nada porque um comando de Bash foi recusado).** Para ler
+> arquivos use **Read, Glob e Grep**, nunca `cat`, `sed`, `ls`, `python` ou `cd ... &&` no Bash. O Bash só aceita
+> estes comandos, sozinhos e exatamente assim: `paginas validar pautas/<arquivo>.json` e `paginas fila`. Se
+> um comando for recusado, siga sem ele: **nunca termine sem escrever a pauta do dia**. O kit valida de novo
+> antes de montar cada vídeo e não publica o que tiver bloqueio. Dia sem notícia boa não é dia sem post:
+> complete com dica ou segredo de quem joga (o que já funciona na página).
+
 ## 1. Leia antes
 
 - `CLAUDE.md`, `config/marcas/gg_explica.yaml`, `config/regras.yaml`, `docs/pauta.schema.json`.

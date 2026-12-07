@@ -178,6 +178,13 @@ Hoje é {data de hoje}. Pelo Telegram, o Vinicius pediu ajustes em alguns vídeo
 > mesmo post sozinho: o Reel sai no horário e o carrossel 2 horas depois. Nada de `midia`/`tela_cheia` nesse modo: imagem só por
 > `fundo_clipe` com `"busca:..."`.
 
+> **Ferramentas (07/12: a rodada parou sem escrever nada porque um comando de Bash foi recusado).** Para ler
+> arquivos use **Read, Glob e Grep**, nunca `cat`, `sed`, `ls`, `python` ou `cd ... &&` no Bash. O Bash só aceita
+> estes comandos, sozinhos e exatamente assim: `paginas validar pautas/<arquivo>.json` e `paginas fila`. Se
+> um comando for recusado, siga sem ele: **nunca termine sem escrever a pauta do dia**. O kit valida de novo
+> antes de montar cada vídeo e não publica o que tiver bloqueio. Dia sem notícia boa não é dia sem post:
+> complete com dica ou segredo de quem joga (o que já funciona na página).
+
 ## Estilo
 
 Siga `docs/guia_de_estilo.md` em tudo que escrever: formato do post, capa (até 9 palavras, uma

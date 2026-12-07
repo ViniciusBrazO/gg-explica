@@ -134,3 +134,18 @@ def test_limite_do_claude_passa_a_rodada_para_o_gemini(monkeypatch, tmp_path):
     r = claude_cli.rodar("radar", executar=falso)
     assert r.ok and r.resumo == "gemini fez radar"
     assert not claude_cli.bateu_limite("3 Reels escritos")
+
+
+def test_radar_que_nao_escreve_nada_tenta_de_novo(monkeypatch, tmp_path):
+    from argparse import Namespace
+    from pipeline import cli, claude_cli
+    chamadas = []
+    monkeypatch.setattr(claude_cli, "rodar", lambda t, contexto="": chamadas.append(contexto) or
+                        claude_cli.Execucao(True, "nada escrito", 0.1))
+    monkeypatch.setattr(cli, "reels_do_dia", lambda hoje=None: 0)
+    assert cli.cmd_claude(Namespace(tarefa="radar", contexto="")) == 0
+    assert len(chamadas) == 2 and "ATENÇÃO" in chamadas[1]
+    chamadas.clear()
+    monkeypatch.setattr(cli, "reels_do_dia", lambda hoje=None: 4)
+    cli.cmd_claude(Namespace(tarefa="radar", contexto=""))
+    assert len(chamadas) == 1                       # dia cheio: não insiste

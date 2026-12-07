@@ -649,11 +649,41 @@ def cmd_claude(args) -> int:
     if args.tarefa == "traducao" and not config().get("traducao", {}).get("ativa", False):
         print("Página em espanhol desligada: mude traducao.ativa para true em config/automacao.yaml.")
         return 0
+    antes = _carimbos_das_pautas()
     ex = rodar(args.tarefa, contexto=args.contexto or "")
     print(ex.resumo)
     if ex.custo_usd is not None:
         print(f"(custo estimado: US$ {ex.custo_usd:.2f})")
+    if args.tarefa == "radar" and _carimbos_das_pautas() == antes and reels_do_dia() < 4:
+        # 07/12: o radar parou sem escrever nada (um comando recusado) e o dia ficou sem Reel
+        print("radar não escreveu nada e o dia tem menos de 4 Reels: tentando de novo")
+        ex = rodar("radar", contexto=(args.contexto or "") + "\n\nATENÇÃO: a rodada anterior terminou sem "
+                   "escrever a pauta e hoje tem menos de 4 Reels. Escreva agora os Reels que faltam para hoje "
+                   "(use Read/Glob/Grep para ler; se o Bash recusar algo, siga sem ele).")
+        print(ex.resumo)
     return 0 if ex.ok else 1
+
+
+def _carimbos_das_pautas() -> dict:
+    from .marca import RAIZ
+    return {a.name: a.stat().st_mtime for a in (RAIZ / "pautas").glob("*.json")}
+
+
+def reels_do_dia(hoje=None) -> int:
+    """Reels de hoje na fila ou em rascunho/renderizado nas pautas (sem os descartados)."""
+    from .fila import FUSO
+    from .marca import RAIZ
+    hoje = (hoje or datetime.now(FUSO).date()).isoformat()
+    ids = set()
+    for arq in (RAIZ / "pautas").glob("*.json"):
+        try:
+            dados = json.loads(arq.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for v in dados.get("videos", []):
+            if str(v.get("data")) == hoje and v.get("status") not in ("descartado",) and v.get("formato") == "reel":
+                ids.add(v["id"])
+    return len(ids)
 
 
 def cmd_radar(args) -> int:
