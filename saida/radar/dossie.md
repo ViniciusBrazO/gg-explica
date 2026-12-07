@@ -37,9 +37,9 @@ Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNXzR2TmpnMWl5NnBjU3dpU
 
 ## Assunto 3
 
-### IGN Brasil (2026-12-07), selo sugerido relato
-Manchete: Resident Evil Veronica, The Witcher 4 e mais: o que esperar do The Game Awards 2026 - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT24zNVZGYzY0OEpPbFBMa0FNOS1UdjJ4WVN1WHlWNEdHZm1HbjFVaDAxdG0wLWxGRERuTk1vRWVHVHJEaXd5RmtBaVkyQ2dFNy1OZmdHU1g2RDdLUXdCUVlzV0NEQ2s0QU5WTURaWW52cS0yS19hRFRuSHB6bnczR1NOd0lNc2FpeTJyNHY3bFBsRXN6N01CR3V3emFpWnhPMUUwOXZmbHNBVl82RWFLX2x6Zkl2S0xhaUk1Y2o4RDI?oc=5
+### Nintendo Wire (2026-12-07), selo sugerido rumor
+Manchete: Resident Evil Veronica to appear at The Game Awards 2026 - Nintendo Wire
+Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0puT0ZuM2pjMWtpWFdkMmhuMTJ0b0ZmOTlqWEFWaERIZUFpVE9rY1pUZEY1MmNoRi13MVZqSHZXQW1xbmw5YjlfNkkyV1FnZVlPd1RqbjZ3dnhYdEswQnZmNGZlNnUxczVCbjRmclF0R0hBU2pEcFl4ZVRlbVJsQnd5MnBHNlJ4SENsWGpLNXU2bU54WE9PempoWl9BYzg?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -49,13 +49,13 @@ Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT24zNVZGYzY0OEpPbFBMa
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-07), selo sugerido relato
-Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
+### IGN Brasil (2026-12-07), selo sugerido relato
+Manchete: Resident Evil Veronica, The Witcher 4 e mais: o que esperar do The Game Awards 2026 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT24zNVZGYzY0OEpPbFBMa0FNOS1UdjJ4WVN1WHlWNEdHZm1HbjFVaDAxdG0wLWxGRERuTk1vRWVHVHJEaXd5RmtBaVkyQ2dFNy1OZmdHU1g2RDdLUXdCUVlzV0NEQ2s0QU5WTURaWW52cS0yS19hRFRuSHB6bnczR1NOd0lNc2FpeTJyNHY3bFBsRXN6N01CR3V3emFpWnhPMUUwOXZmbHNBVl82RWFLX2x6Zkl2S0xhaUk1Y2o4RDI?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: ‘Resident Evil Veronica’ to Make Appearance at The Game Awards 2026 - Bloody Disgusting | ‘Resident Evil Veronica’ to Make Appearance at The Game Awards 2026 - Bloody Disgusting
+Outras manchetes: Resident Evil Veronica, The Witcher 4 e mais: o que esperar do The Game Awards 2026 - IGN Brasil | Resident Evil Veronica, The Witcher 4 e mais: o que esperar do The Game Awards 2026 - IGN Brasil
 
 
 ## Assunto 4
