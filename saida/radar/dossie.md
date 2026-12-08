@@ -5,67 +5,6 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### news.xbox.com (2026-12-08), selo sugerido confirmado
-Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
-Link: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/
-
-Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
-Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
-Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
-How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-Faster, Simpler Ways to Sign In with XBOX
-Making It Easier to Build and Ship Games on XBOX
-Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
-Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming.
-No console. No game downloads. Just your TV, a controller, and a high-speed internet connection.
-If you already own Grand Theft Auto VI on XBOX, you don’t need to buy it again. Simply open the XBOX app on your Samsung Smart TV and start streaming with cloud playtime.
-New players can purchase the game directly from the XBOX app on their Samsung TV or through the XBOX store.
-With Game Pass: Use your included monthly cloud playtime, and top it off if you need more.
-Without a subscription: Purchase cloud playtime as you need it.
-For free with ads: Stream at no additional cost through ad-supported XBOX Cloud Gaming.
-Open the XBOX app on your supported Samsung Smart TV.
-Connect a compatible Bluetooth controller.
-Buy or select Grand Theft Auto VI, choose how you want to stream, and play.
-The XBOX app is available on select Samsung Smart TVs released from 2021 onward. For the best experience, we recommend an internet connection of 20 Mbps or higher, using a wired Ethernet connection, or a 5 GHz Wi-Fi network. For more details, visit: Set up cloud gaming on a Samsung Smart TV.
-Great games should be within reach of more people. Today, one of the biggest games in the world is available on a screen you may already own. We previously shared that more Rockstar Games titles are coming to XBOX Cloud Gaming, and starting today, Grand Theft Auto V, Red Dead Redemption 2, and more games will also be available for cloud streaming.
-Cloud gaming availability, purchasing options, supported devices and TV models, account eligibility, and features may vary by market and device. Grand Theft Auto VI must be purchased separately. Visit the Samsung Gaming Hub for a list of supported devices.
-
-### news.xbox.com (2026-12-08), selo sugerido confirmado
-Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
-Link: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/
-
-Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
-Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
-Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
-How to Play Grand Theft Auto VI in the Cloud and with Remote Play
-Faster, Simpler Ways to Sign In with XBOX
-Making It Easier to Build and Ship Games on XBOX
-Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
-Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming.
-No console. No game downloads. Just your TV, a controller, and a high-speed internet connection.
-If you already own Grand Theft Auto VI on XBOX, you don’t need to buy it again. Simply open the XBOX app on your Samsung Smart TV and start streaming with cloud playtime.
-New players can purchase the game directly from the XBOX app on their Samsung TV or through the XBOX store.
-With Game Pass: Use your included monthly cloud playtime, and top it off if you need more.
-Without a subscription: Purchase cloud playtime as you need it.
-For free with ads: Stream at no additional cost through ad-supported XBOX Cloud Gaming.
-Open the XBOX app on your supported Samsung Smart TV.
-Connect a compatible Bluetooth controller.
-Buy or select Grand Theft Auto VI, choose how you want to stream, and play.
-The XBOX app is available on select Samsung Smart TVs released from 2021 onward. For the best experience, we recommend an internet connection of 20 Mbps or higher, using a wired Ethernet connection, or a 5 GHz Wi-Fi network. For more details, visit: Set up cloud gaming on a Samsung Smart TV.
-Great games should be within reach of more people. Today, one of the biggest games in the world is available on a screen you may already own. We previously shared that more Rockstar Games titles are coming to XBOX Cloud Gaming, and starting today, Grand Theft Auto V, Red Dead Redemption 2, and more games will also be available for cloud streaming.
-Cloud gaming availability, purchasing options, supported devices and TV models, account eligibility, and features may vary by market and device. Grand Theft Auto VI must be purchased separately. Visit the Samsung Gaming Hub for a list of supported devices.
-
-### gamespot.com (2026-12-08), selo sugerido relato
-Manchete: Samsung Now Lets You Play GTA 6 Without A Console
-Link: https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
-
-
-## Assunto 2
-
 ### Howl.Link (2026-12-08), selo sugerido rumor
 Manchete: GTA 6 domina os downloads da PlayStation Store em novembro - Howl.Link
 Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IVC1XVGcxcnAwejJUV2pBcWl1U003LTFEeHJ0OVVlajUyelctRERvaVRQMGdSRi0tT3Bn?oc=5
@@ -87,6 +26,86 @@ Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNRl9CaXRvNWdvZmtvVldUb
 Outras manchetes: GTA VI lidera downloads da PS Store em novembro de 2026 - Última Ficha | GTA VI lidera downloads da PS Store em novembro de 2026 - Última Ficha
 
 
+## Assunto 2
+
+### news.xbox.com (2026-12-08), selo sugerido confirmado
+Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Link: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/
+
+Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
+Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
+Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
+How to Play Grand Theft Auto VI in the Cloud and with Remote Play
+Faster, Simpler Ways to Sign In with XBOX
+Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming.
+No console. No game downloads. Just your TV, a controller, and a high-speed internet connection.
+If you already own Grand Theft Auto VI on XBOX, you don’t need to buy it again. Simply open the XBOX app on your Samsung Smart TV and start streaming with cloud playtime.
+New players can purchase the game directly from the XBOX app on their Samsung TV or through the XBOX store.
+With Game Pass: Use your included monthly cloud playtime, and top it off if you need more.
+Without a subscription: Purchase cloud playtime as you need it.
+For free with ads: Stream at no additional cost through ad-supported XBOX Cloud Gaming.
+Open the XBOX app on your supported Samsung Smart TV.
+Connect a compatible Bluetooth controller.
+Buy or select Grand Theft Auto VI, choose how you want to stream, and play.
+The XBOX app is available on select Samsung Smart TVs released from 2021 onward. For the best experience, we recommend an internet connection of 20 Mbps or higher, using a wired Ethernet connection, or a 5 GHz Wi-Fi network. For more details, visit: Set up cloud gaming on a Samsung Smart TV.
+Great games should be within reach of more people. Today, one of the biggest games in the world is available on a screen you may already own. We previously shared that more Rockstar Games titles are coming to XBOX Cloud Gaming, and starting today, Grand Theft Auto V, Red Dead Redemption 2, and more games will also be available for cloud streaming.
+Cloud gaming availability, purchasing options, supported devices and TV models, account eligibility, and features may vary by market and device. Grand Theft Auto VI must be purchased separately. Visit the Samsung Gaming Hub for a list of supported devices.
+
+### news.xbox.com (2026-12-08), selo sugerido confirmado
+Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Link: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/
+
+Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
+Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
+Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
+How to Play Grand Theft Auto VI in the Cloud and with Remote Play
+Faster, Simpler Ways to Sign In with XBOX
+Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming.
+No console. No game downloads. Just your TV, a controller, and a high-speed internet connection.
+If you already own Grand Theft Auto VI on XBOX, you don’t need to buy it again. Simply open the XBOX app on your Samsung Smart TV and start streaming with cloud playtime.
+New players can purchase the game directly from the XBOX app on their Samsung TV or through the XBOX store.
+With Game Pass: Use your included monthly cloud playtime, and top it off if you need more.
+Without a subscription: Purchase cloud playtime as you need it.
+For free with ads: Stream at no additional cost through ad-supported XBOX Cloud Gaming.
+Open the XBOX app on your supported Samsung Smart TV.
+Connect a compatible Bluetooth controller.
+Buy or select Grand Theft Auto VI, choose how you want to stream, and play.
+The XBOX app is available on select Samsung Smart TVs released from 2021 onward. For the best experience, we recommend an internet connection of 20 Mbps or higher, using a wired Ethernet connection, or a 5 GHz Wi-Fi network. For more details, visit: Set up cloud gaming on a Samsung Smart TV.
+Great games should be within reach of more people. Today, one of the biggest games in the world is available on a screen you may already own. We previously shared that more Rockstar Games titles are coming to XBOX Cloud Gaming, and starting today, Grand Theft Auto V, Red Dead Redemption 2, and more games will also be available for cloud streaming.
+Cloud gaming availability, purchasing options, supported devices and TV models, account eligibility, and features may vary by market and device. Grand Theft Auto VI must be purchased separately. Visit the Samsung Gaming Hub for a list of supported devices.
+
+### news.xbox.com (2026-12-08), selo sugerido confirmado
+Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Link: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/
+
+Game in Style with Exclusive “Barbie” Content for Xbox and Forza Horizon 5
+Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
+Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
+How to Play Grand Theft Auto VI in the Cloud and with Remote Play
+Faster, Simpler Ways to Sign In with XBOX
+Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming.
+No console. No game downloads. Just your TV, a controller, and a high-speed internet connection.
+If you already own Grand Theft Auto VI on XBOX, you don’t need to buy it again. Simply open the XBOX app on your Samsung Smart TV and start streaming with cloud playtime.
+New players can purchase the game directly from the XBOX app on their Samsung TV or through the XBOX store.
+With Game Pass: Use your included monthly cloud playtime, and top it off if you need more.
+Without a subscription: Purchase cloud playtime as you need it.
+For free with ads: Stream at no additional cost through ad-supported XBOX Cloud Gaming.
+Open the XBOX app on your supported Samsung Smart TV.
+Connect a compatible Bluetooth controller.
+Buy or select Grand Theft Auto VI, choose how you want to stream, and play.
+The XBOX app is available on select Samsung Smart TVs released from 2021 onward. For the best experience, we recommend an internet connection of 20 Mbps or higher, using a wired Ethernet connection, or a 5 GHz Wi-Fi network. For more details, visit: Set up cloud gaming on a Samsung Smart TV.
+Great games should be within reach of more people. Today, one of the biggest games in the world is available on a screen you may already own. We previously shared that more Rockstar Games titles are coming to XBOX Cloud Gaming, and starting today, Grand Theft Auto V, Red Dead Redemption 2, and more games will also be available for cloud streaming.
+Cloud gaming availability, purchasing options, supported devices and TV models, account eligibility, and features may vary by market and device. Grand Theft Auto VI must be purchased separately. Visit the Samsung Gaming Hub for a list of supported devices.
+
+Outras manchetes: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
+
+
 ## Assunto 3
 
 ### IGN (2026-12-08), selo sugerido relato
@@ -95,26 +114,26 @@ Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhT
 
 (só a manchete: a matéria não abriu)
 
-### GameGPU (2026-12-08), selo sugerido rumor
-Manchete: The Witcher 4 and Resident Evil Veronica are officially confirmed for The Game Awards 2026. - GameGPU
-Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFR5X3NsMUJyMXppdTRDWHVSOUt2OVI4Mm40Vm1iVkRwMGtGV0FVMDhVLW9TVWYwNnBCVjFKc2dUbmRrM3RfRFhUazVrY0ZKc2gyQ2FXaE45QzhpcHQydTRxajZnZWZxVnRZZnUzUFM0aFdhMmNnYjBxVTRsX2tXMkQtb3VFN25RZ1hNSUE1cDhnWmVCZ29rUTdxT2hCSnNXT2pXZE9HZXNlbHdVeXlfV2lXQkFnWWg1blQ4eGlEY3EzWnBET29TVEhxV3c?oc=5
+### IGN (2026-12-08), selo sugerido relato
+Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Kotaku (2026-12-07), selo sugerido relato
-Manchete: What To Expect From The Game Awards 2026 - Kotaku
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE1LV0o0akZBLUFNanNIUWxXempmaDdnZTR0WWhDR0tiek5oSng5UURMcGRiQkNoZi1QOWFVYmlWTGt0NzZOcVVUT0RHOUJlUm5YN08zbVRKY1E1V0lRWUptRk9xV3dUOXVEdTBhRXlfODZtejJrSkpERWNn?oc=5
+### IGN (2026-12-08), selo sugerido relato
+Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: What To Expect From The Game Awards 2026 - Kotaku | What To Expect From The Game Awards 2026 - Kotaku
+Outras manchetes: The Witcher 4 and Resident Evil Veronica are officially confirmed for The Game Awards 2026. - GameGPU | What To Expect From The Game Awards 2026 - Kotaku
 
 
 ## Assunto 4
 
-### GameSpot (2026-12-07), selo sugerido relato
-Manchete: Obsession Star Inde Navarrette Played GTA 6 To "Calm Down" Ahead Of Golden Globe Nominations - GameSpot
-Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMnRDVV9mbmc2amYtQmxVZEMyX2dNQUJwazhZU0I5VUppRnhweHcwYmh2LUVpVjgxN2VVUl92cGNNa3FxNUZpc0ZKV2tmQWkzdVdtQnR1SjVnTjFuOXFWeWJRUFFzSFBDdE9mZVB0aTFocjVMam40VEFEV2RkRUR5Y21Kcm04S0VfcWd2RG9taURiN19uYTdaSjJWLWRrdkYzZmFqR2R1aHh2VDdwTlJaOHZRZ1pxcXpPaEJfLThKOGFFWDg?oc=5
+### 玩具人 TOY PEOPLE (2026-12-08), selo sugerido rumor
+Manchete: "X-Men" Reboot Star Inde Navarrette Played "GTA VI" to Calm Her Nerves Before Golden Globe Nod - 玩具人 TOY PEOPLE
+Link: https://news.google.com/rss/articles/CBMiUEFVX3lxTE83QTU5dlBwdEJub3R6WlRGY2pNUkdMa0psUU1uUnE5eUZ5a01FY1Y3a3V6dERseGROcFA1ZWh1elRud1FEa3NLblhQcjBnSzJG?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -135,6 +154,29 @@ Outras manchetes: Obsession Star Inde Navarrette Played GTA 6 To "Calm Down" Ahe
 
 ## Assunto 5
 
+### Polygon.com (2026-12-08), selo sugerido relato
+Manchete: Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNV8zNW5qaV9YaVdlTnFKcWljVjVEamJ5cGRSMUdOZW43cGZ4RkJmQ3ZlUGNmdG54eVFzT3dvRmRmWUVLNWRYdnhkN1llOFpyWm44TlQ4NnRPX1k5dDN3?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-08), selo sugerido relato
+Manchete: Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNV8zNW5qaV9YaVdlTnFKcWljVjVEamJ5cGRSMUdOZW43cGZ4RkJmQ3ZlUGNmdG54eVFzT3dvRmRmWUVLNWRYdnhkN1llOFpyWm44TlQ4NnRPX1k5dDN3?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Pakistan (2026-12-08), selo sugerido relato
+Manchete: Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards - IGN Pakistan
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlhGNXpVTzdwanFHMFBmNWR5SjlJYS1UaXZZazVNNFdkUU05UVNyRDFWckEwOXdyaVUxaGFkN1p4X2MxRW9qTS1IeHE2SXBoWXVCYmlzRUFzV3JNTkhNeHFkbTFRWnVHcjNJblJScmV6dDlYTUFjMkdIQkpxYlZIaUZZOEhBeVhXdE0tTmdkN1ZZOHBaWExneTZCVVhXbjFWTWU3ZDZ5Mk1NZjExZzVUZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Back 4 Blood 2 Leaked Ahead of The Game Awards - OpenCritic | Back 4 Blood 2 Leaked Ahead of The Game Awards - OpenCritic
+
+
+## Assunto 6
+
 ### IGN (2026-12-08), selo sugerido relato
 Manchete: GTA 6: Unwanted Attention | Gameplay Walkthrough (4K) - IGN
 Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxNZXhETWdZZWJiTURhOXB4NlhWaHpuQlY1V0U1eUJvRmJ4dkdYR0tlVlJDQ1kyajBnUWpUSnBmNHZGcFlrcmJkbVRvS3RuMXRnYldXRTJkSjBrWGVxTmIzMjNDV0RsQ1Jwc1NUUTJlR1lkcFJQRXJmaEJHNG8xV3k5dQ?oc=5
@@ -154,7 +196,7 @@ Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQWDVPRTdqUkJ4LUF6TU5Bd
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 6
+## Assunto 7
 
 ### eurogamer.net (2026-11-27), selo sugerido relato
 Manchete: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
@@ -228,7 +270,7 @@ We've much more from our interview with Rob Nelson to come over the following da
 Outras manchetes: Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different | Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
 
 
-## Assunto 7
+## Assunto 8
 
 ### polygon.com (2026-12-08), selo sugerido relato
 Manchete: How to get the Pfister Gentrifier Comet in GTA 6
@@ -317,26 +359,3 @@ Please logout and then login again, you will then be prompted to enter your disp
 5 Razer Huntsman V3 HE Magnetic 8KHz TKL gaming keyboard review
 
 Outras manchetes: How to get the Pfister Growler in GTA 6 | How to get the Pfister Growler in GTA 6 (Randy's wishlist) - PC Gamer
-
-
-## Assunto 8
-
-### Demokratis.co.id (2026-12-08), selo sugerido rumor
-Manchete: Rockstar Releases GTA 6 Update 1.003.001 With Mission Fixes - Demokratis.co.id
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5TNExHZG9ZeU5SRFctTjdudTRHOWk2TmM0TGJ4NHZPVjZMdE51dk95bnA1dTBWWjM5d0N5MjZzSlVUVFpJVlJCSjBHdjVHT2NETndVNk9GMVYwc1E1eHpTQ2lOWm85M1JoazEzOWpXU0xPV3c?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Demokratis.co.id (2026-12-08), selo sugerido rumor
-Manchete: Rockstar Releases GTA 6 Update 1.003.001 With Mission Fixes - Demokratis.co.id
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5TNExHZG9ZeU5SRFctTjdudTRHOWk2TmM0TGJ4NHZPVjZMdE51dk95bnA1dTBWWjM5d0N5MjZzSlVUVFpJVlJCSjBHdjVHT2NETndVNk9GMVYwc1E1eHpTQ2lOWm85M1JoazEzOWpXU0xPV3c?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Demokratis.co.id (2026-12-08), selo sugerido rumor
-Manchete: Rockstar Releases GTA 6 Update 1.003.001 With Mission Fixes - Demokratis.co.id
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5TNExHZG9ZeU5SRFctTjdudTRHOWk2TmM0TGJ4NHZPVjZMdE51dk95bnA1dTBWWjM5d0N5MjZzSlVUVFpJVlJCSjBHdjVHT2NETndVNk9GMVYwc1E1eHpTQ2lOWm85M1JoazEzOWpXU0xPV3c?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Rockstar Releases GTA 6 Update 1.003.001 With Mission Fixes - Demokratis.co.id | Rockstar Releases GTA 6 Update 1.003.001 With Mission Fixes - Demokratis.co.id
