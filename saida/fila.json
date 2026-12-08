@@ -2716,5 +2716,41 @@
     "tentativas": 0,
     "publicado_em": "2026-12-07T20:09:27-03:00",
     "furar_freio": false
+  },
+  {
+    "id": "radar_2026-12-08_preco_magalu_reel",
+    "marca": "gg_explica",
+    "video": "/home/runner/work/gg-explica/gg-explica/saida/videos/gg_explica/2026-12-08_radar_2026-12-08_preco_magalu_reel.mp4",
+    "capa": "/home/runner/work/gg-explica/gg-explica/saida/videos/gg_explica/2026-12-08_radar_2026-12-08_preco_magalu_reel_capa.jpg",
+    "legenda": "GTA 6 DE PS5 COM QUASE R$ 200 DE DESCONTO!\nNo Magalu, a versão Code in Box (caixa com código para resgatar na PS Store, sem disco) saía a R$ 352,44 no PIX com cupom. Antes: R$ 549.\nSão R$ 196,56 a menos, cerca de 36%. Segundo o Canaltech, oferta com cupom costuma durar pouco.\nPreço de 07/12/2026: confira no site antes de comprar.\nFonte: Canaltech, 07/12/2026\nManda pro parceiro que ainda não comprou. Você compra em mídia ou digital?\n\nNarração com voz de IA. Imagens: Rockstar Games.\n\n#games",
+    "quando": "2026-12-08T12:00:00-03:00",
+    "plataforma": "instagram",
+    "tipo": "reel",
+    "status": "pendente",
+    "produtos_para_marcar": [],
+    "media_id": "",
+    "permalink": "",
+    "erro": "",
+    "tentativas": 0,
+    "publicado_em": "",
+    "furar_freio": false
+  },
+  {
+    "id": "radar_2026-12-08_vendas_reel",
+    "marca": "gg_explica",
+    "video": "/home/runner/work/gg-explica/gg-explica/saida/videos/gg_explica/2026-12-08_radar_2026-12-08_vendas_reel.mp4",
+    "capa": "/home/runner/work/gg-explica/gg-explica/saida/videos/gg_explica/2026-12-08_radar_2026-12-08_vendas_reel_capa.jpg",
+    "legenda": "QUASE 60 MILHÕES DE CÓPIAS DO GTA 6!\nSegundo a Flow Games, o jogo vendeu quase 60 milhões de cópias, número atribuído a uma empresa.\nA Central Xbox e o MeuPlayStation falam em quase 1 milhão de cópias só no terceiro fim de semana.\nSe você já tem o seu, faz parte desse número.\nFonte: Flow Games, 07/12/2026 | Central Xbox, 07/12/2026\nManda pro parceiro que já zerou. Você é de PS5 ou Xbox?\n\nNarração com voz de IA. Imagens: Rockstar Games.\n\n#games",
+    "quando": "2026-12-08T15:00:00-03:00",
+    "plataforma": "instagram",
+    "tipo": "reel",
+    "status": "pendente",
+    "produtos_para_marcar": [],
+    "media_id": "",
+    "permalink": "",
+    "erro": "",
+    "tentativas": 0,
+    "publicado_em": "",
+    "furar_freio": false
   }
 ]

@@ -2784,5 +2784,52 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-07T16:02"
+  },
+  "2026-12-08|radar_2026-12-08_preco_magalu_reel": {
+    "data": "2026-12-08",
+    "horario": "12:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1151.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@608.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1096.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@568.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1204.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1127.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@119.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@745.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1013.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@597.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1003.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@602.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1042.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@441.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1017.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@902.6"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-08T07:15"
+  },
+  "2026-12-08|radar_2026-12-08_vendas_reel": {
+    "data": "2026-12-08",
+    "horario": "15:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@789.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@789.9",
+      "clipes/oficial/artes_e_wallpapers/Vice_City_Postcard_phone.jpg",
+      "clipes/oficial/artes_e_wallpapers/Vice_City_Postcard_portrait.jpg",
+      "clipes/oficial/artes_e_wallpapers/Vice_City_Postcard_square.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/artes_e_wallpapers/Cal_Hampton_landscape.jpg",
+      "clipes/oficial/artes_e_wallpapers/Official_Cover_Art_landscape.jpg",
+      "clipes/oficial/artes_e_wallpapers/Real_Dimez_landscape.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@17.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@17.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@17.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@17.9"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-08T07:19"
   }
 }

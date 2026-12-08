@@ -1050,5 +1050,21 @@
     "situacao": "agendado",
     "message_id": 1001,
     "enviado": "2026-12-07T16:02:32.257820"
+  },
+  "f0769f5a7f": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-08_gg_explica.json",
+    "video": "radar_2026-12-08_preco_magalu_reel",
+    "impressao": "daedaf78ba26",
+    "situacao": "agendado",
+    "message_id": 1012,
+    "enviado": "2026-12-08T07:16:07.605910"
+  },
+  "3a1e76b65a": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-08_gg_explica.json",
+    "video": "radar_2026-12-08_vendas_reel",
+    "impressao": "b89a8eded370",
+    "situacao": "agendado",
+    "message_id": 1013,
+    "enviado": "2026-12-08T07:20:01.608255"
   }
 }
