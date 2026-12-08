@@ -1074,5 +1074,13 @@
     "situacao": "agendado",
     "message_id": 1014,
     "enviado": "2026-12-08T08:13:28.965380"
+  },
+  "f5d65fd190": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-08_gg_explica.json",
+    "video": "radar_2026-12-08_samsung_nuvem_reel",
+    "impressao": "1105989cb233",
+    "situacao": "agendado",
+    "message_id": 1030,
+    "enviado": "2026-12-08T15:17:27.710371"
   }
 }
