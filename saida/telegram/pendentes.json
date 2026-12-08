@@ -1066,5 +1066,13 @@
     "situacao": "agendado",
     "message_id": 1013,
     "enviado": "2026-12-08T07:20:01.608255"
+  },
+  "d79b0942ba": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-08_gg_explica.json",
+    "video": "radar_2026-12-08_brian_falas_reel",
+    "impressao": "f02e10c977cd",
+    "situacao": "agendado",
+    "message_id": 1014,
+    "enviado": "2026-12-08T08:13:28.965380"
   }
 }
