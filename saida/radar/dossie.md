@@ -5,51 +5,159 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### GTA BOOM (2026-12-09), selo sugerido rumor
-Manchete: How to Play GTA 6 on a Samsung Smart TV Without a Console - GTA BOOM
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNb3J1OGhTYmZFZ29NVUFyY1Vzcnd5d1ctdHZkTUFZUHZubDhjLXQ0WUE3cXF0NWFfRnJsMEphR1haN1BzNjgyWkxmY01HVzlYdG5TVlNnaUdrbkZxUDk5amdwTmRMbjRMRm5PTlM5TDMwWFV1bGc4MDJxYkwzQ3EyMV8tQ1QzNi1Gd3JJVkdqMA?oc=5
+### Yahoo (2026-12-09), selo sugerido rumor
+Manchete: You can now play 'GTA VI' on a Samsung Smart TV. No Xbox required. - Yahoo
+Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzhWTXUteHZFbDlEbGppdV90bmEyWTZWVGxCMXVKbUM5dFF6SXFZTHlLWDRfak8xLV9KQlJJQlVFN3BhMVpyeERwQ0pGRUVGbjBJaTBnNGszTkt4LWlfTnY0Wm5MblhmRTB5dXJ6a1NoVDVfQUxfQzdSZlVMQmhBQVhuZm9wSUpIa2tIZFlPdUF3cEUxdGpRRTVRWkp2YVlzU2lwN1FJQVd0dl9GR2dwSUVUc0hmbVRQbnFwR3Z3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Comic Book Resources (2026-12-09), selo sugerido rumor
-Manchete: Grand Theft Auto 6 Is Now Officially Playable Without a Console - Comic Book Resources
-Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJd2R3R2ZMTVJKQjJadl8zeTAxYThIa0prMTRoVjdUNEIxdHZZSVNtSEZuQzFVUGZ2MEIwVkxxR0RlckpwclJ5dE9HTjk3RzZjQTB2alFac0c3ZDZPZ05obXFQaUY?oc=5
+### Yahoo (2026-12-09), selo sugerido rumor
+Manchete: You can now play 'GTA VI' on a Samsung Smart TV. No Xbox required. - Yahoo
+Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzhWTXUteHZFbDlEbGppdV90bmEyWTZWVGxCMXVKbUM5dFF6SXFZTHlLWDRfak8xLV9KQlJJQlVFN3BhMVpyeERwQ0pGRUVGbjBJaTBnNGszTkt4LWlfTnY0Wm5MblhmRTB5dXJ6a1NoVDVfQUxfQzdSZlVMQmhBQVhuZm9wSUpIa2tIZFlPdUF3cEUxdGpRRTVRWkp2YVlzU2lwN1FJQVd0dl9GR2dwSUVUc0hmbVRQbnFwR3Z3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### GamingTrend (2026-12-08), selo sugerido rumor
-Manchete: Grand Theft Auto VI is now playable on Samsung Smart TVs - GamingTrend
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFd3SmNmSzYwdWFWZVFEcm5jUWRNcUtScm9Fb2lzYVVQd0hJOXU1ZGVGR0hsaW05alZLS2psVDBTSHE3S1h1WVVnbzBhNmlFb25tdHJTMFE3TU96S090LWlyMDZBbW9xa0l1Yk9sRXM2YXdCaUc3RC1IZUZwOGFkWkFUSFBHOXl4ZWwxRF84NA?oc=5
+### Yahoo (2026-12-09), selo sugerido rumor
+Manchete: You can now play 'GTA VI' on a Samsung Smart TV. No Xbox required. - Yahoo
+Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzhWTXUteHZFbDlEbGppdV90bmEyWTZWVGxCMXVKbUM5dFF6SXFZTHlLWDRfak8xLV9KQlJJQlVFN3BhMVpyeERwQ0pGRUVGbjBJaTBnNGszTkt4LWlfTnY0Wm5MblhmRTB5dXJ6a1NoVDVfQUxfQzdSZlVMQmhBQVhuZm9wSUpIa2tIZFlPdUF3cEUxdGpRRTVRWkp2YVlzU2lwN1FJQVd0dl9GR2dwSUVUc0hmbVRQbnFwR3Z3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: There’s Now A Way To Play GTA 6 Without A Game Console - Kotaku | There’s Now A Way To Play GTA 6 Without A Game Console - Kotaku
+Outras manchetes: You can now play 'GTA VI' on a Samsung Smart TV. No Xbox required. - Yahoo | You can now play 'GTA VI' on a Samsung Smart TV. No Xbox required. - Yahoo
 
 
 ## Assunto 2
 
-### IGN (2026-12-09), selo sugerido relato
-Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
+### Media Play News (2026-12-09), selo sugerido rumor
+Manchete: ‘Grand Theft Auto VI’ Streaming on Samsung Smart TVs via Xbox Cloud Gaming - Media Play News
+Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPVi1jeS1sTGNKeTE0Vmc3T0Jnb3Z1UWdmNTZtM3FvQ2hHVnQ2MWY3eXY3R28zSlIwQnRLWnJIOEFiUjdyVzVybzVQZ0VTNGo5MlhxV043Z1EzWklWNnlaeklIWXM1Wmk0R0xWeEtmQTh5bE9JY0xuRTZPYjRBMU1EMUFUTXhLcS02Qi1oRldHZGZjRE0tS1Q2emlTRjEySXdrSHJiejBR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Checkpoint Gaming (2026-12-09), selo sugerido rumor
-Manchete: The Game Awards 2026 predictions: The Witcher 4, Judas, and more - Checkpoint Gaming
-Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXdEYlhRUHBJWlpjZ0RINGRScWxYdXU3OERMY1NMNFJoRllhellhZzhxdm9WWWl5VHh6QnF5YTFmWkRrdTZMNzlyQ2RIMEgwdzhMM1JOY0lUVUgyWXZ0ZWJwa1JteFJydFo2YVNoNXgzU29RRnRfYWNEa19kRjYybzAwREdrdnZOS0FHbmhXMlhwWHdHOHhvdGpqbHZrdkhLX2hBYXJfTQ?oc=5
+### arkade.com.br (2026-12-09), selo sugerido rumor
+Manchete: GTA VI poderá ser jogado via streaming em TVs Samsung pelo app da Xbox - arkade.com.br
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNdjFEWlFReTAwaVAxNnJlM0t0dWRpcEJjNlVvNVdMWld5Q3dtOEsyMjF0OTJDNmdNWXR5ZHB1Q0J2aU9PNWhsQ2pTajIteEYzWUdoQXZ5YVdJVHQ4bGl0Q1FjV0l4YTM1cHc0RkE0T0pZdTVGc0xVY1BicFVFNUROSU5QOTFQXzctVVBxOU9uZVBOdm9yUlpsVQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-08), selo sugerido relato
-Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
+### HotHardware (2026-12-09), selo sugerido rumor
+Manchete: No Xbox Or PS5? GTA 6 Now Streams Directly On These Samsung TVs - HotHardware
+Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxPMWRqdmMtY19LNHBsZVJhdjV6Zll4bVRsWXd4UjRRWERkSXhELXpBdFh6RUV5WHhEYTIyVVZZVjJQOWFvTnh6VGdDWk9OT0VGTGRkV2IyYnBodHE3NUpIcHdITVdnYVo3V2pUUXc1Njg4aWpINUh5Q2ZIRTVPQmNveA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN | What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
+Outras manchetes: No Xbox Or PS5? GTA 6 Now Streams Directly On These Samsung TVs - HotHardware | No Xbox Or PS5? GTA 6 Now Streams Directly On These Samsung TVs - HotHardware
 
 
 ## Assunto 3
+
+### eurogamer.net (2026-12-09), selo sugerido relato
+Manchete: It's now possible to play GTA 6 on Samsung TVs without owning a console
+Link: https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming
+
+It's now possible to play GTA 6 on Samsung TVs without owning a console
+Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6. While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to stream it to other devices.
+This has now changed, as GTA 6's Xbox Cloud Gaming support has been extended to Samsung smart TVs. Microsoft announced the expanded partnership yesterday, confirming that existing owners of the game won't need to buy it again in order to stream it.
+Those who don't own a copy of GTA 6 can buy it online through the Xbox Store, or through the Xbox App on Samsung TVs. In either case, you'll need the Xbox App installed to be able to stream the game.
+Microsoft said GTA 6 streaming is available on select Samsung smart TVs released from 2021 onwards, and recommended an internet connection speed of at least 20Mbps, using a wired Ethernet connection or a 5GHz Wi-Fi network.
+But owning a copy of GTA 6 is not enough to stream it uninterrupted: you still need to buy cloud playtime. A Game Pass subscription gives you a certain allotment of hours each month, depending on the tier you subscribe at, but you can also buy cloud playtime in chunks, starting at $4 / £3 for 10 hours. Finally, there's the ad-supported tier, which is the free option, though it may come with session limitations.
+In September, Microsoft introduced monthly Xbox Cloud Gaming limits to all three tiers of Game Pass, just a few weeks after it started testing an ad-supported option for game streaming.
+Xbox has had a years-long partnership with Samsung, after the company brought the Xbox App to Samsung TVs in 2022, allowing games from a wide catalogue of first and third-party titles to be streamed without the need for a physical console.
+Catch the updated Eurogamer's GTA 6 walkthrough for a comprehensive list of Illegal Operations and their locations, and a full list of Randy's Wishlist car locations. If you're on your way to 100 percenting the game, here's a 100 percent checklist.
+
+### eurogamer.net (2026-12-09), selo sugerido relato
+Manchete: It's now possible to play GTA 6 on Samsung TVs without owning a console
+Link: https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming
+
+It's now possible to play GTA 6 on Samsung TVs without owning a console
+Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6. While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to stream it to other devices.
+This has now changed, as GTA 6's Xbox Cloud Gaming support has been extended to Samsung smart TVs. Microsoft announced the expanded partnership yesterday, confirming that existing owners of the game won't need to buy it again in order to stream it.
+Those who don't own a copy of GTA 6 can buy it online through the Xbox Store, or through the Xbox App on Samsung TVs. In either case, you'll need the Xbox App installed to be able to stream the game.
+Microsoft said GTA 6 streaming is available on select Samsung smart TVs released from 2021 onwards, and recommended an internet connection speed of at least 20Mbps, using a wired Ethernet connection or a 5GHz Wi-Fi network.
+But owning a copy of GTA 6 is not enough to stream it uninterrupted: you still need to buy cloud playtime. A Game Pass subscription gives you a certain allotment of hours each month, depending on the tier you subscribe at, but you can also buy cloud playtime in chunks, starting at $4 / £3 for 10 hours. Finally, there's the ad-supported tier, which is the free option, though it may come with session limitations.
+In September, Microsoft introduced monthly Xbox Cloud Gaming limits to all three tiers of Game Pass, just a few weeks after it started testing an ad-supported option for game streaming.
+Xbox has had a years-long partnership with Samsung, after the company brought the Xbox App to Samsung TVs in 2022, allowing games from a wide catalogue of first and third-party titles to be streamed without the need for a physical console.
+Catch the updated Eurogamer's GTA 6 walkthrough for a comprehensive list of Illegal Operations and their locations, and a full list of Randy's Wishlist car locations. If you're on your way to 100 percenting the game, here's a 100 percent checklist.
+
+### Mashable (2026-12-09), selo sugerido rumor
+Manchete: You can now play 'GTA 6' on Samsung TVs without a console - Mashable
+Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxQNUtkSmQ3WHMxLXBzZVppenlENGdvSzFZSURqdERCNEVfd0tOdmZiZHRfVFR0RVotVXVTZXFoVklMVjdLQmpObWZXb0xMVndDbnFoYUI3VWZkb2FHaVB1X3RaaGxUYmR4SjdfdGFNMEYySmZaaFBvQUlSOGlYdXZVLQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: It's now possible to play GTA 6 on Samsung TVs without owning a console, and Xbox Cloud Gaming is the reason why - Eurogamer.net | It's now possible to play GTA 6 on Samsung TVs without owning a console
+
+
+## Assunto 4
+
+### PlayDayOne (2026-12-09), selo sugerido rumor
+Manchete: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
+Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWlBJR2hQMHhOb3JhdkRFWmtoZWxFal9OTmEteUsyLWp4Tk5acmlwT21FTl9reFNMR29qY2dZV1FuYnRWXzBGT0RSUGh1aWZYSVBfVVQya0FZMFlCNGJzaGxJNVdZcUtzRDE4N21XeDdfMkk?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### PlayDayOne (2026-12-09), selo sugerido rumor
+Manchete: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
+Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWlBJR2hQMHhOb3JhdkRFWmtoZWxFal9OTmEteUsyLWp4Tk5acmlwT21FTl9reFNMR29qY2dZV1FuYnRWXzBGT0RSUGh1aWZYSVBfVVQya0FZMFlCNGJzaGxJNVdZcUtzRDE4N21XeDdfMkk?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### PlayDayOne (2026-12-09), selo sugerido rumor
+Manchete: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
+Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWlBJR2hQMHhOb3JhdkRFWmtoZWxFal9OTmEteUsyLWp4Tk5acmlwT21FTl9reFNMR29qY2dZV1FuYnRWXzBGT0RSUGh1aWZYSVBfVVQya0FZMFlCNGJzaGxJNVdZcUtzRDE4N21XeDdfMkk?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne | Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
+
+
+## Assunto 5
+
+### GameSpot (2026-12-09), selo sugerido relato
+Manchete: Day of the Devs: The Game Awards 2026 Showcase – Everything Revealed - GameSpot
+Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWctTEJ3TE9sWmVrOFBLU0htc2phMGNhRHJya2U2eWZ3Y21OS3FpYUNwNE1pVE5PNXFIZl92UTBQNTZEZU5pZjJnY0JhSENGVzMzdzFFUHpwTERHcG5sWWhxMnFlbXY0VnpBbmFqR2E2QmkzenF1VzdKUElTeHN5OFlCRUIyMnNBNUh0MzJrNXFfYnpBSmtJaXVhTHFjeUVmTkE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### GameSpot (2026-12-09), selo sugerido relato
+Manchete: Day of the Devs: The Game Awards 2026 Showcase – Everything Revealed - GameSpot
+Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWctTEJ3TE9sWmVrOFBLU0htc2phMGNhRHJya2U2eWZ3Y21OS3FpYUNwNE1pVE5PNXFIZl92UTBQNTZEZU5pZjJnY0JhSENGVzMzdzFFUHpwTERHcG5sWWhxMnFlbXY0VnpBbmFqR2E2QmkzenF1VzdKUElTeHN5OFlCRUIyMnNBNUh0MzJrNXFfYnpBSmtJaXVhTHFjeUVmTkE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### CGMagazine (2026-12-09), selo sugerido rumor
+Manchete: Everything Announced at Day of the Devs: The Game Awards Digital Showcase 2026 - CGMagazine
+Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE84MnV4LVhDNHVUUDdMWFRjMTZNVjhla2NHRTlFU2tBUWRBaFJYUEFVVTNSbnNkcU5JTTcwVVZianlJaFh4RnBQUG1LeWFFbEFPUDBkMGRMX0x4SzN3RTF4N1BjZUlOY3pIakVQM19CWFBFZmJ5VGR4bUFZQjdWU1k?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Every Indie Shown At Day Of The Devs: The Game Awards Edition 2026 - Game Informer | The Day of The Devs: The Game Awards Edition 2026 – All The Games - Kakuchopurei
+
+
+## Assunto 6
+
+### IGN Pakistan (2026-12-09), selo sugerido relato
+Manchete: GTA 6 Chapter 2 Originally Started Very Differently, Rockstar Reveals - IGN Pakistan
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1ZoNEtBOUFFMDI0dm5rOWQtenA2VDdtVzlUeDNWSjZPVG94QnBQZlY2Qlk4T3FxX0g3a19xTFhKQjNkeHF3anZRSW9sZkpFZ0RSREtWbVJRYzNnaFNZRXFwVmVfNTJGbU05Z0lPX1hNbE0wNUZpS1FmQk5GcUNhRmZnNTVBN1dKa2w5Rl8ySGtoTlFlcDNVcmRBdkdXN28tZU9lOVdDRmZYSlY0RlUwUDNCejJ0U1hPVU5SejZzRTZwa0xfQ1cw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN (2026-12-09), selo sugerido relato
+Manchete: 'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently - IGN
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOeGxpYXZMMDlMclctYXZhTXRoQ2NnQUZTVWpuVHB3dXpNMGEtWFM2Q3ZqYmRKYlJKUm5QNmNzdFNUeFlrRUY0aHFTb1c1bXI1U281cWw5dHZUS1RTaDVlQ1I4STJIaExWS0x4X1lQazN6c1FqNE9ESkMwZ1NSeThxcHNOaFl2ejd6dDd2R3Azd3pKNFh1Xzk4aG5Oenp5Zw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN (2026-12-09), selo sugerido relato
+Manchete: 'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently - IGN
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOeGxpYXZMMDlMclctYXZhTXRoQ2NnQUZTVWpuVHB3dXpNMGEtWFM2Q3ZqYmRKYlJKUm5QNmNzdFNUeFlrRUY0aHFTb1c1bXI1U281cWw5dHZUS1RTaDVlQ1I4STJIaExWS0x4X1lQazN6c1FqNE9ESkMwZ1NSeThxcHNOaFl2ejd6dDd2R3Azd3pKNFh1Xzk4aG5Oenp5Zw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: 'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently - IGN | 'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently - IGN
+
+
+## Assunto 7
 
 ### Instant Gaming News (2026-12-09), selo sugerido rumor
 Manchete: In addition to Resident Evil Veronica, Capcom reportedly has one or two announcements to make at The Game Awards 2026 - Instant Gaming News
@@ -57,131 +165,39 @@ Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdWhQM3V1NE1rc2NOOTEzb
 
 (só a manchete: a matéria não abriu)
 
-### Wccftech (2026-12-08), selo sugerido rumor
-Manchete: CAPCOM Could Show More Than Resident Evil Veronica At The Game Awards, As The Publisher Reportedly Has “One or Two Surprises” Up Its Sleeve - Wccftech
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVNiRWZoWm5aRXdqcnZZUzNfR0pvdm4yU2F2Qi1tdXgxWGItSG5QX0MyY3NtSEN2MFlHRTk5S204UG9Sem01VW5YVlN0NTZKYVcwUTNwZDMtbmt6a3lVNDlNRl90aFd4VkQ2dHh1VENpdmRQZ3Jwd2UxSzZET19zX0xVMVdvN0V1YUx0U0pIUm7SAZYBQVVfeXFMTzh2cm1ZckFtZmQtM0xJTXFGVXJDUXdvSEhYZ0luNmdxMS1ZMHE2bUZuRkFvTmYwM2tQU0NTdnNGZWdyVDg1ZzRsUVI0QWtYVThtT0ZrTVlKZTFJZkY3d0hCR21xdVRrTDI4UjR3bHQ2d2s1NTBkMHp5Wi15NmNOOV9LTUU5MFk2Rll1OE1hTVpqeFZyWWlB?oc=5
+### Instant Gaming News (2026-12-09), selo sugerido rumor
+Manchete: In addition to Resident Evil Veronica, Capcom reportedly has one or two announcements to make at The Game Awards 2026 - Instant Gaming News
+Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdWhQM3V1NE1rc2NOOTEzbGR2X0JOYU5mWGpwYWp3ZElrNW8tenJycnMyWTV2UVNjQnMwdWppMVFzVllDMHd4VkF2WDJxQ0xRSWlLTDdKa0phTUpkOE42RW5CZHV2QjluZDh4aUx2SjZOSEVpdUJyeXBxaVdSck04VlFxbXAtMHJpR2loRE9rbmhqVkFkTmVsV1g4aXdfQ0FwN2wtaURLcVRudVBtMFJaY3Y5S05kZkdTY213U2duYjl0THRpamdoTUY0OWpXSm5sLUY0TWNTMVNvTktsQkp6b19QdXFmbHFEbjhQTk4ybnNHdjhFdGV2LTdR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Wccftech (2026-12-08), selo sugerido rumor
-Manchete: CAPCOM Could Show More Than Resident Evil Veronica At The Game Awards, As The Publisher Reportedly Has “One or Two Surprises” Up Its Sleeve - Wccftech
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVNiRWZoWm5aRXdqcnZZUzNfR0pvdm4yU2F2Qi1tdXgxWGItSG5QX0MyY3NtSEN2MFlHRTk5S204UG9Sem01VW5YVlN0NTZKYVcwUTNwZDMtbmt6a3lVNDlNRl90aFd4VkQ2dHh1VENpdmRQZ3Jwd2UxSzZET19zX0xVMVdvN0V1YUx0U0pIUm7SAZYBQVVfeXFMTzh2cm1ZckFtZmQtM0xJTXFGVXJDUXdvSEhYZ0luNmdxMS1ZMHE2bUZuRkFvTmYwM2tQU0NTdnNGZWdyVDg1ZzRsUVI0QWtYVThtT0ZrTVlKZTFJZkY3d0hCR21xdVRrTDI4UjR3bHQ2d2s1NTBkMHp5Wi15NmNOOV9LTUU5MFk2Rll1OE1hTVpqeFZyWWlB?oc=5
+### Instant Gaming News (2026-12-09), selo sugerido rumor
+Manchete: In addition to Resident Evil Veronica, Capcom reportedly has one or two announcements to make at The Game Awards 2026 - Instant Gaming News
+Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdWhQM3V1NE1rc2NOOTEzbGR2X0JOYU5mWGpwYWp3ZElrNW8tenJycnMyWTV2UVNjQnMwdWppMVFzVllDMHd4VkF2WDJxQ0xRSWlLTDdKa0phTUpkOE42RW5CZHV2QjluZDh4aUx2SjZOSEVpdUJyeXBxaVdSck04VlFxbXAtMHJpR2loRE9rbmhqVkFkTmVsV1g4aXdfQ0FwN2wtaURLcVRudVBtMFJaY3Y5S05kZkdTY213U2duYjl0THRpamdoTUY0OWpXSm5sLUY0TWNTMVNvTktsQkp6b19QdXFmbHFEbjhQTk4ybnNHdjhFdGV2LTdR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: CAPCOM Could Show More Than Resident Evil Veronica At The Game Awards, As The Publisher Reportedly Has “One or Two Surprises” Up Its Sleeve - Wccftech | CAPCOM Could Show More Than Resident Evil Veronica At The Game Awards, As The Publisher Reportedly Has “One or Two Surprises” Up Its Sleeve - Wccftech
-
-
-## Assunto 4
-
-### FandomWire (2026-12-08), selo sugerido rumor
-Manchete: All Confirmed and Rumored Game Announcements at The Game Awards 2026 - FandomWire
-Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0M2VWxHQjJZc3NSckxzTUN1YTFPc0dndnRtdi1TRXMwN3FYSU92aWlPcUJKNTViYzluSUVPbHJxX1NMMHdqR1FrQ05rMGxWWlpfZ1RaYmE5N0lxTUlCdU04NVBmNVdUY2NJNGUxQmlaX2oyZUpCZmpSSkhHUG9MMDJvaERiN3Bm?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### FandomWire (2026-12-08), selo sugerido rumor
-Manchete: All Confirmed and Rumored Game Announcements at The Game Awards 2026 - FandomWire
-Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0M2VWxHQjJZc3NSckxzTUN1YTFPc0dndnRtdi1TRXMwN3FYSU92aWlPcUJKNTViYzluSUVPbHJxX1NMMHdqR1FrQ05rMGxWWlpfZ1RaYmE5N0lxTUlCdU04NVBmNVdUY2NJNGUxQmlaX2oyZUpCZmpSSkhHUG9MMDJvaERiN3Bm?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### FandomWire (2026-12-08), selo sugerido rumor
-Manchete: All Confirmed and Rumored Game Announcements at The Game Awards 2026 - FandomWire
-Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0M2VWxHQjJZc3NSckxzTUN1YTFPc0dndnRtdi1TRXMwN3FYSU92aWlPcUJKNTViYzluSUVPbHJxX1NMMHdqR1FrQ05rMGxWWlpfZ1RaYmE5N0lxTUlCdU04NVBmNVdUY2NJNGUxQmlaX2oyZUpCZmpSSkhHUG9MMDJvaERiN3Bm?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: All Confirmed and Rumored Game Announcements at The Game Awards 2026 - FandomWire | The Game Awards 2026: What will (and could) be announced? - Indy100
-
-
-## Assunto 5
-
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN
-Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUdOSVJaY1hmOENXU00xVF80T3JLYVRPLXBPZnBOZ2FTc2N3Q2FiS0dLa3pnOGpEYl84dVgxMlFHazY2WFhZVTQ3elBpNXhWTUhCWS1IdHYwX0RMQUhMVVJ5RU9JR29uaXc4MElJd2pMN3FrY0tMTWVFWG9peDdOUkNpNm5jSkQxTm1ubDV5U0hIajdqMmhjX3V2QmgzWlo3RXl4YVQ0OG5FSjZ4UkNvbW1FNlJmSldpWXNzMw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN
-Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUdOSVJaY1hmOENXU00xVF80T3JLYVRPLXBPZnBOZ2FTc2N3Q2FiS0dLa3pnOGpEYl84dVgxMlFHazY2WFhZVTQ3elBpNXhWTUhCWS1IdHYwX0RMQUhMVVJ5RU9JR29uaXc4MElJd2pMN3FrY0tMTWVFWG9peDdOUkNpNm5jSkQxTm1ubDV5U0hIajdqMmhjX3V2QmgzWlo3RXl4YVQ0OG5FSjZ4UkNvbW1FNlJmSldpWXNzMw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN
-Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUdOSVJaY1hmOENXU00xVF80T3JLYVRPLXBPZnBOZ2FTc2N3Q2FiS0dLa3pnOGpEYl84dVgxMlFHazY2WFhZVTQ3elBpNXhWTUhCWS1IdHYwX0RMQUhMVVJ5RU9JR29uaXc4MElJd2pMN3FrY0tMTWVFWG9peDdOUkNpNm5jSkQxTm1ubDV5U0hIajdqMmhjX3V2QmgzWlo3RXl4YVQ0OG5FSjZ4UkNvbW1FNlJmSldpWXNzMw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN | GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN
-
-
-## Assunto 6
-
-### Insider Gaming (2026-12-09), selo sugerido rumor
-Manchete: Injustice 3 Screenshots Leak Ahead Of The Game Awards - Insider Gaming
-Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUQzOHJvb09pSDFSbmQ5Zy0tYlVMM0p1aHFHQ0NvblB0aFpHRjN2bjk3aXpQOUJWMUpyUDF4cWdWTVhLb3RkczZHY0VDTERONERfV0w5U2hoR3BueVhnenQ0UUl3ZEczN004UDZJbmstVmJmNFpNR0d4aVBNbUcwZnpCZDBwanBv?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-08), selo sugerido relato
-Manchete: Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNV8zNW5qaV9YaVdlTnFKcWljVjVEamJ5cGRSMUdOZW43cGZ4RkJmQ3ZlUGNmdG54eVFzT3dvRmRmWUVLNWRYdnhkN1llOFpyWm44TlQ4NnRPX1k5dDN3?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-08), selo sugerido relato
-Manchete: Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNV8zNW5qaV9YaVdlTnFKcWljVjVEamJ5cGRSMUdOZW43cGZ4RkJmQ3ZlUGNmdG54eVFzT3dvRmRmWUVLNWRYdnhkN1llOFpyWm44TlQ4NnRPX1k5dDN3?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards - Polygon.com | Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards - Polygon.com
-
-
-## Assunto 7
-
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6: Clear Skies | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWF96NFVpSF9TLWZSOWRlaVZUX2dsNWJEX2NFbTJNZF91VlJ4a0ZFVDlmZVQ2UnFCTk9ZN0ZGNEtZUnB3RGtTNk5HWXRFMlJXbFRBN3VnR3VRYkhMb09wMl9XNGRVQWVNQUhUdzBFU1FvVG4wZVdr?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6: Clear Skies | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWF96NFVpSF9TLWZSOWRlaVZUX2dsNWJEX2NFbTJNZF91VlJ4a0ZFVDlmZVQ2UnFCTk9ZN0ZGNEtZUnB3RGtTNk5HWXRFMlJXbFRBN3VnR3VRYkhMb09wMl9XNGRVQWVNQUhUdzBFU1FvVG4wZVdr?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6: Clear Skies | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWF96NFVpSF9TLWZSOWRlaVZUX2dsNWJEX2NFbTJNZF91VlJ4a0ZFVDlmZVQ2UnFCTk9ZN0ZGNEtZUnB3RGtTNk5HWXRFMlJXbFRBN3VnR3VRYkhMb09wMl9XNGRVQWVNQUhUdzBFU1FvVG4wZVdr?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6: Clear Skies | Gameplay Walkthrough (4K) - IGN | GTA 6: Clear Skies | Gameplay Walkthrough (4K) - IGN
+Outras manchetes: In addition to Resident Evil Veronica, Capcom reportedly has one or two announcements to make at The Game Awards 2026 - Instant Gaming News | In addition to Resident Evil Veronica, Capcom reportedly has one or two announcements to make at The Game Awards 2026 - Instant Gaming News
 
 
 ## Assunto 8
 
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6: Discharge Time | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE1JM1p5S3YySkZ2UW9zRWpGUk9VZHN4TnBqcVktYkRyOVRFa3V4VWp0dEtDOE02RUwtc3c0a29lcmdaeTUyLWZkdHdNMW1Jb081Sl9VVEVZaDdUb1JLZ3BCb0xBam1OUGUwX0Vqay1hX1R3VU80dV9QZExTTQ?oc=5
+### IGN (2026-12-09), selo sugerido relato
+Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6: Recalibration | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE51cmYzSG14MnNobUU4Q3ZZYU1WWm80TjZOak1IcWk5Sy10TXpyczBKZFFMb0U4VXBxN3NTcUpXTzdxeVBhZ0x5Ty1yMFhGcGNoQzY5WklfX2pTeXFPaWw1UGlnQ0g5OFFQS3lZY0xRUDdLVDN6aDNIZzRn?oc=5
+### IGN (2026-12-09), selo sugerido relato
+Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-08), selo sugerido relato
-Manchete: GTA 6: Recalibration | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE51cmYzSG14MnNobUU4Q3ZZYU1WWm80TjZOak1IcWk5Sy10TXpyczBKZFFMb0U4VXBxN3NTcUpXTzdxeVBhZ0x5Ty1yMFhGcGNoQzY5WklfX2pTeXFPaWw1UGlnQ0g5OFFQS3lZY0xRUDdLVDN6aDNIZzRn?oc=5
+### IGN (2026-12-09), selo sugerido relato
+Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6: Swamped | Gameplay Walkthrough (4K) - IGN | GTA 6: Buck Me | Gameplay Walkthrough (4K) - IGN
+Outras manchetes: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN | What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
