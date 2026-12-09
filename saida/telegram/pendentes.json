@@ -1082,5 +1082,21 @@
     "situacao": "agendado",
     "message_id": 1030,
     "enviado": "2026-12-08T15:17:27.710371"
+  },
+  "0ec06684c3": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-09_gg_explica.json",
+    "video": "radar_2026-12-09_patch_saves_reel",
+    "impressao": "deb9b3653579",
+    "situacao": "agendado",
+    "message_id": 1051,
+    "enviado": "2026-12-09T07:13:37.826649"
+  },
+  "0c9643ac6e": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-09_gg_explica.json",
+    "video": "radar_2026-12-09_garagens_reel",
+    "impressao": "70dfd1fcf8ea",
+    "situacao": "agendado",
+    "message_id": 1052,
+    "enviado": "2026-12-09T07:15:39.240579"
   }
 }
