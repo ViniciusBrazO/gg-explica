@@ -1,0 +1,238 @@
+{
+  "marca": "gg_explica",
+  "semana": "2026-12-10",
+  "videos": [
+    {
+      "id": "radar_2026-12-10_samsung_tv_reel",
+      "serie": "radar",
+      "status": "rascunho",
+      "data": "2026-12-10",
+      "horario": "09:00:00",
+      "formato": "reel",
+      "gerar_reel": true,
+      "plataformas": ["instagram", "facebook"],
+      "legenda_post": "DÁ PRA JOGAR GTA 6 SEM CONSOLE, NA TV!\nSegundo a Eurogamer, o Xbox Cloud Gaming chegou às smart TVs Samsung de 2021 em diante. Quem já tem o jogo não paga de novo.\nPrecisa do app Xbox na TV e internet de pelo menos 20 Mbps, de preferência no cabo ou no Wi-Fi 5 GHz.\nAtenção: ainda é preciso ter horas de nuvem, do Game Pass ou compradas a partir de US$ 4 por 10 horas.\nFonte: Eurogamer, 09/12/2026\nManda pro parceiro que não tem console. Você jogaria na nuvem? Sim ou não?",
+      "hashtags": [],
+      "publi": false,
+      "voz_ia": true,
+      "produtos": [],
+      "cenas": [
+        {
+          "tipo": "gancho",
+          "narracao": "Dá pra jogar GTA 6 na TV da Samsung, sem console nenhum.",
+          "estilo": "manchete",
+          "kicker": "SEM CONSOLE",
+          "titulo": "GTA 6 na *TV Samsung*, sem console",
+          "texto": "Xbox Cloud Gaming",
+          "selo": "relato",
+          "fonte": "Eurogamer, 09/12/2026",
+          "fonte_url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+          "fundo_clipe": "busca:lucia rosto close dia",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "A Microsoft liberou o jogo na nuvem das smart TVs Samsung lançadas de dois mil e vinte e um em diante. Quem já comprou o GTA 6 não paga de novo.",
+          "titulo": "TVs de *2021* em diante",
+          "texto": "Quem já tem o jogo não paga de novo",
+          "selo": "relato",
+          "fonte": "Eurogamer, 09/12/2026",
+          "fonte_url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+          "fundo_clipe": "busca:casal carro estrada pôr do sol",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Você instala o app do Xbox na TV e precisa de pelo menos vinte megas de internet, de preferência no cabo ou no Wi-Fi de cinco gigahertz.",
+          "titulo": "Mínimo de *20 Mbps*",
+          "texto": "Cabo ou Wi-Fi 5 GHz",
+          "selo": "relato",
+          "fonte": "Eurogamer, 09/12/2026",
+          "fonte_url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+          "fundo_clipe": "busca:vice city avenida neon noite",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Mas tem pegadinha: ter o jogo não basta, você precisa de horas de nuvem. Vêm no Game Pass, ou dá pra comprar a partir de quatro dólares por dez horas. Tem também o plano grátis com anúncios, que pode ter limite de sessão.",
+          "titulo": "A pegadinha: *horas de nuvem*",
+          "texto": "A partir de US$ 4 por 10 horas",
+          "selo": "relato",
+          "fonte": "Eurogamer, 09/12/2026",
+          "fonte_url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+          "fundo_clipe": "busca:assalto telhado helicóptero",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "cta",
+          "narracao": "Manda pro parceiro que não tem console. Hoje às doze eu mostro o que vem em dobro no GTA Online, segue pra não perder. Você jogaria na nuvem? Sim ou não?",
+          "titulo": "Jogaria *na nuvem*?",
+          "texto": "Sim ou não",
+          "fundo_clipe": "busca:moto praia entardecer",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        }
+      ],
+      "notas_revisao": "RELATO: só a Eurogamer (09/12) abriu; Microsoft anunciou, mas não abri o comunicado oficial. Confira no Xbox Wire e troque para CONFIRMADO. Preço em dólar como na fonte, sem conversão.",
+      "chamada_seguir": "Hoje 12h: o que vem em dobro no GTA Online"
+    },
+    {
+      "id": "radar_2026-12-10_online_semana_reel",
+      "serie": "radar",
+      "status": "rascunho",
+      "data": "2026-12-10",
+      "horario": "12:00:00",
+      "formato": "reel",
+      "gerar_reel": true,
+      "plataformas": ["instagram", "facebook"],
+      "legenda_post": "GTA ONLINE: GANHE 100 MIL E BÔNUS EM TRIPLO!\nDe 10 a 16/12, o Project Overthrow paga 3x GTA$ e RP, e a missão semanal dá GTA$ 100.000 por uma missão dele.\nAinda tem Skydive da Junk Energy em 4x e 40% off no Mammoth Avenger.\nCarros com 30% off: Dinka RT3000, Fathom FR36 e Lampadati Casco, entre outros.\nArmas grátis no Gun Van são só para assinantes do GTA+.\nFonte: Powerup Gaming (guia da semana), 09/12/2026\nManda pro parceiro que joga Online. Qual missão você faz primeiro?",
+      "hashtags": [],
+      "publi": false,
+      "voz_ia": true,
+      "produtos": [],
+      "cenas": [
+        {
+          "tipo": "gancho",
+          "narracao": "GTA Online essa semana: cem mil de dinheiro por uma missão e bônus em triplo.",
+          "estilo": "manchete",
+          "kicker": "GTA ONLINE",
+          "titulo": "GTA Online paga *GTA$ 100 mil* por uma missão",
+          "texto": "De 10 a 16/12",
+          "selo": "relato",
+          "fonte": "Powerup Gaming, 09/12/2026",
+          "fonte_url": "https://powerupgaming.co.uk/2026/12/09/gta-online-weekly-update-december-10-16/",
+          "fundo_clipe": "busca:jason rosto close noite",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "É pra todo mundo. Termina uma missão do Project Overthrow e leva cem mil dólares do jogo. E o Overthrow ainda paga em triplo, dinheiro e pontos de experiência.",
+          "titulo": "Overthrow *3x* GTA$ e RP",
+          "texto": "Missão semanal: GTA$ 100.000",
+          "selo": "relato",
+          "fonte": "Powerup Gaming, 09/12/2026",
+          "fonte_url": "https://powerupgaming.co.uk/2026/12/09/gta-online-weekly-update-december-10-16/",
+          "fundo_clipe": "busca:perseguição carro viatura rua",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "E tem bônus empilhado: o Skydive da Junk Energy paga quatro vezes mais, e as corridas da comunidade e as aulas de voo pagam em dobro.",
+          "titulo": "Skydive *4x*",
+          "texto": "Corridas e aulas de voo: 2x",
+          "selo": "relato",
+          "fonte": "Powerup Gaming, 09/12/2026",
+          "fonte_url": "https://powerupgaming.co.uk/2026/12/09/gta-online-weekly-update-december-10-16/",
+          "fundo_clipe": "busca:paisagem leonida céu aérea",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Nas compras, o Mammoth Avenger sai com quarenta por cento de desconto. E carros como o Dinka RT3000 e o Fathom FR36 estão com trinta por cento off.",
+          "titulo": "Avenger *40% off*",
+          "texto": "Carros com 30% off",
+          "selo": "relato",
+          "fonte": "Powerup Gaming, 09/12/2026",
+          "fonte_url": "https://powerupgaming.co.uk/2026/12/09/gta-online-weekly-update-december-10-16/",
+          "fundo_clipe": "busca:carro esportivo vitrine noite",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "cta",
+          "narracao": "As armas grátis da Gun Van são só pra quem assina o GTA+. Tudo vale até dia dezesseis. Manda pro parceiro que joga Online. Amanhã tem mais uma dica de quem joga, segue pra não perder. Qual missão você faz primeiro?",
+          "titulo": "Qual missão *primeiro*?",
+          "texto": "Vale até 16/12",
+          "fundo_clipe": "busca:grassrivers pântano barco",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        }
+      ],
+      "notas_revisao": "RELATO: números do guia Powerup Gaming (09/12); não consegui abrir o Newswire da Rockstar (só o título carregou). Confira no Newswire e troque para CONFIRMADO. Itens grátis da Gun Van são exclusivos do GTA+, por isso o Reel não diz 'grátis para todos'. Troque fonte_url pelo link do Newswire.",
+      "chamada_seguir": "Amanhã: uma dica pra quem joga GTA 6"
+    },
+    {
+      "id": "radar_2026-12-10_game_awards_hoje_reel",
+      "serie": "radar",
+      "status": "rascunho",
+      "data": "2026-12-10",
+      "horario": "15:00:00",
+      "formato": "reel",
+      "gerar_reel": true,
+      "plataformas": ["instagram", "facebook"],
+      "legenda_post": "GAME AWARDS É HOJE, 21H30!\nSegundo o Voxel, a cerimônia começa às 21h30 no horário de Brasília. É onde saem os anúncios e trailers do ano.\nA própria conta do evento chamou o público para a Ilha Rockfort, o que indica Resident Evil Veronica por lá.\nO resto é rumor: o Voxel cita Witcher, Silent Hill e Injustice 3, sem nada confirmado.\nFonte: Voxel (Estadão), 09/12/2026\nManda pro parceiro que joga. O que você mais quer ver hoje?",
+      "hashtags": [],
+      "publi": false,
+      "voz_ia": true,
+      "produtos": [],
+      "cenas": [
+        {
+          "tipo": "gancho",
+          "narracao": "O Game Awards é hoje às nove e meia da noite, e o GTA 6 está na disputa.",
+          "estilo": "manchete",
+          "kicker": "GAME AWARDS",
+          "titulo": "Game Awards *hoje, 21h30*",
+          "texto": "Horário de Brasília",
+          "selo": "relato",
+          "fonte": "Voxel (Estadão), 09/12/2026",
+          "fonte_url": "https://www.estadao.com.br/tecmundo/voxel/gta-6-resident-evil-veronica-witcher-4-e-mais-os-jogos-que-podem-aparecer-no-the-game-awards-2026/",
+          "fundo_clipe": "busca:cal hampton rosto close",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Segundo o Voxel, a cerimônia de Geoff Keighley é hoje, às vinte e uma e trinta no horário de Brasília. É onde costumam sair anúncios e trailers inéditos.",
+          "titulo": "Anúncios e trailers",
+          "texto": "21h30 em Brasília",
+          "selo": "relato",
+          "fonte": "Voxel (Estadão), 09/12/2026",
+          "fonte_url": "https://www.estadao.com.br/tecmundo/voxel/gta-6-resident-evil-veronica-witcher-4-e-mais-os-jogos-que-podem-aparecer-no-the-game-awards-2026/",
+          "fundo_clipe": "busca:boobie ike clube noite",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "O que parece certo: a conta oficial do evento convidou o público pra Ilha Rockfort, cenário de Resident Evil, o que indica o remake Veronica na festa.",
+          "titulo": "Resident Evil *Veronica* na festa",
+          "texto": "Pista da conta oficial",
+          "selo": "relato",
+          "fonte": "Voxel (Estadão), 09/12/2026",
+          "fonte_url": "https://www.estadao.com.br/tecmundo/voxel/gta-6-resident-evil-veronica-witcher-4-e-mais-os-jogos-que-podem-aparecer-no-the-game-awards-2026/",
+          "fundo_clipe": "busca:raul bautista rosto",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "O resto é só rumor: o Voxel fala em Witcher, Silent Hill e Injustice 3, mas são só boatos, a gente descobre hoje à noite.",
+          "titulo": "O resto é *rumor*",
+          "texto": "Witcher, Silent Hill, Injustice 3",
+          "selo": "rumor",
+          "fundo_clipe": "busca:port gellhorn porto noite",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "cta",
+          "narracao": "Manda pro parceiro que vai assistir. Amanhã eu conto o que saiu, segue pra não perder. O que você mais quer ver hoje?",
+          "titulo": "O que você *quer ver*?",
+          "texto": "Conta aí",
+          "fundo_clipe": "busca:ambrosia plantação campo dia",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        }
+      ],
+      "notas_revisao": "RELATO: horário 21h30 e lista de rumores vêm do Voxel (10/12 diz 'nesta quinta'); ontem o post do Game Awards falou 22h por conta própria, confira em thegameawards.com. Rumores sem selo de fato. Sem material vazado (Injustice 3 só citado como rumor, sem imagem).",
+      "chamada_seguir": "Amanhã: o que saiu no Game Awards"
+    }
+  ]
+}
