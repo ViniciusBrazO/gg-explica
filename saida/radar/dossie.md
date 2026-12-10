@@ -46,6 +46,8 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld
 
 (só a manchete: a matéria não abriu)
 
+Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+
 
 ## Assunto 3
 
@@ -72,6 +74,29 @@ Outras manchetes: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Includ
 
 ## Assunto 4
 
+### Kotaku (2026-12-10), selo sugerido relato
+Manchete: The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises - Kotaku
+Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOS25iWFlGaHZJQUk3NjdBREJXSmRTYS1IcS1fTFc3d3RKcHhUcXdnTEw2RDZOWmZkRlViVUF4RTQxbDhZa2E4dXc5YW9qWUtUZmFCRWFWdk8wU0tJN21kSnhRUWNEa0UzbFBFZ0M2WTNnaVh0enN2S0pPWUdKSkhyd1Q5VXRNUFJSM3d3Qnp0Z2ptbmdjRHdhcElXeEZ3WGduV0dUQnN0a0p0TEZxVVZSTGlISQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Engadget (2026-12-10), selo sugerido rumor
+Manchete: The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTE9YZ0tFX0FVZ0l5REQ4X2p6Zk5CYWpLdFdZUXhRT3pkMW9TTGR2SVotZGJ2V2Z4QVJ4RlRmT2tkeWJRaGdiRjA0bHRGbjhfWUlWX3hIQktoVDNaXzFieXAwUG95Rl8zZ3Rfa002TWUxdEFDQQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Engadget (2026-12-10), selo sugerido rumor
+Manchete: The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTE9YZ0tFX0FVZ0l5REQ4X2p6Zk5CYWpLdFdZUXhRT3pkMW9TTGR2SVotZGJ2V2Z4QVJ4RlRmT2tkeWJRaGdiRjA0bHRGbjhfWUlWX3hIQktoVDNaXzFieXAwUG95Rl8zZ3Rfa002TWUxdEFDQQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget | The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget
+
+
+## Assunto 5
+
 ### IGN Africa (2026-12-09), selo sugerido relato
 Manchete: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa
 Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGRhNHJ1MWVsTzVGcDgzYkpGbjlTb0lQTGdJdlh4WUZrY0Yya1R3Ti1mZWpYeWluU0xRVDVqZ1IwZndURTY3bE1sSy1HZlJfX0l0cUVTemVDdDU4NVJEek9iRXc3eFg3ZmdMNUM5cTlENFhsMWV2dk1BR3A2S0NURUJKRFJ6OTFNWjNBV1V6YzVoMURSUFYzaWx4OTdJTnB3bHN6RVhqM3k?oc=5
@@ -93,7 +118,7 @@ Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGRhNHJ1MWVsTzVGcDgzY
 Outras manchetes: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa | GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa
 
 
-## Assunto 5
+## Assunto 6
 
 ### www.videogamer.com (2026-12-10), selo sugerido rumor
 Manchete: The Game Awards 2026 tonight brings Resident Evil Veronica and a live GTA 6 concert - www.videogamer.com
@@ -114,29 +139,6 @@ Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhT
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN | What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
-
-
-## Assunto 6
-
-### Game News Plus (2026-12-10), selo sugerido rumor
-Manchete: Star Wars: KOTOR Remake Trailer Reportedly Leaks Ahead of The Game Awards 2026 - Game News Plus
-Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHdqSzdlR2VmTXBhV2xJMTZSWWs3dk9BSUt4LTg1TlJfWDVOdWw4c0cyNkc0VWJzZFU5Vnd3LURhNkVIV2ZqNlVXTzBpNERCX2s3Z2kxMGhIb1ZFZ2ZxelpIUU45bV9ETEt5ZlZyX0V0ekhaM2ZUR0hONTUxalFUdmMzUnFfX3phd1dYOEl1WGVpSzI2UW81UWVqN3M1WHdxdnVTQVdjdVdNblVoa0NYQzgzaGs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### PC Guide (2026-12-10), selo sugerido rumor
-Manchete: Star Wars KOTOR remake gets leaked for the second time this week as The Game Awards reveal expected - PC Guide
-Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxNTlJzalp1c3BPN1N1ZUUwektFODZTMm56MUp5YnVKdjJlM05QMVdBeE45SjNPZ3BYY2xlOHVkeHUwNlM1YngxZ1NRZmN0bVpKa25kdFRJUVRVdE1ROGdJYVBMd2RpUWJGMXhnVXl4WkY5dl9ibHJiNnJLWE1rY3FEWDNGYk02andmMWJYMnlhbC1ITWlCTy1TWVRabDV4aGJ0NHRjTTg3cU8xVHQycjhWLU9XZmVwejR4WEFwU08zdTA3ZkZXaWRNaXNOMA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### PC Guide (2026-12-10), selo sugerido rumor
-Manchete: Star Wars KOTOR remake gets leaked for the second time this week as The Game Awards reveal expected - PC Guide
-Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxNTlJzalp1c3BPN1N1ZUUwektFODZTMm56MUp5YnVKdjJlM05QMVdBeE45SjNPZ3BYY2xlOHVkeHUwNlM1YngxZ1NRZmN0bVpKa25kdFRJUVRVdE1ROGdJYVBMd2RpUWJGMXhnVXl4WkY5dl9ibHJiNnJLWE1rY3FEWDNGYk02andmMWJYMnlhbC1ITWlCTy1TWVRabDV4aGJ0NHRjTTg3cU8xVHQycjhWLU9XZmVwejR4WEFwU08zdTA3ZkZXaWRNaXNOMA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Star Wars KOTOR remake gets leaked for the second time this week as The Game Awards reveal expected - PC Guide | Star Wars KOTOR remake gets leaked for the second time this week as The Game Awards reveal expected - PC Guide
 
 
 ## Assunto 7
