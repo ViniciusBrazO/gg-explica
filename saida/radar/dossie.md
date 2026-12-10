@@ -34,6 +34,12 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld
 
 (só a manchete: a matéria não abriu)
 
+### Rockstar Games (2026-12-10), selo sugerido confirmado
+Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+
+(só a manchete: a matéria não abriu)
+
 
 ## Assunto 3
 
@@ -55,7 +61,7 @@ Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGRhNHJ1MWVsTzVGcDgzY
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa | What's in GTA VI update version 1.0.3.1? GTA 6 December 8 patch notes (1.003.001 on PS5) - Nacionale
+Outras manchetes: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa | GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa
 
 
 ## Assunto 4
