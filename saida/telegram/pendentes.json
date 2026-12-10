@@ -1114,5 +1114,29 @@
     "situacao": "agendado",
     "message_id": 1079,
     "enviado": "2026-12-09T17:15:06.675492"
+  },
+  "8e07f4ce95": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-10_gg_explica.json",
+    "video": "radar_2026-12-10_samsung_tv_reel",
+    "impressao": "d6a0dd8c116c",
+    "situacao": "agendado",
+    "message_id": 1090,
+    "enviado": "2026-12-10T09:14:27.813637"
+  },
+  "45d2dfb7a3": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-10_gg_explica.json",
+    "video": "radar_2026-12-10_online_semana_reel",
+    "impressao": "bd6802efeb10",
+    "situacao": "agendado",
+    "message_id": 1091,
+    "enviado": "2026-12-10T09:16:57.504594"
+  },
+  "af7cda9e03": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-10_gg_explica.json",
+    "video": "radar_2026-12-10_game_awards_hoje_reel",
+    "impressao": "d36ceb9464f1",
+    "situacao": "agendado",
+    "message_id": 1092,
+    "enviado": "2026-12-10T09:19:12.594442"
   }
 }
