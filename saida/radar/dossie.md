@@ -17,13 +17,13 @@ Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0R
 
 (só a manchete: a matéria não abriu)
 
-### NME (2026-12-11), selo sugerido rumor
-Manchete: Justice – ‘GTA 6: Original Score’ review: bigger is always better - NME
-Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0xmamw5ZzR5OVluV0ZYUmVqUU1DXzJNVk9feW1waGFVZWV5c0NPNFlPTUtMUTJFcjRGNmx3R1VTS1BDRURSQkFaaGVYRjdSaTY2UWpxWTVyMml3QVhqdm5QeWFjNll4Qk14VG4tLV8xMUVsc196N2phQnh4OWZUV2Vqc2xzZF9KM0d0M1JKeHNERndOWXpQWWJkSkVQSVJ0SXdQMzE0WGtvZXFMOG5aSlpLRQ?oc=5
+### FLOOD Magazine (2026-12-11), selo sugerido rumor
+Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score - EDM.com | Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score - EDM.com
+Outras manchetes: Justice – ‘GTA 6: Original Score’ review: bigger is always better - NME | Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score - EDM.com
 
 
 ## Assunto 2
@@ -141,6 +141,28 @@ Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 David Robinson Brand Manager, Sony Interactive Entertainment
 
+### blog.playstation.com (2026-12-11), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI
+Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
+
+Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+SheikhSadi80 shared Lucia and Jason at a yacht party
+Photomode_Raro shared Jason and Lucia riding away on a motorcycle
+adambomb2mk shared Jason walking away from a plane
+KintsugiRonin shared Brian’s plane flying near a jet
+lilactric_ shares Lucia posed near a pink sportscar
+lets_gaming.vp shares Lucia and Jason riding alongside the sun
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
+Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+Phil Hornshaw PlayStation Blog Contributor
+Jake Blunt Senior Community Manager, Jagex
+Eric Zheng Head of Where Winds Meet Publishing
+Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+David Robinson Brand Manager, Sony Interactive Entertainment
+
 
 ## Assunto 6
 
@@ -153,25 +175,25 @@ Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TM
 
 ## Assunto 7
 
-### Yahoo Tech (2026-12-11), selo sugerido rumor
-Manchete: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWl9vN242bXFBdGp1WFFMT3h1anVpVzY1Y1YxN0hsNjlxLTlGczVWZzRSZ0pCaERWUlFrQ3NpTHRTMEdpbkJCVnh0VTFPOWlWZlBkTFpfcGozalp4OUJFQzR3eHpZb0R6ZjFhc1JGQU1pWXNLLTliXw?oc=5
+### The Verge (2026-12-11), selo sugerido relato
+Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Gaming Age (2026-12-11), selo sugerido rumor
-Manchete: And The Game Awards 2026 winners are… - Gaming Age
-Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVnJCSUlXLVpmVkRtWUV6VGpyeTdTYXVRWW9seXVYNzJuSGpHTS02NnlpNFd5cVV5WGpsSGJnengwbjUtMmJIbk1wYU83Ui1aUE9TcHR0bjJ2LTEwWGhCdXViVHB3SnZFZUhWalVXd2J1WHlNOUhVQXRmamjSAXxBVV95cUxQVlZyQklJVy1aZlZEbVlFelRqcnk3U2F1UVlvbHl1WDcybkhqR00tNjZ5aTRXeXFVeVhqbEhiZ3p4MG41LTJiSG5NcGFPN1ItWlBPU3B0dG4ydi0xMFhoQnV1YlRwd0p2RWVIVmpVV3didVh5TTlIVUF0Zmpo?oc=5
+### The Guardian (2026-12-11), selo sugerido rumor
+Manchete: BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdTlsa2hrOVl0Yi14cXp5Uk5TbHA1MFpwR3NSTVRNUTdhb091T0dIalRiZDB6OWcxS3ZUcjBqLW1oeW1NVkJPMzg4ZFpSTi12VExqMTlLR1pSQVVuSEVhazZmdEVQWjdDUzNyekZRbWM4SE9TT2NacVh5THVNSG9INW1XTURad0pwMkVydFdZTC1OZGxIT0RGZ01KdUpIWVRadTZhalRVWVJkTlpXUmlHSE41Y1pjNFhvRlhHVFF1VGN1U0p6LV9UdlgyQndHaFZkSFB2R3JvRmhNenJfZmFn?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Gaming Age (2026-12-11), selo sugerido rumor
-Manchete: And The Game Awards 2026 winners are… - Gaming Age
-Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVnJCSUlXLVpmVkRtWUV6VGpyeTdTYXVRWW9seXVYNzJuSGpHTS02NnlpNFd5cVV5WGpsSGJnengwbjUtMmJIbk1wYU83Ui1aUE9TcHR0bjJ2LTEwWGhCdXViVHB3SnZFZUhWalVXd2J1WHlNOUhVQXRmamjSAXxBVV95cUxQVlZyQklJVy1aZlZEbVlFelRqcnk3U2F1UVlvbHl1WDcybkhqR00tNjZ5aTRXeXFVeVhqbEhiZ3p4MG41LTJiSG5NcGFPN1ItWlBPU3B0dG4ydi0xMFhoQnV1YlRwd0p2RWVIVmpVV3didVh5TTlIVUF0Zmpo?oc=5
+### The Guardian (2026-12-11), selo sugerido rumor
+Manchete: BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdTlsa2hrOVl0Yi14cXp5Uk5TbHA1MFpwR3NSTVRNUTdhb091T0dIalRiZDB6OWcxS3ZUcjBqLW1oeW1NVkJPMzg4ZFpSTi12VExqMTlLR1pSQVVuSEVhazZmdEVQWjdDUzNyekZRbWM4SE9TT2NacVh5THVNSG9INW1XTURad0pwMkVydFdZTC1OZGxIT0RGZ01KdUpIWVRadTZhalRVWVJkTlpXUmlHSE41Y1pjNFhvRlhHVFF1VGN1U0p6LV9UdlgyQndHaFZkSFB2R3JvRmhNenJfZmFn?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: And The Game Awards 2026 winners are… - Gaming Age | Did GTA 6 Sweep The Game Awards? - VICE
+Outras manchetes: BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian | BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian
 
 
 ## Assunto 8
