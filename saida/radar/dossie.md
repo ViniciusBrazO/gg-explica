@@ -5,28 +5,51 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### FLOOD Magazine (2026-12-11), selo sugerido rumor
-Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+### 80 Level (2026-12-11), selo sugerido rumor
+Manchete: All New Games Announced At The Game Awards 2026 - 80 Level
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE0tcHZURWM5U1ZnNmZQbFJseDdVNFhrQ21PbVZPdG92alhZNVY3aFFWV3dqbGhSY01lTGtrek9uQkJEMUVhVWo3S2xHZENSdV85eGdIQXlMcjNfdlY4cjh5WEl1RUdXcC1aZTQ0WU1odXFBcmFOay1IVnBB?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FLOOD Magazine (2026-12-11), selo sugerido rumor
-Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+### Steam Deck HQ (2026-12-11), selo sugerido rumor
+Manchete: All the Game Announcements from The Game Awards 2026 - Steam Deck HQ
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTFB1OEhneDltc09KdFNsYXdjOFdsZkQzT3V1NWlwSUV6c1FwdXZHTldGZTZxeENwX1Z2LURUUVIzTHpPeW54ckRIZ2ROSlR1WVZFNm52SThFM09zcVc5T09ISVZWVnNSWGJXb1MtbHRoelJTZw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FLOOD Magazine (2026-12-11), selo sugerido rumor
-Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+### Push Square (2026-12-11), selo sugerido rumor
+Manchete: All The Game Awards 2026 Winners - Push Square
+Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE5mWU9HTnp1QU9HUV8xVDFnNU9ZLTlqc0pPaHkteGRZc0xpSkpFSXFrd053N0plUUptb2RGZGRXUE5fT0FLRWhEdlgyYW13SEd6ajZId1Fkd2FVYkZLblVLelptSzdDbDZBa2VXRGVJNDczZVlF?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Justice – ‘GTA 6: Original Score’ review: bigger is always better - NME | Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score - EDM.com
+Outras manchetes: Grand Theft Auto VI dominates the 2026 Game Awards - Game Developer | Grand Theft Auto VI dominates the 2026 Game Awards - Game Developer
 
 
 ## Assunto 2
+
+### FLOOD Magazine (2026-12-11), selo sugerido rumor
+Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### FLOOD Magazine (2026-12-11), selo sugerido rumor
+Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### FLOOD Magazine (2026-12-11), selo sugerido rumor
+Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine | Justice – ‘GTA 6: Original Score’ review: bigger is always better - NME
+
+
+## Assunto 3
 
 ### Rockstar Games (2026-12-10), selo sugerido confirmado
 Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
@@ -49,7 +72,7 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld
 Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games | GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
 
 
-## Assunto 3
+## Assunto 4
 
 ### XBOX Wire (2026-12-09), selo sugerido confirmado
 Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
@@ -70,29 +93,6 @@ Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVkxSXVtNWtBM1JmdW5Ya
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire | Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
-
-
-## Assunto 4
-
-### XBOX Wire (2026-12-11), selo sugerido confirmado
-Manchete: From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026 - XBOX Wire
-Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxPSW44MkV5bnFvOG5GcnB5ZnZ2REtjZU5wMFF1N0VfRkNyOUhjRk5tQ0N4VmNtOTlZUUItUWpoNVFZai1uOGliQkluLTFNVjNoTmNRWDlFUi1XX2g5ZXdXR2pNVldjeE5sWG1xR3J1S3JJWlJPa1BjcklhWVU1SW1CYUpXY0VYTVF3Vm41OTJlWmdQQdIBlwFBVV95cUxORVhCTEoxT2p0SVZEUDVCTDV5SWs5SEJGVzBoM1EtUGJUeGktYmlTV0xwb2RzWkRaRnJXSWRyV2dIY19yVHJyOVQzc3NQMWxaMGJzUndwX0pNcFNPMEVTdDhaY1NWZkpBUEdnWlppUWVGcFhlbUJ1TGQ1RUdSTEFlS0Jka004ZVFiSHJKQ2NpeHVHZTdMazlz?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### XBOX Wire (2026-12-11), selo sugerido confirmado
-Manchete: From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026 - XBOX Wire
-Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxPSW44MkV5bnFvOG5GcnB5ZnZ2REtjZU5wMFF1N0VfRkNyOUhjRk5tQ0N4VmNtOTlZUUItUWpoNVFZai1uOGliQkluLTFNVjNoTmNRWDlFUi1XX2g5ZXdXR2pNVldjeE5sWG1xR3J1S3JJWlJPa1BjcklhWVU1SW1CYUpXY0VYTVF3Vm41OTJlWmdQQdIBlwFBVV95cUxORVhCTEoxT2p0SVZEUDVCTDV5SWs5SEJGVzBoM1EtUGJUeGktYmlTV0xwb2RzWkRaRnJXSWRyV2dIY19yVHJyOVQzc3NQMWxaMGJzUndwX0pNcFNPMEVTdDhaY1NWZkpBUEdnWlppUWVGcFhlbUJ1TGQ1RUdSTEFlS0Jka004ZVFiSHJKQ2NpeHVHZTdMazlz?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### XBOX Wire (2026-12-11), selo sugerido confirmado
-Manchete: From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026 - XBOX Wire
-Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxPSW44MkV5bnFvOG5GcnB5ZnZ2REtjZU5wMFF1N0VfRkNyOUhjRk5tQ0N4VmNtOTlZUUItUWpoNVFZai1uOGliQkluLTFNVjNoTmNRWDlFUi1XX2g5ZXdXR2pNVldjeE5sWG1xR3J1S3JJWlJPa1BjcklhWVU1SW1CYUpXY0VYTVF3Vm41OTJlWmdQQdIBlwFBVV95cUxORVhCTEoxT2p0SVZEUDVCTDV5SWs5SEJGVzBoM1EtUGJUeGktYmlTV0xwb2RzWkRaRnJXSWRyV2dIY19yVHJyOVQzc3NQMWxaMGJzUndwX0pNcFNPMEVTdDhaY1NWZkpBUEdnWlppUWVGcFhlbUJ1TGQ1RUdSTEFlS0Jka004ZVFiSHJKQ2NpeHVHZTdMazlz?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026 - XBOX Wire | From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026 - XBOX Wire
 
 
 ## Assunto 5
@@ -163,6 +163,8 @@ Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 David Robinson Brand Manager, Sony Interactive Entertainment
 
+Outras manchetes: Share of the Week: Grand Theft Auto VI
+
 
 ## Assunto 6
 
@@ -174,29 +176,6 @@ Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TM
 
 
 ## Assunto 7
-
-### The Verge (2026-12-11), selo sugerido relato
-Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### The Guardian (2026-12-11), selo sugerido rumor
-Manchete: BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdTlsa2hrOVl0Yi14cXp5Uk5TbHA1MFpwR3NSTVRNUTdhb091T0dIalRiZDB6OWcxS3ZUcjBqLW1oeW1NVkJPMzg4ZFpSTi12VExqMTlLR1pSQVVuSEVhazZmdEVQWjdDUzNyekZRbWM4SE9TT2NacVh5THVNSG9INW1XTURad0pwMkVydFdZTC1OZGxIT0RGZ01KdUpIWVRadTZhalRVWVJkTlpXUmlHSE41Y1pjNFhvRlhHVFF1VGN1U0p6LV9UdlgyQndHaFZkSFB2R3JvRmhNenJfZmFn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### The Guardian (2026-12-11), selo sugerido rumor
-Manchete: BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdTlsa2hrOVl0Yi14cXp5Uk5TbHA1MFpwR3NSTVRNUTdhb091T0dIalRiZDB6OWcxS3ZUcjBqLW1oeW1NVkJPMzg4ZFpSTi12VExqMTlLR1pSQVVuSEVhazZmdEVQWjdDUzNyekZRbWM4SE9TT2NacVh5THVNSG9INW1XTURad0pwMkVydFdZTC1OZGxIT0RGZ01KdUpIWVRadTZhalRVWVJkTlpXUmlHSE41Y1pjNFhvRlhHVFF1VGN1U0p6LV9UdlgyQndHaFZkSFB2R3JvRmhNenJfZmFn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian | BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 - The Guardian
-
-
-## Assunto 8
 
 ### IGN Benelux (2026-12-11), selo sugerido relato
 Manchete: Resident Evil Veronica - Official Gameplay Trailer | The Game Awards 2026 - IGN Benelux
@@ -217,3 +196,26 @@ Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1ppSElCcEIxTHRBNnJpW
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com | Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com
+
+
+## Assunto 8
+
+### Men's Journal (2026-12-10), selo sugerido rumor
+Manchete: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
+Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZ5bDlYUWl6T0JuUmFVSkdGWXJsc1FmR1NVNnpEYzhubTlMRVkzdHRwb1A0UFdDbVhMTlc0M2tJNGpuRDhOMXFtVzlLYVNGVkNYTVpVamhiUnZtdk5JSlRuV1ZlZldrempBM3lZbzFZUWFwWjE3WnlXeWlvVlQzU1ZwOFFkUzZ2S2NOOFpmM0ZSMTdzdzV1NHBVWG9vVlZiTng2U2Fsb05tdjMxN3NJQWl0QmhNZjN5QTJEU0kyMnFxMzg?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Men's Journal (2026-12-10), selo sugerido rumor
+Manchete: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
+Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZ5bDlYUWl6T0JuUmFVSkdGWXJsc1FmR1NVNnpEYzhubTlMRVkzdHRwb1A0UFdDbVhMTlc0M2tJNGpuRDhOMXFtVzlLYVNGVkNYTVpVamhiUnZtdk5JSlRuV1ZlZldrempBM3lZbzFZUWFwWjE3WnlXeWlvVlQzU1ZwOFFkUzZ2S2NOOFpmM0ZSMTdzdzV1NHBVWG9vVlZiTng2U2Fsb05tdjMxN3NJQWl0QmhNZjN5QTJEU0kyMnFxMzg?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Men's Journal (2026-12-10), selo sugerido rumor
+Manchete: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
+Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZ5bDlYUWl6T0JuUmFVSkdGWXJsc1FmR1NVNnpEYzhubTlMRVkzdHRwb1A0UFdDbVhMTlc0M2tJNGpuRDhOMXFtVzlLYVNGVkNYTVpVamhiUnZtdk5JSlRuV1ZlZldrempBM3lZbzFZUWFwWjE3WnlXeWlvVlQzU1ZwOFFkUzZ2S2NOOFpmM0ZSMTdzdzV1NHBVWG9vVlZiTng2U2Fsb05tdjMxN3NJQWl0QmhNZjN5QTJEU0kyMnFxMzg?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal | ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
