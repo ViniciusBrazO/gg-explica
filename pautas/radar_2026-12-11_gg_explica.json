@@ -192,7 +192,7 @@
     {
       "id": "radar_2026-12-11_gta6_update_1003001_reel",
       "serie": "radar",
-      "status": "rascunho",
+      "status": "renderizado",
       "data": "2026-12-11",
       "horario": "12:00:00",
       "formato": "reel",
@@ -379,7 +379,7 @@
     {
       "id": "radar_2026-12-11_gta6_perdeu_arte_reel",
       "serie": "radar",
-      "status": "rascunho",
+      "status": "renderizado",
       "data": "2026-12-11",
       "horario": "15:00:00",
       "formato": "reel",
