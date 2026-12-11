@@ -1,4 +1,4 @@
-# Dossiê do radar (10/12/2026)
+# Dossiê do radar (11/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
@@ -28,28 +28,106 @@ Outras manchetes: ‘Grand Theft Auto VI’ Now Playable On Samsung TVs Without 
 
 ## Assunto 2
 
-### Rockstar Games (2026-12-10), selo sugerido confirmado
-Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+### XBOX Wire (2026-12-11), selo sugerido confirmado
+Manchete: From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026 - XBOX Wire
+Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxPSW44MkV5bnFvOG5GcnB5ZnZ2REtjZU5wMFF1N0VfRkNyOUhjRk5tQ0N4VmNtOTlZUUItUWpoNVFZai1uOGliQkluLTFNVjNoTmNRWDlFUi1XX2g5ZXdXR2pNVldjeE5sWG1xR3J1S3JJWlJPa1BjcklhWVU1SW1CYUpXY0VYTVF3Vm41OTJlWmdQQdIBlwFBVV95cUxORVhCTEoxT2p0SVZEUDVCTDV5SWs5SEJGVzBoM1EtUGJUeGktYmlTV0xwb2RzWkRaRnJXSWRyV2dIY19yVHJyOVQzc3NQMWxaMGJzUndwX0pNcFNPMEVTdDhaY1NWZkpBUEdnWlppUWVGcFhlbUJ1TGQ1RUdSTEFlS0Jka004ZVFiSHJKQ2NpeHVHZTdMazlz?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Rockstar Games (2026-12-10), selo sugerido confirmado
-Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+### The Big Lead (2026-12-11), selo sugerido rumor
+Manchete: Biggest announcements from The Game Awards 2026 - The Big Lead
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE40N2lTYXB0RFVia3hrXzlja2IzdmpnbGFhbWo2X0pKQ0d5aXdtM0FsV0paMjFuaUQwZElHcFU2dHdfNlp0TTMwYUg0aG9hMklNRk1oMDNjZlVybXJ6ektVdlJEWVdUcDNJRVpBb1lEVkZvS0hmd25hdVh3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Rockstar Games (2026-12-10), selo sugerido confirmado
-Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+### IMDb (2026-12-10), selo sugerido rumor
+Manchete: Which Games Could Be Announced at The Game Awards 2026? - IMDb
+Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaVp0ZG5hOTduWnlrMlU4SU9VVjhXVjJocm9yOUFTT0ZNVjdhMXgxTlN2WUpFMUJ5QzhsY0tFMDFNNUNaZmRlRXFQWGRfdWxlMnB4elJFT2J4T3JWTVpuQlhmaGZjSTJT?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Outras manchetes: Which Games Could Be Announced at The Game Awards 2026? - IMDb | Which Games Could Be Announced at The Game Awards 2026? - IMDb
 
 
 ## Assunto 3
+
+### Rockstar Games (2026-12-10), selo sugerido confirmado
+Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-10), selo sugerido confirmado
+Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-10), selo sugerido confirmado
+Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games | GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+
+
+## Assunto 4
+
+### PlayStation.Blog (2026-12-11), selo sugerido confirmado
+Manchete: The Game Awards 2026 highlights: 27 games coming to PlayStation - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TMi0zUHY1aFlFc1RjS1Q2MUFiYnlkb05wcmlUX0lxMzdaTEdiU3ZJUzdqRTgxVFdjTXBNVDgxWE5UZU5tWTlXdGVtYnZXZGpsXzlsdkZObDVMQklkbDkxbkVZY2NwRVRuY3EwYlByc3pLR0Q3N0pwRW9LSFYwaXg2TU9ESE5KSENWREdFaFAyc0ZwVHZweEhn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 5
+
+### MP1st (2026-12-11), selo sugerido rumor
+Manchete: All The Game Awards 2026 Winners - MP1st
+Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JYTh5MzJBbXo3Rmo1R3Bxc093SjBoTktYSmtjMVBBdlg2Smc4T0RCSHhJTGhJTmdwMEpLOUhTYmFhQ0JPTlZTWmRJV3EtbU1YOXVGVEFtbTVyemlqUGxzYy1GeGpidw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### شبكة تواصل الإخبارية (2026-12-11), selo sugerido rumor
+Manchete: Game Awards 2026 results: Full list of winners - شبكة تواصل الإخبارية
+Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aWTJWemQxYmo3WjBQWExGTjVFUnIwcVE4V245aWwzcG4wczVMek8tSkVIYjJESURhNXpYdlR4UEhSS1NBajE1TF9kNzF5eHRzN1R3?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### PC Guide (2026-12-11), selo sugerido rumor
+Manchete: The Game Awards 2026 winners list in full, including Game of the Year - PC Guide
+Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQS002LWlLQnU2WFNFbHhFQUNtenA0b0E4WG9XRVVlNlVZcVV1dnpKOFZkWmZOcHdwV25XOXBDaW5lSFAxdE5LSGpxZW9MU1FoblBfeUF3Tmt3VEJpRXlYNTFhZ2hDbGdqNGpUeVVrRnB1aFE3WjhweVlCZzVULXA2TGJOOHlFdGpoUE4zZHYySGpwOUtUU3BkX0hDeVZGbnM?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Here are all of the winners at The Game Awards 2026 - GamesBeat | All 8 Awards GTA 6 Won at The Game Awards 2026 - GTA BOOM
+
+
+## Assunto 6
+
+### Nintendo Life (2026-12-11), selo sugerido rumor
+Manchete: Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals - Nintendo Life
+Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFNLWEg3WUFSVG1rU1laT1dycnNJVDdHN211dnlVWHgzc1BLZlFkSHp4RFhBSGlZN0RaYkpqTHoxOUptU0M3cVdqWmVUeG00WDN5dVZDM3FSMmZkX05ubkJ2QmZZbUZ6Mm0zcTZqakpZem1WN2hWa2lsM2VydUhkTzN5MFV6UEV5MWxCRzBmR01EVDFIcWhmZHNGRnNRSVNKQ01FMGJKTVdMZHBqdmw0VW1B?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### OpenCritic (2026-12-11), selo sugerido rumor
+Manchete: Everything announced at The Game Awards 2026 - OpenCritic
+Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzUxcW90Wm1rN1FHaTZkV0NfVXYwejVkaExVb2FheExTSnd6d0tRbGZrai1tUGtmY0stbVA2d0w0cEV3VTkzVDItU1Q5VEstS2twSnNJY0JzdjdlYTN5akZoYm90U1lQOEJrX1hvVXlUSjU1Sm1mWG4wSXA2aWxVemRJQWQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN (2026-12-11), selo sugerido relato
+Manchete: The Game Awards 2026: Everything Announced - IGN
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5mcWdJNmZELW5QUWFzLVF1WE5UTTFIczQtQkZuZEZWUVppNHI2Wm1HeVI1X2cwV3dLRDdHNGJBT0FrWjdGOHVsLWoxQWJJSkY2M2NSel9SR3JTZURJclZVdkxROG8xVEVzOG5oWEZmRW5XNzJsRFVhWWR3?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Round Up: What Was Announced at The Game Awards 2026? - Push Square | Here’s everything announced at The Game Awards 2026 - Video Games Chronicle
+
+
+## Assunto 7
 
 ### Men's Journal (2026-12-10), selo sugerido rumor
 Manchete: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
@@ -72,30 +150,7 @@ Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZ5bDlYUWl6T0JuUmFVS
 Outras manchetes: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal | ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
 
 
-## Assunto 4
-
-### Kotaku (2026-12-10), selo sugerido relato
-Manchete: The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises - Kotaku
-Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOS25iWFlGaHZJQUk3NjdBREJXSmRTYS1IcS1fTFc3d3RKcHhUcXdnTEw2RDZOWmZkRlViVUF4RTQxbDhZa2E4dXc5YW9qWUtUZmFCRWFWdk8wU0tJN21kSnhRUWNEa0UzbFBFZ0M2WTNnaVh0enN2S0pPWUdKSkhyd1Q5VXRNUFJSM3d3Qnp0Z2ptbmdjRHdhcElXeEZ3WGduV0dUQnN0a0p0TEZxVVZSTGlISQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Engadget (2026-12-10), selo sugerido rumor
-Manchete: The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget
-Link: https://news.google.com/rss/articles/CBMickFVX3lxTE9YZ0tFX0FVZ0l5REQ4X2p6Zk5CYWpLdFdZUXhRT3pkMW9TTGR2SVotZGJ2V2Z4QVJ4RlRmT2tkeWJRaGdiRjA0bHRGbjhfWUlWX3hIQktoVDNaXzFieXAwUG95Rl8zZ3Rfa002TWUxdEFDQQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Engadget (2026-12-10), selo sugerido rumor
-Manchete: The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget
-Link: https://news.google.com/rss/articles/CBMickFVX3lxTE9YZ0tFX0FVZ0l5REQ4X2p6Zk5CYWpLdFdZUXhRT3pkMW9TTGR2SVotZGJ2V2Z4QVJ4RlRmT2tkeWJRaGdiRjA0bHRGbjhfWUlWX3hIQktoVDNaXzFieXAwUG95Rl8zZ3Rfa002TWUxdEFDQQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget | The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget
-
-
-## Assunto 5
+## Assunto 8
 
 ### IGN Africa (2026-12-09), selo sugerido relato
 Manchete: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa
@@ -116,72 +171,3 @@ Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGRhNHJ1MWVsTzVGcDgzY
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa | GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes - IGN Africa
-
-
-## Assunto 6
-
-### www.videogamer.com (2026-12-10), selo sugerido rumor
-Manchete: The Game Awards 2026 tonight brings Resident Evil Veronica and a live GTA 6 concert - www.videogamer.com
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxOTF9PY05JLWd3Ym5aNkJtb0lLbk5SdElMb1NsR0hFRXhMREhWTktBTEFkeWlSMEpwREZEWll5ZVZ4SWJydzlsTmNEbTJvb3FRdDMxd2htU1BwM3ZfOTZJVDNucXNPYUlRa21mMXBackQxejdXcEdsTDNkaFVoWG9iYl9fZVliaG5vR3I5NlV4QQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-10), selo sugerido relato
-Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-10), selo sugerido relato
-Manchete: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1maGU1MzE3b3ZTbVpVQnFhTVVLVGFvTkFHaVZyQk9PYVhvMWFqWVpyMmxhejZYay1IR2cxNnN0ZFFnNkhKVThPb0lfRUZYMlVJeE5wS3dvRjZDZmIycEEwZ1pRdmxjNnY2eVJsWDNxTlRORTBKeFdtNg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN | What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN
-
-
-## Assunto 7
-
-### PlayDayOne (2026-12-09), selo sugerido rumor
-Manchete: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWlBJR2hQMHhOb3JhdkRFWmtoZWxFal9OTmEteUsyLWp4Tk5acmlwT21FTl9reFNMR29qY2dZV1FuYnRWXzBGT0RSUGh1aWZYSVBfVVQya0FZMFlCNGJzaGxJNVdZcUtzRDE4N21XeDdfMkk?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### PlayDayOne (2026-12-09), selo sugerido rumor
-Manchete: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWlBJR2hQMHhOb3JhdkRFWmtoZWxFal9OTmEteUsyLWp4Tk5acmlwT21FTl9reFNMR29qY2dZV1FuYnRWXzBGT0RSUGh1aWZYSVBfVVQya0FZMFlCNGJzaGxJNVdZcUtzRDE4N21XeDdfMkk?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### PlayDayOne (2026-12-09), selo sugerido rumor
-Manchete: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWlBJR2hQMHhOb3JhdkRFWmtoZWxFal9OTmEteUsyLWp4Tk5acmlwT21FTl9reFNMR29qY2dZV1FuYnRWXzBGT0RSUGh1aWZYSVBfVVQya0FZMFlCNGJzaGxJNVdZcUtzRDE4N21XeDdfMkk?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne | Injustice 3 Key Art and Screenshots Appear to Leak Ahead of The Game Awards - PlayDayOne
-
-
-## Assunto 8
-
-### Nintendo Life (2026-12-10), selo sugerido rumor
-Manchete: Round Up: Day Of The Devs The Game Awards Edition 2026 - Every Switch 1 & 2 Announcement - Nintendo Life
-Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQmdsUUlfS2FrRmU2SmR1a2pJLXVYdzhqb0hrbVdPR25BWmRhb2NtNzhGMll6N2dBM0RhWVZRdGhrbVVIZFNqYUsyUEtROGhHMjN2dFhOb1NHWHFLMWJxZzlVQlBlTWU1dUJWamtTQ3ROM2FUVnFxV3YwWGw5enYtNTd4Q2Z2YkpnWnhoNXM1d3FyOWJINXZoSF92V2poTFQ5VkFRdTZ5a0xyRkhkMEF0Qy15WU5FTFJaUlYxQWczWkJqSkk?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### GamingOnLinux (2026-12-10), selo sugerido rumor
-Manchete: Here's everything shown at Day of the Devs: The Game Awards Digital Showcase 2026 - GamingOnLinux
-Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHltUkdKd3N2R0RZRnRwSzZYbFA0Nml1S3NPYi04Ri1zRkVGZzNKS1N6UW44TWRNV1R4MG0wVEpzWE5wd3JLU0pPOF94X19scndBZ0F4X3ZMZzROOXpaanZVblBWcFlsc2tncGxhVW4weWRYTFhWZ2J1NDR4dE1Pc0hzbnk3NHlQMjB1UTR3LUEwaHVteHctcjgtci0wNVhVeEdlSjIwVzNUdnhqQzlJck1Md1VWSUpnZEE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Bleeding Cool News (2026-12-10), selo sugerido rumor
-Manchete: Everything From Day of the Devs: Game Awards Digital Showcase 2026 - Bleeding Cool News
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOXzVVVzRGQnlVQzcxSlUyeDBqT0pmX2h2dTZ1OVcwVkhLem1IdU1WT1hmOWdEUUdKb3llZUZEOFZuT3FDc3BOVXpsaWoyci1UNGFMem1CYkJjdmtlY2txcjNvRkYzVmpQWmM5MldIVm5SeXZ2RGdDVGc0ZkZXb1NaMW9sMmJnNVRYZlpkeldJTFFyRmdoTEI1TzJGWFBZUQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Everything From Day of the Devs: Game Awards Digital Showcase 2026 - Bleeding Cool News | Everything From Day of the Devs: Game Awards Digital Showcase 2026 - Bleeding Cool News
