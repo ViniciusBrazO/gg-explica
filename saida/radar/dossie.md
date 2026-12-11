@@ -5,38 +5,9 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### Forbes (2026-12-10), selo sugerido rumor
-Manchete: ‘Grand Theft Auto VI’ Now Playable On Samsung TVs Without A Console - Forbes
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnp2U2g0TlVSeFFabGhKVzc1NlgtTGV6U0JFeUptWFRXV1JPYndpNEVJeklyRnZIdE1SYWRvRFhvYXJsTzNQOTU2UmtxaXBZT2RRTXRFUnpYOUFWRjZCa2xCMjlGSFpCZGtMeUtFNWxibkU0UWt3eEJOVmZOQjcwRkZWTHdhM1pjakFQX2dYRldGcWh4VmRlSjY4dFplbU5EdzF1YkhzVXZBMlY4cVZwNGVRTEt2SXlG?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Forbes (2026-12-10), selo sugerido rumor
-Manchete: ‘Grand Theft Auto VI’ Now Playable On Samsung TVs Without A Console - Forbes
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnp2U2g0TlVSeFFabGhKVzc1NlgtTGV6U0JFeUptWFRXV1JPYndpNEVJeklyRnZIdE1SYWRvRFhvYXJsTzNQOTU2UmtxaXBZT2RRTXRFUnpYOUFWRjZCa2xCMjlGSFpCZGtMeUtFNWxibkU0UWt3eEJOVmZOQjcwRkZWTHdhM1pjakFQX2dYRldGcWh4VmRlSjY4dFplbU5EdzF1YkhzVXZBMlY4cVZwNGVRTEt2SXlG?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Forbes (2026-12-10), selo sugerido rumor
-Manchete: ‘Grand Theft Auto VI’ Now Playable On Samsung TVs Without A Console - Forbes
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnp2U2g0TlVSeFFabGhKVzc1NlgtTGV6U0JFeUptWFRXV1JPYndpNEVJeklyRnZIdE1SYWRvRFhvYXJsTzNQOTU2UmtxaXBZT2RRTXRFUnpYOUFWRjZCa2xCMjlGSFpCZGtMeUtFNWxibkU0UWt3eEJOVmZOQjcwRkZWTHdhM1pjakFQX2dYRldGcWh4VmRlSjY4dFplbU5EdzF1YkhzVXZBMlY4cVZwNGVRTEt2SXlG?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: ‘Grand Theft Auto VI’ Now Playable On Samsung TVs Without A Console - Forbes | ‘Grand Theft Auto VI’ Now Playable On Samsung TVs Without A Console - Forbes
-
-
-## Assunto 2
-
-### Rockstar Games (2026-12-11), selo sugerido confirmado
-Manchete: Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXNlYUM5MlY2cE42dGVWR2ZuSnJmNER0YjJ0MVZGTGJuNmF5Ykg5bDNPcHhOU296RUNpNFgyR3NGNzYxWHJ1UW9Kd1IyNWFsbXc4OVdmUmJxYXRFamN1ZVktV1RyT3NybWVaRWFRWWpBcjRpVEMwVWFpQ2VYcUtUbmFEVHpRS1JBUkxkRHJxS2h4V2xMcHdDNlBmaWFZcjBkbTRIdVNKZkxXRWw3OXZ5X001R2s2UQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Rockstar Games (2026-12-11), selo sugerido confirmado
-Manchete: Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXNlYUM5MlY2cE42dGVWR2ZuSnJmNER0YjJ0MVZGTGJuNmF5Ykg5bDNPcHhOU296RUNpNFgyR3NGNzYxWHJ1UW9Kd1IyNWFsbXc4OVdmUmJxYXRFamN1ZVktV1RyT3NybWVaRWFRWWpBcjRpVEMwVWFpQ2VYcUtUbmFEVHpRS1JBUkxkRHJxS2h4V2xMcHdDNlBmaWFZcjBkbTRIdVNKZkxXRWw3OXZ5X001R2s2UQ?oc=5
+### FLOOD Magazine (2026-12-11), selo sugerido rumor
+Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -46,10 +17,16 @@ Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0R
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games | Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream - Consequence of Sound
+### NME (2026-12-11), selo sugerido rumor
+Manchete: Justice – ‘GTA 6: Original Score’ review: bigger is always better - NME
+Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0xmamw5ZzR5OVluV0ZYUmVqUU1DXzJNVk9feW1waGFVZWV5c0NPNFlPTUtMUTJFcjRGNmx3R1VTS1BDRURSQkFaaGVYRjdSaTY2UWpxWTVyMml3QVhqdm5QeWFjNll4Qk14VG4tLV8xMUVsc196N2phQnh4OWZUV2Vqc2xzZF9KM0d0M1JKeHNERndOWXpQWWJkSkVQSVJ0SXdQMzE0WGtvZXFMOG5aSlpLRQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score - EDM.com | Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score - EDM.com
 
 
-## Assunto 3
+## Assunto 2
 
 ### Rockstar Games (2026-12-10), selo sugerido confirmado
 Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
@@ -70,6 +47,29 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games | GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+
+
+## Assunto 3
+
+### XBOX Wire (2026-12-09), selo sugerido confirmado
+Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVkxSXVtNWtBM1JmdW5YalNfbnV3aHA1UWxGSlhDa3NwcndDRWNzbkI1TzA4QlNjTUZIUXJMM25ZeUZLcS1raHNvdlhZUzU0aWQ3dWRGVFdWTFQ5QTdQUkJLem10Q0kyelNqdDkzaWxwNlNTZXFPdEpKTmFKVmQ0SEZ6ZFZTTmVmQUdUckdn0gGTAUFVX3lxTE1neU9vMF9iUktIbURmbVBUV2QwOHFrTFFjY3A1Um04TTZiNWRsMFlhaUU0cEtySW9wSlk3eVpWLWFUU2JyTFBhNGlQQnBRY1F6UTN3azNzd0VLeFlLRlp3amRnUW41QnNpeU5jWi14el9HTTZHTDFLT3BFY2xQN280cnRpUkpJaWE3OXUyczN6ZjhNVQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### XBOX Wire (2026-12-09), selo sugerido confirmado
+Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVkxSXVtNWtBM1JmdW5YalNfbnV3aHA1UWxGSlhDa3NwcndDRWNzbkI1TzA4QlNjTUZIUXJMM25ZeUZLcS1raHNvdlhZUzU0aWQ3dWRGVFdWTFQ5QTdQUkJLem10Q0kyelNqdDkzaWxwNlNTZXFPdEpKTmFKVmQ0SEZ6ZFZTTmVmQUdUckdn0gGTAUFVX3lxTE1neU9vMF9iUktIbURmbVBUV2QwOHFrTFFjY3A1Um04TTZiNWRsMFlhaUU0cEtySW9wSlk3eVpWLWFUU2JyTFBhNGlQQnBRY1F6UTN3azNzd0VLeFlLRlp3amRnUW41QnNpeU5jWi14el9HTTZHTDFLT3BFY2xQN280cnRpUkpJaWE3OXUyczN6ZjhNVQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### XBOX Wire (2026-12-09), selo sugerido confirmado
+Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVkxSXVtNWtBM1JmdW5YalNfbnV3aHA1UWxGSlhDa3NwcndDRWNzbkI1TzA4QlNjTUZIUXJMM25ZeUZLcS1raHNvdlhZUzU0aWQ3dWRGVFdWTFQ5QTdQUkJLem10Q0kyelNqdDkzaWxwNlNTZXFPdEpKTmFKVmQ0SEZ6ZFZTTmVmQUdUckdn0gGTAUFVX3lxTE1neU9vMF9iUktIbURmbVBUV2QwOHFrTFFjY3A1Um04TTZiNWRsMFlhaUU0cEtySW9wSlk3eVpWLWFUU2JyTFBhNGlQQnBRY1F6UTN3azNzd0VLeFlLRlp3amRnUW41QnNpeU5jWi14el9HTTZHTDFLT3BFY2xQN280cnRpUkpJaWE3OXUyczN6ZjhNVQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire | Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
 
 
 ## Assunto 4
@@ -119,6 +119,28 @@ Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
 David Robinson Brand Manager, Sony Interactive Entertainment
 
+### blog.playstation.com (2026-12-11), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI
+Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
+
+Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+SheikhSadi80 shared Lucia and Jason at a yacht party
+Photomode_Raro shared Jason and Lucia riding away on a motorcycle
+adambomb2mk shared Jason walking away from a plane
+KintsugiRonin shared Brian’s plane flying near a jet
+lilactric_ shares Lucia posed near a pink sportscar
+lets_gaming.vp shares Lucia and Jason riding alongside the sun
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
+Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+Phil Hornshaw PlayStation Blog Contributor
+Jake Blunt Senior Community Manager, Jagex
+Eric Zheng Head of Where Winds Meet Publishing
+Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+David Robinson Brand Manager, Sony Interactive Entertainment
+
 
 ## Assunto 6
 
@@ -131,9 +153,9 @@ Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TM
 
 ## Assunto 7
 
-### Techloy (2026-12-11), selo sugerido rumor
-Manchete: Game Awards 2026 Winners: Full List as GTA 6 Wins 8 Awards - Techloy
-Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE1tOEZ4VlMzZmQzdml4cmh5blRRU3RwVkVaa0FrU21nZTkwSU1Mc3VrckEzeFlOV1Z1M2JFWGRsdVZ3bllDa19FQ3laRjBYM2pSdm5tbGNBUGw0ekRkSzBMM1ljejd5VEtYODd3?oc=5
+### Yahoo Tech (2026-12-11), selo sugerido rumor
+Manchete: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWl9vN242bXFBdGp1WFFMT3h1anVpVzY1Y1YxN0hsNjlxLTlGczVWZzRSZ0pCaERWUlFrQ3NpTHRTMEdpbkJCVnh0VTFPOWlWZlBkTFpfcGozalp4OUJFQzR3eHpZb0R6ZjFhc1JGQU1pWXNLLTliXw?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -149,27 +171,27 @@ Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVnJCSUlXLVpmVkRtWUV6V
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA VI wins Game of the Year, eight awards at Game Awards 2026 - 3News | GTA 6 wins Game of the Year and eight awards at The Game Awards 2026 - TweakTown
+Outras manchetes: And The Game Awards 2026 winners are… - Gaming Age | Did GTA 6 Sweep The Game Awards? - VICE
 
 
 ## Assunto 8
 
-### Forbes (2026-12-11), selo sugerido rumor
-Manchete: Franchises Dominate 60% Of Announcements At The 2026 Game Awards - Forbes
-Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQczhDblpnOUVJaEF1Yy02di0wQ05uOGdVd01xMHdSTi1GN0RvWmp0a1NOOWcwb29haHNGelBIWTlWOEEybTlCMHVjODB4dUNkWjU3bWVXWVdYcUpHVEF0UkxMSGVfb0Z1bmxNMmVyYnZoUlJaNklZY1BRRDVUZEM5YUdlR1dicFktTE1LSVR3WUNGcGl6cDZaZ1UwWjRwNFkxdVlaOGxqVE5tYTVYYkc4NkoyOW8?oc=5
+### IGN Benelux (2026-12-11), selo sugerido relato
+Manchete: Resident Evil Veronica - Official Gameplay Trailer | The Game Awards 2026 - IGN Benelux
+Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNODZxdGZmOTRxQktRRVdXVGNrZzN0QXlkY2JvWHU0c0ZnejFMSG51aWtBelVwNDhhSnlYYV9QWElnTTc5ZHlTb0loVi1CMFVoTVhBQUJ5SFkwSlVEQWZJVGZQUzZOU1FmVWZ4NmMwdEZ2c3ZJWTFLemNnRzh0M2NzNVhDZlE1dVR6eXBHbXhjT2V4STNKQW8zVjZNTThaNjhtT0ttd2k2NURvX3pFS2tVSVJ4dXNtNHg4Nnc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### OpenCritic (2026-12-11), selo sugerido rumor
-Manchete: Everything announced at The Game Awards 2026 - OpenCritic
-Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzUxcW90Wm1rN1FHaTZkV0NfVXYwejVkaExVb2FheExTSnd6d0tRbGZrai1tUGtmY0stbVA2d0w0cEV3VTkzVDItU1Q5VEstS2twSnNJY0JzdjdlYTN5akZoYm90U1lQOEJrX1hvVXlUSjU1Sm1mWG4wSXA2aWxVemRJQWQ?oc=5
+### Polygon.com (2026-12-11), selo sugerido relato
+Manchete: Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1ppSElCcEIxTHRBNnJpWE1rdVdObUZWc0d2RGd1cGE0bDVoMlo1OWdzX3JFVHg2RTBPZy1YQ2JmVW5mS2RHNk5LQ3FPVVBtUzBLcF84N3k4WHcxU21md2JmSVpaMnlkMW4zTGVkeXgyOXFITkNGSDNQSzBPYzlBN1NyYUxiNmwz?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### OpenCritic (2026-12-11), selo sugerido rumor
-Manchete: Everything announced at The Game Awards 2026 - OpenCritic
-Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzUxcW90Wm1rN1FHaTZkV0NfVXYwejVkaExVb2FheExTSnd6d0tRbGZrai1tUGtmY0stbVA2d0w0cEV3VTkzVDItU1Q5VEstS2twSnNJY0JzdjdlYTN5akZoYm90U1lQOEJrX1hvVXlUSjU1Sm1mWG4wSXA2aWxVemRJQWQ?oc=5
+### Polygon.com (2026-12-11), selo sugerido relato
+Manchete: Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1ppSElCcEIxTHRBNnJpWE1rdVdObUZWc0d2RGd1cGE0bDVoMlo1OWdzX3JFVHg2RTBPZy1YQ2JmVW5mS2RHNk5LQ3FPVVBtUzBLcF84N3k4WHcxU21md2JmSVpaMnlkMW4zTGVkeXgyOXFITkNGSDNQSzBPYzlBN1NyYUxiNmwz?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Everything Announced at The Game Awards 2026 - IGN | Everything Announced at The Game Awards 2026 - IGN
+Outras manchetes: Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com | Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com
