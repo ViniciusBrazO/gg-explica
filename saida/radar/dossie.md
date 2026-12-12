@@ -5,48 +5,48 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### TrueAchievements (2026-12-12), selo sugerido rumor
-Manchete: Poll: What were your favorite Xbox announcements from The Game Awards 2026? - TrueAchievements
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBDZGJ0T0VnRmJidkxJaHFpbk9uQVVKekRfcnpMTFphY0J3aGlZZTNnR3AtUUMtMlVXM3dJVGtnZ1VtMDU4MVUzTUNDUks0bU9EYzBQNmpSV2dVLU9HN0ppWjNLMUxMREhPUllfXzM0SU85b3dFOGU4UA?oc=5
+### GameTyrant (2026-12-12), selo sugerido rumor
+Manchete: The Game Awards 2026 - Top 5 Announcements - GameTyrant
+Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBqeVhDQnN1T1dBd0M5ajBpSjloQ2JCTWRURjJUbFo0c3pLWUY2Ukc1cjNSU2RsUnJHaVVVR2loaVh2VWZNazdUcVd6R3k0bnF1dGVaMVJyaE9xNWY4Mks1ZzhGRGI1SjFlenJ1ZmR0NlcwLXpsQW5wRVRCbzU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Push Square (2026-12-12), selo sugerido rumor
-Manchete: Round Up: What Was Announced at The Game Awards 2026? - Push Square
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0RBd1VEVV9vd25yX21WOE9YY3ltSm90NTFDTld0Qm9TLTRWMXJLNHhMazYxaldTYmxKb2ZMLUdObEF3VzluZ1dFUVBZeWMyM2dHRnZHanNkbVFUMkp1Mjd2aXZZdkRsaE12bXJwQW5LTzZqYUVBWVNSMFkzdEZBX1NUY2JQRzFJUjJkTUpYenM?oc=5
+### GameTyrant (2026-12-12), selo sugerido rumor
+Manchete: The Game Awards 2026 - Top 5 Announcements - GameTyrant
+Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBqeVhDQnN1T1dBd0M5ajBpSjloQ2JCTWRURjJUbFo0c3pLWUY2Ukc1cjNSU2RsUnJHaVVVR2loaVh2VWZNazdUcVd6R3k0bnF1dGVaMVJyaE9xNWY4Mks1ZzhGRGI1SjFlenJ1ZmR0NlcwLXpsQW5wRVRCbzU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Sweety High (2026-12-11), selo sugerido rumor
-Manchete: Our 10 Favorite Announcements From the 2026 Game Awards - Sweety High
-Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE5hUXZmdlBwSXpNTWRmS2tLQldCeG5NdkpFUDhyQ1NfUm4wek1fMUJ3Mzh4dl8wZlBhVFU2QmtxeFhwVDhPZWpQaks5N3hfb1RIT2FpcEdoQXBHMzNHZG1mM24taElSY1RIeW4tbmxhQnNkT0RCWHhFZ25XYw?oc=5
+### GameTyrant (2026-12-12), selo sugerido rumor
+Manchete: The Game Awards 2026 - Top 5 Announcements - GameTyrant
+Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBqeVhDQnN1T1dBd0M5ajBpSjloQ2JCTWRURjJUbFo0c3pLWUY2Ukc1cjNSU2RsUnJHaVVVR2loaVh2VWZNazdUcVd6R3k0bnF1dGVaMVJyaE9xNWY4Mks1ZzhGRGI1SjFlenJ1ZmR0NlcwLXpsQW5wRVRCbzU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Poll: What Was the Best PS5 Announcement at The Game Awards 2026? - Push Square | Poll: What Was the Best PS5 Announcement at The Game Awards 2026? - Push Square
+Outras manchetes: The Game Awards 2026 - Top 5 Announcements - GameTyrant | The Game Awards 2026 - Top 5 Announcements - GameTyrant
 
 
 ## Assunto 2
 
-### Mashable (2026-12-12), selo sugerido rumor
-Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
-Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
+### Game News Plus (2026-12-12), selo sugerido rumor
+Manchete: Grand Theft Auto VI: Original Score by Justice Is Now Streaming - Game News Plus
+Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVpkRU5TaS1zWU9KcFM5ZlhwTGRiaVh1NHFwQkphaFp6SjBoWkVGWFpRa2VoQW9sSXB0MVpJemd5aVhyRlBoTnppRE02SDEwUHZLQWhubng3OGg5czJZMHJDeGtPeVktZWkwU0F5TWUxU0cya3ZFVWt0Z0tCX1VQbTFJeGxod2UybzVOZ0pmdDAxZFJFOXN3WG5QZm1oZWhE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Mashable (2026-12-11), selo sugerido rumor
-Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
-Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
+### Game News Plus (2026-12-12), selo sugerido rumor
+Manchete: Grand Theft Auto VI: Original Score by Justice Is Now Streaming - Game News Plus
+Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVpkRU5TaS1zWU9KcFM5ZlhwTGRiaVh1NHFwQkphaFp6SjBoWkVGWFpRa2VoQW9sSXB0MVpJemd5aVhyRlBoTnppRE02SDEwUHZLQWhubng3OGg5czJZMHJDeGtPeVktZWkwU0F5TWUxU0cya3ZFVWt0Z0tCX1VQbTFJeGxod2UybzVOZ0pmdDAxZFJFOXN3WG5QZm1oZWhE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Mashable (2026-12-11), selo sugerido rumor
-Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
-Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
+### Game News Plus (2026-12-12), selo sugerido rumor
+Manchete: Grand Theft Auto VI: Original Score by Justice Is Now Streaming - Game News Plus
+Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVpkRU5TaS1zWU9KcFM5ZlhwTGRiaVh1NHFwQkphaFp6SjBoWkVGWFpRa2VoQW9sSXB0MVpJemd5aVhyRlBoTnppRE02SDEwUHZLQWhubng3OGg5czJZMHJDeGtPeVktZWkwU0F5TWUxU0cya3ZFVWt0Z0tCX1VQbTFJeGxod2UybzVOZ0pmdDAxZFJFOXN3WG5QZm1oZWhE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable | 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
+Outras manchetes: 'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph - Paste Magazine | 'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph - Paste Magazine
 
 
 ## Assunto 3
@@ -122,29 +122,6 @@ Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Gr
 
 ## Assunto 4
 
-### Rockstar Games (2026-12-10), selo sugerido confirmado
-Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Rockstar Games (2026-12-10), selo sugerido confirmado
-Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Rockstar Games (2026-12-10), selo sugerido confirmado
-Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games | GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
-
-
-## Assunto 5
-
 ### PlayStation.Blog (2026-12-11), selo sugerido confirmado
 Manchete: The Game Awards 2026 highlights: 27 games coming to PlayStation - PlayStation.Blog
 Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TMi0zUHY1aFlFc1RjS1Q2MUFiYnlkb05wcmlUX0lxMzdaTEdiU3ZJUzdqRTgxVFdjTXBNVDgxWE5UZU5tWTlXdGVtYnZXZGpsXzlsdkZObDVMQklkbDkxbkVZY2NwRVRuY3EwYlByc3pLR0Q3N0pwRW9LSFYwaXg2TU9ESE5KSENWREdFaFAyc0ZwVHZweEhn?oc=5
@@ -166,6 +143,29 @@ Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TM
 Outras manchetes: The Game Awards 2026 highlights: 32 games coming to PlayStation - PlayStation.Blog | The Game Awards 2026 highlights: 32 games coming to PlayStation - PlayStation.Blog
 
 
+## Assunto 5
+
+### Rockstar Games (2026-12-10), selo sugerido confirmado
+Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-10), selo sugerido confirmado
+Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-10), selo sugerido confirmado
+Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld09vNV9JZG5MQlVXc0NwQXVnT3FxMkQxVHJsdlZISXNUb2Izbm9nSjd0LXBtMVR6Nm80NkxlVWxMRGVURTY5T3hfSVdmdzh3aTlHUmI4R19HU1A5emxSR2VVWjRDV21UbzRlSFkxMW9IYzlpNXlfYzRpOFVNV0tkV00wblVtODA0MTRpLWhfR1RiQkVQNFpBRE9sd2ViM3ltMUdJQ0R0cERs?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games | GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
+
+
 ## Assunto 6
 
 ### The Verge (2026-12-12), selo sugerido relato
@@ -174,62 +174,62 @@ Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZN
 
 (só a manchete: a matéria não abriu)
 
-### Collider (2026-12-11), selo sugerido rumor
-Manchete: The 10 Biggest Announcements at the 2026 Game Awards - Collider
-Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE5sRkdKR1hNZWc4VVJNMXpkX21sUm0xTkFNTG9FbDV1dThtX3ZSWU12T2hlR196MUdOZlFVN2s3ekdQcUZzbEVoUFJ4UVVIbFFTWnFIVHpSUzgtNGphbS1VNWtnZzJwMnJpTkI1bw?oc=5
+### The Verge (2026-12-12), selo sugerido relato
+Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Collider (2026-12-11), selo sugerido rumor
-Manchete: The 10 Biggest Announcements at the 2026 Game Awards - Collider
-Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE5sRkdKR1hNZWc4VVJNMXpkX21sUm0xTkFNTG9FbDV1dThtX3ZSWU12T2hlR196MUdOZlFVN2s3ekdQcUZzbEVoUFJ4UVVIbFFTWnFIVHpSUzgtNGphbS1VNWtnZzJwMnJpTkI1bw?oc=5
+### The Verge (2026-12-12), selo sugerido relato
+Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The 10 Biggest Announcements at the 2026 Game Awards - Collider | The 10 Biggest Announcements at the 2026 Game Awards - Collider
+Outras manchetes: The Game Awards 2026: All The Winners & News - Kakuchopurei | The Game Awards 2026: All The Winners & News - Kakuchopurei
 
 
 ## Assunto 7
 
-### Yahoo Tech (2026-12-11), selo sugerido rumor
-Manchete: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWl9vN242bXFBdGp1WFFMT3h1anVpVzY1Y1YxN0hsNjlxLTlGczVWZzRSZ0pCaERWUlFrQ3NpTHRTMEdpbkJCVnh0VTFPOWlWZlBkTFpfcGozalp4OUJFQzR3eHpZb0R6ZjFhc1JGQU1pWXNLLTliXw?oc=5
+### OpenCritic (2026-12-12), selo sugerido rumor
+Manchete: The Game Awards 2026 - All winners revealed and GTA 6 is crowned Game of the Year - OpenCritic
+Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxObHJHWXVaaWFQNkJzemxUaHhuMUY3R0Z3WnRSSlVCbU9GNHd5Q016OHFQOFNWdklRUDhWQjlXVzd0c0M3ZnBlX2NFMGstcjEyRm1sQkw2TTNHM2VKRW9waVN3VlV1MjdpclJCa0x5UGV0em9CTUZqNnN2anRFaVNPRUJScGlhbnFoQ1JfUVlvUnRvamd1czktRUdsSFY3ckRBSG5meEhqNHZVLUJEUThkdnVUaw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Kotaku (2026-12-11), selo sugerido relato
-Manchete: The Internet Reacts To The Game Awards 2026 - Kotaku
-Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE1Zek1QVnpiN3ROYm5KcnJjUDdGenZaUGlTWFVCWlE2Q3h5cFMyQnpjQTlXVXJBREcyS05mYmtNRE84STY1NHl4ZG1qQzhQdl9qazl4UjctMDBIOXIxZHV1MDQyeHQ5Z3J1Yi1zSFNrNXJPOHRwVzVKQU0wTzFDZw?oc=5
+### TechPowerUp (2026-12-11), selo sugerido rumor
+Manchete: GTA 6 Dominates The Game Awards 2026, Here Are All the Winners - TechPowerUp
+Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdBUXh4WHpfMmVITWo4QmVDSkhFWmE4ZS0wX1NoLS1jZ3Njck11VHFPQkpQOVdsVU54ZzlLZkZvX0dxclZ4VUh5ZHNvU0xHVTA5R3BaMEt4UTFIeTY1VEthYmlhcEpfMDNaczY0TjhkbHlZb0xIeEVFN09mcVBpb3FmMGFhS2ZsbmcydHpWbmdtY0JETXpMTHB5NHpCYkNuS3NCbV9Xekxwb2xrQXdQbzNR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Yahoo Tech (2026-12-11), selo sugerido rumor
-Manchete: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWl9vN242bXFBdGp1WFFMT3h1anVpVzY1Y1YxN0hsNjlxLTlGczVWZzRSZ0pCaERWUlFrQ3NpTHRTMEdpbkJCVnh0VTFPOWlWZlBkTFpfcGozalp4OUJFQzR3eHpZb0R6ZjFhc1JGQU1pWXNLLTliXw?oc=5
+### Hollywood Life (2026-12-11), selo sugerido rumor
+Manchete: Who Won Game of the Year 2026? Game Awards Winners List - Hollywood Life
+Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxOelF0ODhfb01IdmpMY0kzTXBKUmo4UWwxemZpU1ppX0RlYnNpN2JEUUtUc3Rla1pyTGRoVXh3ZFlLaVZTeUF0ZDhFS1JITlJCbXZCRW84VXZYLTU0TUc1X1NPYnZmcmJENkUwNEh0RFBTbWZYT2toWlJQOHRIUmQ0WlVfYVZJOGFIdmxWVXN0SklwMzBwcnhJ0gGcAUFVX3lxTE5KZTg1eTE2UWlzRURGelJzeW4xVGVvSVVqMXpvYVpZUVBlQ2FVUDFiZkZjdl83bE5Fc2FrYmM5UzI2c2U5NjBqTUlfY0hLOFVvcUN4cU41dTNRUHRxLUkteWdINFFWalN5Zkk3bnk4NjQtOUUyWEVXQmZDb0JfZUxCVm1PX19iYm42RjNDX1ZOQmstNmpGdnZrcDd5Rg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech | Did GTA 6 Sweep The Game Awards? - VICE
+Outras manchetes: GTA VI Crowned Game of the Year at The Game Awards! - PinkNews | GTA VI Crowned Game of the Year at The Game Awards! - PinkNews
 
 
 ## Assunto 8
 
-### ComicBook.com (2026-12-11), selo sugerido rumor
-Manchete: 5 Exciting New Game Announcements From The 2026 Game Awards You Might Have Missed - ComicBook.com
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxPcENDekVtMHhxNmxZeTUybVBMYkNFdVNTcndwUm5mZGpUcmU1S2diWklhaW1tZXFxQ2RIaVRic2NjOGFnSHdnREZfdFpNOWV3XzdMNXNFMnBFYmpQU2ZWQzRqRmNwaEFfZEFZREU2bHcwWUIwQnQ4NGFodVN1NEZoOXBHalNzR2UtdU5QenIxdGZzZ3JIUTlYYnA0UXBIX2g5dVhQUWNBUWE5bFBOcFA1OTFVeXk2YzQ?oc=5
+### Analog Stick Gaming (2026-12-12), selo sugerido rumor
+Manchete: CLUTCH Reveals Release Date At The Game Awards 2026 - Analog Stick Gaming
+Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjNpeFdxZDR3Q1lxWW1zX0tyOVktSmllYXROWFRPdEpJTGFiQ0pHZnh6ODRGRjZCVFVFdEItb211RGxVWkc0SWIxRVVsZWNjOW9aeklFVEJqbHhpTVViNGhSZGNhZlJXYThxLS02MW43Ylpfdzd0NU1BZXZTNXg0eW1BSHRHbnlPbUVfZHNHOFowVzlp?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### ComicBook.com (2026-12-11), selo sugerido rumor
-Manchete: 5 Exciting New Game Announcements From The 2026 Game Awards You Might Have Missed - ComicBook.com
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxPcENDekVtMHhxNmxZeTUybVBMYkNFdVNTcndwUm5mZGpUcmU1S2diWklhaW1tZXFxQ2RIaVRic2NjOGFnSHdnREZfdFpNOWV3XzdMNXNFMnBFYmpQU2ZWQzRqRmNwaEFfZEFZREU2bHcwWUIwQnQ4NGFodVN1NEZoOXBHalNzR2UtdU5QenIxdGZzZ3JIUTlYYnA0UXBIX2g5dVhQUWNBUWE5bFBOcFA1OTFVeXk2YzQ?oc=5
+### Analog Stick Gaming (2026-12-12), selo sugerido rumor
+Manchete: CLUTCH Reveals Release Date At The Game Awards 2026 - Analog Stick Gaming
+Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjNpeFdxZDR3Q1lxWW1zX0tyOVktSmllYXROWFRPdEpJTGFiQ0pHZnh6ODRGRjZCVFVFdEItb211RGxVWkc0SWIxRVVsZWNjOW9aeklFVEJqbHhpTVViNGhSZGNhZlJXYThxLS02MW43Ylpfdzd0NU1BZXZTNXg0eW1BSHRHbnlPbUVfZHNHOFowVzlp?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Temple of Geek (2026-12-11), selo sugerido rumor
-Manchete: Everything Announced at The Game Awards 2026 - Temple of Geek
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5YTEhSRFVYVy14SUhOOTZtY1B4MEpDWTNYYzB2ZHV2SFJYenZLMzhjUEs5RVRoRGdaWm9UZE9ZMGFhUlBJb01BeF9KemZFUUhGT3lUSW5UZWd3WllQYUxhR0h2UmVSek5qMXktZ2J0aEJEQzh0ZGF2Q1N3?oc=5
+### Analog Stick Gaming (2026-12-12), selo sugerido rumor
+Manchete: CLUTCH Reveals Release Date At The Game Awards 2026 - Analog Stick Gaming
+Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjNpeFdxZDR3Q1lxWW1zX0tyOVktSmllYXROWFRPdEpJTGFiQ0pHZnh6ODRGRjZCVFVFdEItb211RGxVWkc0SWIxRVVsZWNjOW9aeklFVEJqbHhpTVViNGhSZGNhZlJXYThxLS02MW43Ylpfdzd0NU1BZXZTNXg0eW1BSHRHbnlPbUVfZHNHOFowVzlp?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Everything Announced at The Game Awards 2026 - Temple of Geek | Everything Announced at The Game Awards 2026 - Temple of Geek
+Outras manchetes: CLUTCH Reveals Release Date At The Game Awards 2026 - Analog Stick Gaming | CLUTCH Reveals Release Date At The Game Awards 2026 - Analog Stick Gaming

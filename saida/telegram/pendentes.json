@@ -1194,5 +1194,13 @@
     "situacao": "agendado",
     "message_id": 1157,
     "enviado": "2026-12-12T07:20:56.497025"
+  },
+  "912619ac9f": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-12_gg_explica.json",
+    "video": "radar_2026-12-12_tres_erros_primeira_hora_reel",
+    "impressao": "42fc37452053",
+    "situacao": "agendado",
+    "message_id": 1167,
+    "enviado": "2026-12-12T17:12:52.282340"
   }
 }

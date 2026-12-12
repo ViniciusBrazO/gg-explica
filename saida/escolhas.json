@@ -3235,5 +3235,28 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-12T07:20"
+  },
+  "2026-12-12|radar_2026-12-12_tres_erros_primeira_hora_reel": {
+    "data": "2026-12-12",
+    "horario": "19:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1331.9",
+      "clipes/oficial/Jason_and_Lucia_Robbery_portrait.jpg",
+      "clipes/oficial/vintage_vice_city_pack/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_04.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_ELECTRIC_FANG_02.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+      "clipes/oficial/Lucia_Caminos_10.jpg",
+      "clipes/oficial/screenshots/Lucia_Caminos_03.jpg",
+      "clipes/oficial/screenshots/Lucia_Caminos_01.jpg",
+      "clipes/oficial/screenshots/Lucia_Caminos_07.jpg",
+      "clipes/oficial/screenshots/Vice_City_07.jpg",
+      "clipes/oficial/screenshots/Vice_City_20.jpg",
+      "clipes/oficial/vintage_vice_city_pack/VINTAGE_VICE_CITY_PACK_02.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_01_phone.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_Lucia_Lock_And_Load_phone.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_Robbery_tablet.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-12T17:12"
   }
 }
