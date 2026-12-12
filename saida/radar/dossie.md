@@ -1,55 +1,126 @@
-# Dossiê do radar (11/12/2026)
+# Dossiê do radar (12/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
 
 ## Assunto 1
 
-### 80 Level (2026-12-11), selo sugerido rumor
-Manchete: All New Games Announced At The Game Awards 2026 - 80 Level
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE0tcHZURWM5U1ZnNmZQbFJseDdVNFhrQ21PbVZPdG92alhZNVY3aFFWV3dqbGhSY01lTGtrek9uQkJEMUVhVWo3S2xHZENSdV85eGdIQXlMcjNfdlY4cjh5WEl1RUdXcC1aZTQ0WU1odXFBcmFOay1IVnBB?oc=5
+### TrueAchievements (2026-12-12), selo sugerido rumor
+Manchete: Poll: What were your favorite Xbox announcements from The Game Awards 2026? - TrueAchievements
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBDZGJ0T0VnRmJidkxJaHFpbk9uQVVKekRfcnpMTFphY0J3aGlZZTNnR3AtUUMtMlVXM3dJVGtnZ1VtMDU4MVUzTUNDUks0bU9EYzBQNmpSV2dVLU9HN0ppWjNLMUxMREhPUllfXzM0SU85b3dFOGU4UA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Steam Deck HQ (2026-12-11), selo sugerido rumor
-Manchete: All the Game Announcements from The Game Awards 2026 - Steam Deck HQ
-Link: https://news.google.com/rss/articles/CBMickFVX3lxTFB1OEhneDltc09KdFNsYXdjOFdsZkQzT3V1NWlwSUV6c1FwdXZHTldGZTZxeENwX1Z2LURUUVIzTHpPeW54ckRIZ2ROSlR1WVZFNm52SThFM09zcVc5T09ISVZWVnNSWGJXb1MtbHRoelJTZw?oc=5
+### Push Square (2026-12-12), selo sugerido rumor
+Manchete: Round Up: What Was Announced at The Game Awards 2026? - Push Square
+Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0RBd1VEVV9vd25yX21WOE9YY3ltSm90NTFDTld0Qm9TLTRWMXJLNHhMazYxaldTYmxKb2ZMLUdObEF3VzluZ1dFUVBZeWMyM2dHRnZHanNkbVFUMkp1Mjd2aXZZdkRsaE12bXJwQW5LTzZqYUVBWVNSMFkzdEZBX1NUY2JQRzFJUjJkTUpYenM?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Push Square (2026-12-11), selo sugerido rumor
-Manchete: All The Game Awards 2026 Winners - Push Square
-Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE5mWU9HTnp1QU9HUV8xVDFnNU9ZLTlqc0pPaHkteGRZc0xpSkpFSXFrd053N0plUUptb2RGZGRXUE5fT0FLRWhEdlgyYW13SEd6ajZId1Fkd2FVYkZLblVLelptSzdDbDZBa2VXRGVJNDczZVlF?oc=5
+### Sweety High (2026-12-11), selo sugerido rumor
+Manchete: Our 10 Favorite Announcements From the 2026 Game Awards - Sweety High
+Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE5hUXZmdlBwSXpNTWRmS2tLQldCeG5NdkpFUDhyQ1NfUm4wek1fMUJ3Mzh4dl8wZlBhVFU2QmtxeFhwVDhPZWpQaks5N3hfb1RIT2FpcEdoQXBHMzNHZG1mM24taElSY1RIeW4tbmxhQnNkT0RCWHhFZ25XYw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Grand Theft Auto VI dominates the 2026 Game Awards - Game Developer | Grand Theft Auto VI dominates the 2026 Game Awards - Game Developer
+Outras manchetes: Poll: What Was the Best PS5 Announcement at The Game Awards 2026? - Push Square | Poll: What Was the Best PS5 Announcement at The Game Awards 2026? - Push Square
 
 
 ## Assunto 2
 
-### FLOOD Magazine (2026-12-11), selo sugerido rumor
-Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+### Mashable (2026-12-12), selo sugerido rumor
+Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
+Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FLOOD Magazine (2026-12-11), selo sugerido rumor
-Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+### Mashable (2026-12-11), selo sugerido rumor
+Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
+Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### FLOOD Magazine (2026-12-11), selo sugerido rumor
-Manchete: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFDOGROVFRqM095Q2g0RTJlZHV5VFBJaG80STZjSW5ycFVEcWxmak9ubkMzWXdFRlY5cTNhTENqR0dTbDhXdXVLd0EtcUp3ZTB3SHNXbFMyeXBhMUlYLWItdzNKVmJfWFc0NWFYdVBJLTlVNUx4OXE3VUw5N0VrNW9R?oc=5
+### Mashable (2026-12-11), selo sugerido rumor
+Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
+Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Justice, “Grand Theft Auto VI: Original Score” - FLOOD Magazine | Justice – ‘GTA 6: Original Score’ review: bigger is always better - NME
+Outras manchetes: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable | 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
 
 
 ## Assunto 3
+
+### blog.playstation.com (2026-12-11), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI
+Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
+
+Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+SheikhSadi80 shared Lucia and Jason at a yacht party
+Photomode_Raro shared Jason and Lucia riding away on a motorcycle
+adambomb2mk shared Jason walking away from a plane
+KintsugiRonin shared Brian’s plane flying near a jet
+lilactric_ shares Lucia posed near a pink sportscar
+lets_gaming.vp shares Lucia and Jason riding alongside the sun
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
+Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+Phil Hornshaw PlayStation Blog Contributor
+Jake Blunt Senior Community Manager, Jagex
+Eric Zheng Head of Where Winds Meet Publishing
+Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+David Robinson Brand Manager, Sony Interactive Entertainment
+
+### blog.playstation.com (2026-12-11), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI
+Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
+
+Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+SheikhSadi80 shared Lucia and Jason at a yacht party
+Photomode_Raro shared Jason and Lucia riding away on a motorcycle
+adambomb2mk shared Jason walking away from a plane
+KintsugiRonin shared Brian’s plane flying near a jet
+lilactric_ shares Lucia posed near a pink sportscar
+lets_gaming.vp shares Lucia and Jason riding alongside the sun
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
+Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+Phil Hornshaw PlayStation Blog Contributor
+Jake Blunt Senior Community Manager, Jagex
+Eric Zheng Head of Where Winds Meet Publishing
+Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+David Robinson Brand Manager, Sony Interactive Entertainment
+
+### blog.playstation.com (2026-12-11), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI
+Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
+
+Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+SheikhSadi80 shared Lucia and Jason at a yacht party
+Photomode_Raro shared Jason and Lucia riding away on a motorcycle
+adambomb2mk shared Jason walking away from a plane
+KintsugiRonin shared Brian’s plane flying near a jet
+lilactric_ shares Lucia posed near a pink sportscar
+lets_gaming.vp shares Lucia and Jason riding alongside the sun
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
+Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+Phil Hornshaw PlayStation Blog Contributor
+Jake Blunt Senior Community Manager, Jagex
+Eric Zheng Head of Where Winds Meet Publishing
+Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+David Robinson Brand Manager, Sony Interactive Entertainment
+
+Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Grand Theft Auto VI
+
+
+## Assunto 4
 
 ### Rockstar Games (2026-12-10), selo sugerido confirmado
 Manchete: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
@@ -72,101 +143,7 @@ Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTdEQjJPeGs3M1FWTnZld
 Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games | GTA+ Members Can Claim a Supercar and More in GTA Online - Rockstar Games
 
 
-## Assunto 4
-
-### XBOX Wire (2026-12-09), selo sugerido confirmado
-Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVkxSXVtNWtBM1JmdW5YalNfbnV3aHA1UWxGSlhDa3NwcndDRWNzbkI1TzA4QlNjTUZIUXJMM25ZeUZLcS1raHNvdlhZUzU0aWQ3dWRGVFdWTFQ5QTdQUkJLem10Q0kyelNqdDkzaWxwNlNTZXFPdEpKTmFKVmQ0SEZ6ZFZTTmVmQUdUckdn0gGTAUFVX3lxTE1neU9vMF9iUktIbURmbVBUV2QwOHFrTFFjY3A1Um04TTZiNWRsMFlhaUU0cEtySW9wSlk3eVpWLWFUU2JyTFBhNGlQQnBRY1F6UTN3azNzd0VLeFlLRlp3amRnUW41QnNpeU5jWi14el9HTTZHTDFLT3BFY2xQN280cnRpUkpJaWE3OXUyczN6ZjhNVQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### XBOX Wire (2026-12-09), selo sugerido confirmado
-Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVkxSXVtNWtBM1JmdW5YalNfbnV3aHA1UWxGSlhDa3NwcndDRWNzbkI1TzA4QlNjTUZIUXJMM25ZeUZLcS1raHNvdlhZUzU0aWQ3dWRGVFdWTFQ5QTdQUkJLem10Q0kyelNqdDkzaWxwNlNTZXFPdEpKTmFKVmQ0SEZ6ZFZTTmVmQUdUckdn0gGTAUFVX3lxTE1neU9vMF9iUktIbURmbVBUV2QwOHFrTFFjY3A1Um04TTZiNWRsMFlhaUU0cEtySW9wSlk3eVpWLWFUU2JyTFBhNGlQQnBRY1F6UTN3azNzd0VLeFlLRlp3amRnUW41QnNpeU5jWi14el9HTTZHTDFLT3BFY2xQN280cnRpUkpJaWE3OXUyczN6ZjhNVQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### XBOX Wire (2026-12-09), selo sugerido confirmado
-Manchete: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVkxSXVtNWtBM1JmdW5YalNfbnV3aHA1UWxGSlhDa3NwcndDRWNzbkI1TzA4QlNjTUZIUXJMM25ZeUZLcS1raHNvdlhZUzU0aWQ3dWRGVFdWTFQ5QTdQUkJLem10Q0kyelNqdDkzaWxwNlNTZXFPdEpKTmFKVmQ0SEZ6ZFZTTmVmQUdUckdn0gGTAUFVX3lxTE1neU9vMF9iUktIbURmbVBUV2QwOHFrTFFjY3A1Um04TTZiNWRsMFlhaUU0cEtySW9wSlk3eVpWLWFUU2JyTFBhNGlQQnBRY1F6UTN3azNzd0VLeFlLRlp3amRnUW41QnNpeU5jWi14el9HTTZHTDFLT3BFY2xQN280cnRpUkpJaWE3OXUyczN6ZjhNVQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire | Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire
-
-
 ## Assunto 5
-
-### blog.playstation.com (2026-12-11), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI
-Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
-
-Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-SheikhSadi80 shared Lucia and Jason at a yacht party
-Photomode_Raro shared Jason and Lucia riding away on a motorcycle
-adambomb2mk shared Jason walking away from a plane
-KintsugiRonin shared Brian’s plane flying near a jet
-lilactric_ shares Lucia posed near a pink sportscar
-lets_gaming.vp shares Lucia and Jason riding alongside the sun
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
-Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-Phil Hornshaw PlayStation Blog Contributor
-Jake Blunt Senior Community Manager, Jagex
-Eric Zheng Head of Where Winds Meet Publishing
-Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-David Robinson Brand Manager, Sony Interactive Entertainment
-
-### blog.playstation.com (2026-12-11), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI
-Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
-
-Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-SheikhSadi80 shared Lucia and Jason at a yacht party
-Photomode_Raro shared Jason and Lucia riding away on a motorcycle
-adambomb2mk shared Jason walking away from a plane
-KintsugiRonin shared Brian’s plane flying near a jet
-lilactric_ shares Lucia posed near a pink sportscar
-lets_gaming.vp shares Lucia and Jason riding alongside the sun
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
-Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-Phil Hornshaw PlayStation Blog Contributor
-Jake Blunt Senior Community Manager, Jagex
-Eric Zheng Head of Where Winds Meet Publishing
-Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-David Robinson Brand Manager, Sony Interactive Entertainment
-
-### blog.playstation.com (2026-12-11), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI
-Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
-
-Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-SheikhSadi80 shared Lucia and Jason at a yacht party
-Photomode_Raro shared Jason and Lucia riding away on a motorcycle
-adambomb2mk shared Jason walking away from a plane
-KintsugiRonin shared Brian’s plane flying near a jet
-lilactric_ shares Lucia posed near a pink sportscar
-lets_gaming.vp shares Lucia and Jason riding alongside the sun
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
-Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-Phil Hornshaw PlayStation Blog Contributor
-Jake Blunt Senior Community Manager, Jagex
-Eric Zheng Head of Where Winds Meet Publishing
-Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-David Robinson Brand Manager, Sony Interactive Entertainment
-
-Outras manchetes: Share of the Week: Grand Theft Auto VI
-
-
-## Assunto 6
 
 ### PlayStation.Blog (2026-12-11), selo sugerido confirmado
 Manchete: The Game Awards 2026 highlights: 27 games coming to PlayStation - PlayStation.Blog
@@ -174,48 +151,85 @@ Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TM
 
 (só a manchete: a matéria não abriu)
 
+### PlayStation.Blog (2026-12-11), selo sugerido confirmado
+Manchete: The Game Awards 2026 highlights: 32 games coming to PlayStation - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TMi0zUHY1aFlFc1RjS1Q2MUFiYnlkb05wcmlUX0lxMzdaTEdiU3ZJUzdqRTgxVFdjTXBNVDgxWE5UZU5tWTlXdGVtYnZXZGpsXzlsdkZObDVMQklkbDkxbkVZY2NwRVRuY3EwYlByc3pLR0Q3N0pwRW9LSFYwaXg2TU9ESE5KSENWREdFaFAyc0ZwVHZweEhn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### PlayStation.Blog (2026-12-11), selo sugerido confirmado
+Manchete: The Game Awards 2026 highlights: 32 games coming to PlayStation - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3NCQWRiUHZjdzZ4bE1TMi0zUHY1aFlFc1RjS1Q2MUFiYnlkb05wcmlUX0lxMzdaTEdiU3ZJUzdqRTgxVFdjTXBNVDgxWE5UZU5tWTlXdGVtYnZXZGpsXzlsdkZObDVMQklkbDkxbkVZY2NwRVRuY3EwYlByc3pLR0Q3N0pwRW9LSFYwaXg2TU9ESE5KSENWREdFaFAyc0ZwVHZweEhn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The Game Awards 2026 highlights: 32 games coming to PlayStation - PlayStation.Blog | The Game Awards 2026 highlights: 32 games coming to PlayStation - PlayStation.Blog
+
+
+## Assunto 6
+
+### The Verge (2026-12-12), selo sugerido relato
+Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
+Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Collider (2026-12-11), selo sugerido rumor
+Manchete: The 10 Biggest Announcements at the 2026 Game Awards - Collider
+Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE5sRkdKR1hNZWc4VVJNMXpkX21sUm0xTkFNTG9FbDV1dThtX3ZSWU12T2hlR196MUdOZlFVN2s3ekdQcUZzbEVoUFJ4UVVIbFFTWnFIVHpSUzgtNGphbS1VNWtnZzJwMnJpTkI1bw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Collider (2026-12-11), selo sugerido rumor
+Manchete: The 10 Biggest Announcements at the 2026 Game Awards - Collider
+Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE5sRkdKR1hNZWc4VVJNMXpkX21sUm0xTkFNTG9FbDV1dThtX3ZSWU12T2hlR196MUdOZlFVN2s3ekdQcUZzbEVoUFJ4UVVIbFFTWnFIVHpSUzgtNGphbS1VNWtnZzJwMnJpTkI1bw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The 10 Biggest Announcements at the 2026 Game Awards - Collider | The 10 Biggest Announcements at the 2026 Game Awards - Collider
+
 
 ## Assunto 7
 
-### IGN Benelux (2026-12-11), selo sugerido relato
-Manchete: Resident Evil Veronica - Official Gameplay Trailer | The Game Awards 2026 - IGN Benelux
-Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNODZxdGZmOTRxQktRRVdXVGNrZzN0QXlkY2JvWHU0c0ZnejFMSG51aWtBelVwNDhhSnlYYV9QWElnTTc5ZHlTb0loVi1CMFVoTVhBQUJ5SFkwSlVEQWZJVGZQUzZOU1FmVWZ4NmMwdEZ2c3ZJWTFLemNnRzh0M2NzNVhDZlE1dVR6eXBHbXhjT2V4STNKQW8zVjZNTThaNjhtT0ttd2k2NURvX3pFS2tVSVJ4dXNtNHg4Nnc?oc=5
+### Yahoo Tech (2026-12-11), selo sugerido rumor
+Manchete: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWl9vN242bXFBdGp1WFFMT3h1anVpVzY1Y1YxN0hsNjlxLTlGczVWZzRSZ0pCaERWUlFrQ3NpTHRTMEdpbkJCVnh0VTFPOWlWZlBkTFpfcGozalp4OUJFQzR3eHpZb0R6ZjFhc1JGQU1pWXNLLTliXw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-11), selo sugerido relato
-Manchete: Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1ppSElCcEIxTHRBNnJpWE1rdVdObUZWc0d2RGd1cGE0bDVoMlo1OWdzX3JFVHg2RTBPZy1YQ2JmVW5mS2RHNk5LQ3FPVVBtUzBLcF84N3k4WHcxU21md2JmSVpaMnlkMW4zTGVkeXgyOXFITkNGSDNQSzBPYzlBN1NyYUxiNmwz?oc=5
+### Kotaku (2026-12-11), selo sugerido relato
+Manchete: The Internet Reacts To The Game Awards 2026 - Kotaku
+Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE1Zek1QVnpiN3ROYm5KcnJjUDdGenZaUGlTWFVCWlE2Q3h5cFMyQnpjQTlXVXJBREcyS05mYmtNRE84STY1NHl4ZG1qQzhQdl9qazl4UjctMDBIOXIxZHV1MDQyeHQ5Z3J1Yi1zSFNrNXJPOHRwVzVKQU0wTzFDZw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-11), selo sugerido relato
-Manchete: Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1ppSElCcEIxTHRBNnJpWE1rdVdObUZWc0d2RGd1cGE0bDVoMlo1OWdzX3JFVHg2RTBPZy1YQ2JmVW5mS2RHNk5LQ3FPVVBtUzBLcF84N3k4WHcxU21md2JmSVpaMnlkMW4zTGVkeXgyOXFITkNGSDNQSzBPYzlBN1NyYUxiNmwz?oc=5
+### Yahoo Tech (2026-12-11), selo sugerido rumor
+Manchete: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWl9vN242bXFBdGp1WFFMT3h1anVpVzY1Y1YxN0hsNjlxLTlGczVWZzRSZ0pCaERWUlFrQ3NpTHRTMEdpbkJCVnh0VTFPOWlWZlBkTFpfcGozalp4OUJFQzR3eHpZb0R6ZjFhc1JGQU1pWXNLLTliXw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com | Resident Evil creator's new studio debuts 3 new games at The Game Awards 2026 - Polygon.com
+Outras manchetes: GTA 6 sweeps The Game Awards 2026 - Yahoo Tech | Did GTA 6 Sweep The Game Awards? - VICE
 
 
 ## Assunto 8
 
-### Men's Journal (2026-12-10), selo sugerido rumor
-Manchete: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
-Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZ5bDlYUWl6T0JuUmFVSkdGWXJsc1FmR1NVNnpEYzhubTlMRVkzdHRwb1A0UFdDbVhMTlc0M2tJNGpuRDhOMXFtVzlLYVNGVkNYTVpVamhiUnZtdk5JSlRuV1ZlZldrempBM3lZbzFZUWFwWjE3WnlXeWlvVlQzU1ZwOFFkUzZ2S2NOOFpmM0ZSMTdzdzV1NHBVWG9vVlZiTng2U2Fsb05tdjMxN3NJQWl0QmhNZjN5QTJEU0kyMnFxMzg?oc=5
+### ComicBook.com (2026-12-11), selo sugerido rumor
+Manchete: 5 Exciting New Game Announcements From The 2026 Game Awards You Might Have Missed - ComicBook.com
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxPcENDekVtMHhxNmxZeTUybVBMYkNFdVNTcndwUm5mZGpUcmU1S2diWklhaW1tZXFxQ2RIaVRic2NjOGFnSHdnREZfdFpNOWV3XzdMNXNFMnBFYmpQU2ZWQzRqRmNwaEFfZEFZREU2bHcwWUIwQnQ4NGFodVN1NEZoOXBHalNzR2UtdU5QenIxdGZzZ3JIUTlYYnA0UXBIX2g5dVhQUWNBUWE5bFBOcFA1OTFVeXk2YzQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Men's Journal (2026-12-10), selo sugerido rumor
-Manchete: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
-Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZ5bDlYUWl6T0JuUmFVSkdGWXJsc1FmR1NVNnpEYzhubTlMRVkzdHRwb1A0UFdDbVhMTlc0M2tJNGpuRDhOMXFtVzlLYVNGVkNYTVpVamhiUnZtdk5JSlRuV1ZlZldrempBM3lZbzFZUWFwWjE3WnlXeWlvVlQzU1ZwOFFkUzZ2S2NOOFpmM0ZSMTdzdzV1NHBVWG9vVlZiTng2U2Fsb05tdjMxN3NJQWl0QmhNZjN5QTJEU0kyMnFxMzg?oc=5
+### ComicBook.com (2026-12-11), selo sugerido rumor
+Manchete: 5 Exciting New Game Announcements From The 2026 Game Awards You Might Have Missed - ComicBook.com
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxPcENDekVtMHhxNmxZeTUybVBMYkNFdVNTcndwUm5mZGpUcmU1S2diWklhaW1tZXFxQ2RIaVRic2NjOGFnSHdnREZfdFpNOWV3XzdMNXNFMnBFYmpQU2ZWQzRqRmNwaEFfZEFZREU2bHcwWUIwQnQ4NGFodVN1NEZoOXBHalNzR2UtdU5QenIxdGZzZ3JIUTlYYnA0UXBIX2g5dVhQUWNBUWE5bFBOcFA1OTFVeXk2YzQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Men's Journal (2026-12-10), selo sugerido rumor
-Manchete: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
-Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZ5bDlYUWl6T0JuUmFVSkdGWXJsc1FmR1NVNnpEYzhubTlMRVkzdHRwb1A0UFdDbVhMTlc0M2tJNGpuRDhOMXFtVzlLYVNGVkNYTVpVamhiUnZtdk5JSlRuV1ZlZldrempBM3lZbzFZUWFwWjE3WnlXeWlvVlQzU1ZwOFFkUzZ2S2NOOFpmM0ZSMTdzdzV1NHBVWG9vVlZiTng2U2Fsb05tdjMxN3NJQWl0QmhNZjN5QTJEU0kyMnFxMzg?oc=5
+### Temple of Geek (2026-12-11), selo sugerido rumor
+Manchete: Everything Announced at The Game Awards 2026 - Temple of Geek
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5YTEhSRFVYVy14SUhOOTZtY1B4MEpDWTNYYzB2ZHV2SFJYenZLMzhjUEs5RVRoRGdaWm9UZE9ZMGFhUlBJb01BeF9KemZFUUhGT3lUSW5UZWd3WllQYUxhR0h2UmVSek5qMXktZ2J0aEJEQzh0ZGF2Q1N3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal | ‘Injustice 3’ Leaked Ahead of The Game Awards 2026, Including Some Playable Characters - Men's Journal
+Outras manchetes: Everything Announced at The Game Awards 2026 - Temple of Geek | Everything Announced at The Game Awards 2026 - Temple of Geek
