@@ -3306,5 +3306,27 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-13T07:16"
+  },
+  "2026-12-13|radar_2026-12-13_viagem_rapida_reel": {
+    "data": "2026-12-13",
+    "horario": "21:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1075.0",
+      "clipes/oficial/vintage_vice_city_pack/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_02.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1455.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@629.4",
+      "clipes/oficial/artes_e_wallpapers/Leonida_Keys_Postcard_square.jpg",
+      "clipes/oficial/screenshots/Leonida_Keys_01.jpg",
+      "clipes/oficial/screenshots/Leonida_Keys_04.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@735.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@735.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@735.1",
+      "clipes/oficial/screenshots/Jason_Duval_16.jpg",
+      "clipes/oficial/screenshots/Jason_Duval_05.jpg",
+      "clipes/oficial/screenshots/Jason_Duval_07.jpg",
+      "clipes/oficial/screenshots/Jason_Duval_19.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-13T17:14"
   }
 }

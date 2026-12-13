@@ -23,20 +23,20 @@ Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1BMzlpeF9FcldaMlNVdEdXW
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Everything announced at The Game Awards 2026 - GamingTrend | The Game Awards 2026 - Top 5 Announcements - GameTyrant
+Outras manchetes: Everything announced at The Game Awards 2026 - GamingTrend | Everything announced at The Game Awards 2026 - GamingTrend
 
 
 ## Assunto 2
 
-### Game News Plus (2026-12-12), selo sugerido rumor
-Manchete: Grand Theft Auto VI: Original Score by Justice Is Now Streaming - Game News Plus
-Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVpkRU5TaS1zWU9KcFM5ZlhwTGRiaVh1NHFwQkphaFp6SjBoWkVGWFpRa2VoQW9sSXB0MVpJemd5aVhyRlBoTnppRE02SDEwUHZLQWhubng3OGg5czJZMHJDeGtPeVktZWkwU0F5TWUxU0cya3ZFVWt0Z0tCX1VQbTFJeGxod2UybzVOZ0pmdDAxZFJFOXN3WG5QZm1oZWhE?oc=5
+### Paste Magazine (2026-12-13), selo sugerido rumor
+Manchete: 'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph - Paste Magazine
+Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHU0OFVIUkhabVlpWTJBeGhIeDhVX2ZtVWpNU1puRWE2X19wYVhVYWJ2VGF1VmNuZjNXTTRScWxMR0FWU2Z3bWFYcGdXNUdkTVF2cENkbTlIQU90MnFyQ29wS1p3UHJBLVl0S0pqWUJfTkJmRGRNcUYzMHVsM0FQT09SSGxHSm15VGlMRQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Game News Plus (2026-12-12), selo sugerido rumor
-Manchete: Grand Theft Auto VI: Original Score by Justice Is Now Streaming - Game News Plus
-Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVpkRU5TaS1zWU9KcFM5ZlhwTGRiaVh1NHFwQkphaFp6SjBoWkVGWFpRa2VoQW9sSXB0MVpJemd5aVhyRlBoTnppRE02SDEwUHZLQWhubng3OGg5czJZMHJDeGtPeVktZWkwU0F5TWUxU0cya3ZFVWt0Z0tCX1VQbTFJeGxod2UybzVOZ0pmdDAxZFJFOXN3WG5QZm1oZWhE?oc=5
+### Paste Magazine (2026-12-13), selo sugerido rumor
+Manchete: 'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph - Paste Magazine
+Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHU0OFVIUkhabVlpWTJBeGhIeDhVX2ZtVWpNU1puRWE2X19wYVhVYWJ2VGF1VmNuZjNXTTRScWxMR0FWU2Z3bWFYcGdXNUdkTVF2cENkbTlIQU90MnFyQ29wS1p3UHJBLVl0S0pqWUJfTkJmRGRNcUYzMHVsM0FQT09SSGxHSm15VGlMRQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -168,68 +168,68 @@ Outras manchetes: GTA+ Members Can Claim a Supercar and More in GTA Online - Roc
 
 ## Assunto 6
 
-### The Verge (2026-12-12), selo sugerido relato
-Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
+### Kakuchopurei (2026-12-12), selo sugerido rumor
+Manchete: The Game Awards 2026: All The Winners & News - Kakuchopurei
+Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1ZVZ2gzN3pYMTFjUHdGd0k0WVBTRThPa0dpcDNnZEQ1WlFtN0tmc3ZRS3B2UTFnWm8tNVdEQUlNOUR5cDhWZXlDeWtRTnNya1I2d0VvVjZWbklzZ09xMWtIZklCODF3dmdUcGJvUmF5UXNkb1lKeWZmOEkxMldQZG82OHlIdw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### The Verge (2026-12-12), selo sugerido relato
-Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
+### Kakuchopurei (2026-12-12), selo sugerido rumor
+Manchete: The Game Awards 2026: All The Winners & News - Kakuchopurei
+Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1ZVZ2gzN3pYMTFjUHdGd0k0WVBTRThPa0dpcDNnZEQ1WlFtN0tmc3ZRS3B2UTFnWm8tNVdEQUlNOUR5cDhWZXlDeWtRTnNya1I2d0VvVjZWbklzZ09xMWtIZklCODF3dmdUcGJvUmF5UXNkb1lKeWZmOEkxMldQZG82OHlIdw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### The Verge (2026-12-12), selo sugerido relato
-Manchete: The Game Awards 2026: All the biggest news and trailers - The Verge
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5
+### Kakuchopurei (2026-12-12), selo sugerido rumor
+Manchete: The Game Awards 2026: All The Winners & News - Kakuchopurei
+Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1ZVZ2gzN3pYMTFjUHdGd0k0WVBTRThPa0dpcDNnZEQ1WlFtN0tmc3ZRS3B2UTFnWm8tNVdEQUlNOUR5cDhWZXlDeWtRTnNya1I2d0VvVjZWbklzZ09xMWtIZklCODF3dmdUcGJvUmF5UXNkb1lKeWZmOEkxMldQZG82OHlIdw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Game Awards 2026: All the biggest news and trailers - The Verge | The Game Awards 2026: All the biggest news and trailers - The Verge
+Outras manchetes: The Game Awards 2026: All The Winners & News - Kakuchopurei | The Game Awards 2026: All The Winners & News - Kakuchopurei
 
 
 ## Assunto 7
 
-### OpenCritic (2026-12-12), selo sugerido rumor
-Manchete: The Game Awards 2026 - All winners revealed and GTA 6 is crowned Game of the Year - OpenCritic
-Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxObHJHWXVaaWFQNkJzemxUaHhuMUY3R0Z3WnRSSlVCbU9GNHd5Q016OHFQOFNWdklRUDhWQjlXVzd0c0M3ZnBlX2NFMGstcjEyRm1sQkw2TTNHM2VKRW9waVN3VlV1MjdpclJCa0x5UGV0em9CTUZqNnN2anRFaVNPRUJScGlhbnFoQ1JfUVlvUnRvamd1czktRUdsSFY3ckRBSG5meEhqNHZVLUJEUThkdnVUaw?oc=5
+### IGN India (2026-12-12), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN India
+Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUVPLXJybzE3aFlCbnNfSUxsdU1fRG1PVHV6cEVIZ05zWGhCR0xTTVFtdVJYODhjWC1td1R5Q2pqbVdOdVgtOEVzSDlsaFEyVmxjbUYyd0RUV0lJZHJXZHJzcjV0d2dUR254ZlpHNU1EX1d4cWpQUVNJZWVpSGJXbWxROXl4QmlBRVljMzJVeXVjdkNYUm9KQVNrRDlpMUxQMzVHODZpVmF1ZXU1X1ZLb1E2VXBjQnQ0S1FyaGVteHlfQUR6S2hqQ1FSV05JM0tqdndN?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Hollywood Life (2026-12-11), selo sugerido rumor
-Manchete: Who Won Game of the Year 2026? Game Awards Winners List - Hollywood Life
-Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxOelF0ODhfb01IdmpMY0kzTXBKUmo4UWwxemZpU1ppX0RlYnNpN2JEUUtUc3Rla1pyTGRoVXh3ZFlLaVZTeUF0ZDhFS1JITlJCbXZCRW84VXZYLTU0TUc1X1NPYnZmcmJENkUwNEh0RFBTbWZYT2toWlJQOHRIUmQ0WlVfYVZJOGFIdmxWVXN0SklwMzBwcnhJ0gGcAUFVX3lxTE5KZTg1eTE2UWlzRURGelJzeW4xVGVvSVVqMXpvYVpZUVBlQ2FVUDFiZkZjdl83bE5Fc2FrYmM5UzI2c2U5NjBqTUlfY0hLOFVvcUN4cU41dTNRUHRxLUkteWdINFFWalN5Zkk3bnk4NjQtOUUyWEVXQmZDb0JfZUxCVm1PX19iYm42RjNDX1ZOQmstNmpGdnZrcDd5Rg?oc=5
+### IGN India (2026-12-12), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN India
+Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUVPLXJybzE3aFlCbnNfSUxsdU1fRG1PVHV6cEVIZ05zWGhCR0xTTVFtdVJYODhjWC1td1R5Q2pqbVdOdVgtOEVzSDlsaFEyVmxjbUYyd0RUV0lJZHJXZHJzcjV0d2dUR254ZlpHNU1EX1d4cWpQUVNJZWVpSGJXbWxROXl4QmlBRVljMzJVeXVjdkNYUm9KQVNrRDlpMUxQMzVHODZpVmF1ZXU1X1ZLb1E2VXBjQnQ0S1FyaGVteHlfQUR6S2hqQ1FSV05JM0tqdndN?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### GameSpot (2026-12-11), selo sugerido relato
-Manchete: All The Game Awards Game Of The Year Winners To Date - GameSpot
-Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQZzRtM0RRUzY0U1NQSk1Tb0otTktBTWlDQ1BBdjJJR0NNcVJZN2VWdzdNb0FMQUZVbGhOVjB2OHgySzVEZWtXWHJwX2U3eURqQUdjVVpicE0tZTI2aF9tckg0U1RtUUJrZ2JYaXJMdXhVdWtRVVU4RXREYnlRRHh2ODBSN2VaUUpnSWxMbkp6UWo4VUlIOUtEVF91RVI?oc=5
+### IGN India (2026-12-12), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN India
+Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUVPLXJybzE3aFlCbnNfSUxsdU1fRG1PVHV6cEVIZ05zWGhCR0xTTVFtdVJYODhjWC1td1R5Q2pqbVdOdVgtOEVzSDlsaFEyVmxjbUYyd0RUV0lJZHJXZHJzcjV0d2dUR254ZlpHNU1EX1d4cWpQUVNJZWVpSGJXbWxROXl4QmlBRVljMzJVeXVjdkNYUm9KQVNrRDlpMUxQMzVHODZpVmF1ZXU1X1ZLb1E2VXBjQnQ0S1FyaGVteHlfQUR6S2hqQ1FSV05JM0tqdndN?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA VI Crowned Game of the Year at The Game Awards! - PinkNews | GTA VI Crowned Game of the Year at The Game Awards! - PinkNews
+Outras manchetes: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN India | Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN India
 
 
 ## Assunto 8
 
-### IGN (2026-12-11), selo sugerido relato
-Manchete: GTA 6 - All Wyman's Car Locations (Ultimate Edition Exclusive) - IGN
-Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWZyckZUUUhyTVFkQU9sYURRVVVlV1ptSVNnODIzSm5hMWtMbWo5QmRTeDNyckdaMGFOeGg1Ni1rbHlTdXktd1JQVGNPdmtHWjI3Y1hhSGRQcUxSMkkyX1ZuOHI4dV9YclJOSDNxUjlkVjBFR18xRmJNenFqeG9wYmZCOXlhT2FHOTBQSw?oc=5
+### IMDb (2026-12-13), selo sugerido rumor
+Manchete: The Duskbloods: The Game Awards 2026 Trailer - IMDb
+Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BYTB3RUxoWUFIczM2emJrUmZ2Qkt2d0c2ZldUUDROQXFRMm1ROW0zczZ0Q1BwWnFkMmstN0RGWlNmcEtfNDVFR0duUi13Z2JQOHc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-11), selo sugerido relato
-Manchete: GTA 6 - All Wyman's Car Locations (Ultimate Edition Exclusive) - IGN
-Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWZyckZUUUhyTVFkQU9sYURRVVVlV1ptSVNnODIzSm5hMWtMbWo5QmRTeDNyckdaMGFOeGg1Ni1rbHlTdXktd1JQVGNPdmtHWjI3Y1hhSGRQcUxSMkkyX1ZuOHI4dV9YclJOSDNxUjlkVjBFR18xRmJNenFqeG9wYmZCOXlhT2FHOTBQSw?oc=5
+### IMDb (2026-12-13), selo sugerido rumor
+Manchete: The Duskbloods: The Game Awards 2026 Trailer - IMDb
+Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BYTB3RUxoWUFIczM2emJrUmZ2Qkt2d0c2ZldUUDROQXFRMm1ROW0zczZ0Q1BwWnFkMmstN0RGWlNmcEtfNDVFR0duUi13Z2JQOHc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-11), selo sugerido relato
-Manchete: GTA 6 - All Wyman's Car Locations (Ultimate Edition Exclusive) - IGN
-Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWZyckZUUUhyTVFkQU9sYURRVVVlV1ptSVNnODIzSm5hMWtMbWo5QmRTeDNyckdaMGFOeGg1Ni1rbHlTdXktd1JQVGNPdmtHWjI3Y1hhSGRQcUxSMkkyX1ZuOHI4dV9YclJOSDNxUjlkVjBFR18xRmJNenFqeG9wYmZCOXlhT2FHOTBQSw?oc=5
+### IMDb (2026-12-13), selo sugerido rumor
+Manchete: The Duskbloods: The Game Awards 2026 Trailer - IMDb
+Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BYTB3RUxoWUFIczM2emJrUmZ2Qkt2d0c2ZldUUDROQXFRMm1ROW0zczZ0Q1BwWnFkMmstN0RGWlNmcEtfNDVFR0duUi13Z2JQOHc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 - All Wyman's Car Locations (Ultimate Edition Exclusive) - IGN | GTA 6 - All Wyman's Car Locations (Ultimate Edition Exclusive) - IGN
+Outras manchetes: Game Awards 2026: 70+ Trailers, 3 Hours, GTA VI Wins - shattered.io | Game Awards 2026: 70+ Trailers, 3 Hours, GTA VI Wins - shattered.io
