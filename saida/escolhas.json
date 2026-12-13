@@ -3258,5 +3258,53 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-12T17:12"
+  },
+  "2026-12-13|radar_2026-12-13_wyman_carros_reel": {
+    "data": "2026-12-13",
+    "horario": "09:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@825.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@761.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@384.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@574.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1160.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@701.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@701.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1226.7",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_04.jpg",
+      "clipes/oficial/vintage_vice_city_pack/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.jpg",
+      "clipes/oficial/artes_e_wallpapers/Brian_Heder_landscape.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_Lucia_Lock_And_Load_landscape.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@656.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@659.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@653.5"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-13T07:13"
+  },
+  "2026-12-13|radar_2026-12-13_ps5_ajustes_reel": {
+    "data": "2026-12-13",
+    "horario": "12:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@59.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@279.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@696.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@696.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@696.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@696.0",
+      "clipes/oficial/screenshots/Vice_City_12.jpg",
+      "clipes/oficial/screenshots/Vice_City_22.jpg",
+      "clipes/oficial/screenshots/Vice_City_19.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@382.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@412.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@614.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@551.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@551.3",
+      "clipes/oficial/screenshots/Jason_and_Lucia_02.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_13.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_Lucia_Rooftop_tablet.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-13T07:16"
   }
 }

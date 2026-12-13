@@ -1202,5 +1202,21 @@
     "situacao": "agendado",
     "message_id": 1167,
     "enviado": "2026-12-12T17:12:52.282340"
+  },
+  "1d93593d75": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-13_gg_explica.json",
+    "video": "radar_2026-12-13_wyman_carros_reel",
+    "impressao": "f31ef74bd62c",
+    "situacao": "agendado",
+    "message_id": 1173,
+    "enviado": "2026-12-13T07:13:28.386685"
+  },
+  "c6987b330c": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-13_gg_explica.json",
+    "video": "radar_2026-12-13_ps5_ajustes_reel",
+    "impressao": "8ab86bb8e97c",
+    "situacao": "agendado",
+    "message_id": 1174,
+    "enviado": "2026-12-13T07:16:30.797688"
   }
 }
