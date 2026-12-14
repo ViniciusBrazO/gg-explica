@@ -1234,5 +1234,29 @@
     "situacao": "agendado",
     "message_id": 1180,
     "enviado": "2026-12-13T18:13:02.853116"
+  },
+  "8838c7677d": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-14_gg_explica.json",
+    "video": "radar_2026-12-14_derrubar_sem_matar_reel",
+    "impressao": "b049240b1a61",
+    "situacao": "agendado",
+    "message_id": 1186,
+    "enviado": "2026-12-14T07:15:20.243721"
+  },
+  "8e74655f6d": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-14_gg_explica.json",
+    "video": "radar_2026-12-14_perfil_criminal_reel",
+    "impressao": "962baf70b5e8",
+    "situacao": "agendado",
+    "message_id": 1187,
+    "enviado": "2026-12-14T07:18:10.904552"
+  },
+  "b92a89a525": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-14_gg_explica.json",
+    "video": "radar_2026-12-14_combate_acessivel_reel",
+    "impressao": "1e67ea3def8d",
+    "situacao": "agendado",
+    "message_id": 1188,
+    "enviado": "2026-12-14T07:21:14.618547"
   }
 }
