@@ -5,25 +5,25 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
+### GamingBolt (2026-12-14), selo sugerido rumor
+Manchete: Grand Theft Auto 6: The Original Score is Out Now on Vinyl and CD - GamingBolt
+Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxPcUc4bHRIYXc2cG9VZVB2NDVnYUNEWjVRUDJDZzgzYVVlQ0FXWmVnbkxfSEpRekQ3cE4weTRiUmdYOVNaZjh5eUo0eWF4VHNRM3BveWlCMUpxT3J0Wm1FNEpmZkVTblpoMFZCaEF4c3Y2NUxpTEUzZ0tfR1NqVWRRc19LSVItZkUxOUlhVlBJcXc?oc=5
+
+(só a manchete: a matéria não abriu)
+
 ### THE MAGIC RAIN (2026-12-14), selo sugerido rumor
 Manchete: The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN
 Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxORUhGWGVKUk9zMjN2RGJCN0lTTjBJTVRXTXZVanhjVHBJYU12RTA1N1Q5Z19qaERGTTRwSm5IQWdxUzFVdUUzTUVfLTVhUUlPbzlhbHlVS1g1MmhJRlNGaXdWVUhGdDRpSXg2Sm4tc3F1T2dObWdMUHNkMmxGVVdCNzRmTGZNNWZjYjFiZ0c2ZW82UXJPR0c3SFJPb0t4Mk16dUE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Mashable (2026-12-12), selo sugerido rumor
-Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
-Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
+### THE MAGIC RAIN (2026-12-14), selo sugerido rumor
+Manchete: The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN
+Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxORUhGWGVKUk9zMjN2RGJCN0lTTjBJTVRXTXZVanhjVHBJYU12RTA1N1Q5Z19qaERGTTRwSm5IQWdxUzFVdUUzTUVfLTVhUUlPbzlhbHlVS1g1MmhJRlNGaXdWVUhGdDRpSXg2Sm4tc3F1T2dObWdMUHNkMmxGVVdCNzRmTGZNNWZjYjFiZ0c2ZW82UXJPR0c3SFJPb0t4Mk16dUE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Mashable (2026-12-12), selo sugerido rumor
-Manchete: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
-Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xIc1I1OW11ODM5ZEdnV1hPcHBRSUllN2xtd1AzUlNpRktVZlpuYkF6Nnk0VXlMT3dHUnJ5X0h4dk9KVG10ZzF1Rkh5WVhJYXJLQWZmZTA1a1YzQ1R3REU2VXNuNzNvX3F2R1gxcmlxcDRuaklfY3NwbDl4NHFQZWZ3YmZRNlNOVjNUX1pzUkpvTU9GNmRKbzdwZEgtMTU5TGNwM19EeHI?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable | 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable
+Outras manchetes: The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN | The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN
 
 
 ## Assunto 2
@@ -44,11 +44,11 @@ THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December
 Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
 Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
 Phil Hornshaw PlayStation Blog Contributor
-Jake Blunt Senior Community Manager, Jagex
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-David Robinson Brand Manager, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -66,11 +66,11 @@ THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December
 Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
 Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
 Phil Hornshaw PlayStation Blog Contributor
-Jake Blunt Senior Community Manager, Jagex
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-David Robinson Brand Manager, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -88,82 +88,82 @@ THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December
 Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
 Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
 Phil Hornshaw PlayStation Blog Contributor
-Jake Blunt Senior Community Manager, Jagex
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-David Robinson Brand Manager, Sony Interactive Entertainment
 
 Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Grand Theft Auto VI
 
 
 ## Assunto 3
 
-### IGN (2026-12-13), selo sugerido relato
-Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
-Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa0V5M090Q0J2VU4xYkhBRWpTNXk0XzhoYzdlaDViSEJlakJzbXdvSzJJeHJGX3lMSzFuOG9UTzFGWEJvYm9MVkJXTlBndVM0VmcwZkx6WWw3Z3hjcUk2NmcxMDk2MjFTSjVXdFVuWVQ5c1F1UlFIYVh4LWFJU1JjVjIyenBWTHFKNWZveWtwamVpeE1Ed3VoME9pOHViOFZPQ3lhZ3k2Z3NrcnlLTkZzR21rclBzbEE4T01NQ2dFYUwySGEwcWhabWIxNXRSaGFaYmc?oc=5
+### IGN Africa (2026-12-14), selo sugerido relato
+Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxONnd5MjJXajJabHNObWQ4aE5IRjN6Wll2ME16OEtUcThteEZpUkxCaXdqQ0hNTkJlRk01YmZNMmFMWC13VHJHQ0NtMkoteWxMc2ZIZEllODl2aW4wNklkUEk4d1NxeXJSUlpHYjFMc2dQYjdNRm5KaFYwMDh4NGpVbmZmMlRYcEc1Znc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Howl.Link (2026-12-12), selo sugerido rumor
-Manchete: The Lord of the Rings Legolas Reveal Teaser WAS FIRE! - Renfail Reacts (The Game Awards 2026) - YouTube - Howl.Link
-Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE82QldBTnczek9uYUNKSnA5aHZhWHA3UTdhLTNVZEY1NkhTTDBqYnF4M3o2VDRQakhXNlBr?oc=5
+### IGN Africa (2026-12-14), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa
+Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxONTc2dml0NDJ4YlRpVnFsU1J4ckVGQS1YU1h2RnRjR01rZWJ4UjlRZVQ1UmIteHd6UnVERGF4aC1wWkIzR1hGQjItenp4aHZvWTVET01kcXIway01YVl6RmFrMmY4SmoxVno5cnV5aDJ1d1g5TEpkRTRaZFU0ZGNGMzFQLUprNE0tZ1pPLVo2b0dMWlRZV01nUURuRVlyc0NlVUotVGZqdFFzdTJMZExKOEQ2WUxuejZrd0x4bXlZNmpxaUVsMWRrQnZsZ2xkdw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Howl.Link (2026-12-12), selo sugerido rumor
-Manchete: The Lord of the Rings Legolas Reveal Teaser WAS FIRE! - Renfail Reacts (The Game Awards 2026) - YouTube - Howl.Link
-Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE82QldBTnczek9uYUNKSnA5aHZhWHA3UTdhLTNVZEY1NkhTTDBqYnF4M3o2VDRQakhXNlBr?oc=5
+### IGN Africa (2026-12-14), selo sugerido relato
+Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxONnd5MjJXajJabHNObWQ4aE5IRjN6Wll2ME16OEtUcThteEZpUkxCaXdqQ0hNTkJlRk01YmZNMmFMWC13VHJHQ0NtMkoteWxMc2ZIZEllODl2aW4wNklkUEk4d1NxeXJSUlpHYjFMc2dQYjdNRm5KaFYwMDh4NGpVbmZmMlRYcEc1Znc?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Lord of the Rings Legolas Reveal Teaser WAS FIRE! - Renfail Reacts (The Game Awards 2026) - YouTube - Howl.Link | The Lord of the Rings Legolas Reveal Teaser WAS FIRE! - Renfail Reacts (The Game Awards 2026) - YouTube - Howl.Link
+Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa | Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
 
 
 ## Assunto 4
 
 ### IMDb (2026-12-14), selo sugerido rumor
-Manchete: The Game Awards 2026: Everything Announced - IMDb
-Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VNlJxcG9ydVlabFZZalFPRlJ1dGI0eTBNbmxkMndxUTRvdTgwNThsTTJSQVNCNFdwcnVoMl84UzFWR0RlbkhDd2RDcTdnOGhtN2Y0dkw2cXY3NGtuN2hQdnd6WV9iOWM?oc=5
+Manchete: The Game Awards 2026: Every Winner - IMDb
+Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTHZlejdEOE1id2tqS1J2N3RiaWZrby1UWm44MDAteXZlNHdpZUVwRF9id2NadEdXZFE4eXhiSkVZNU1Edlk2RUJJM2lHMHZVVUQ5ZnByajVHRmUyRXlWRg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### GamingTrend (2026-12-12), selo sugerido rumor
-Manchete: Everything announced at The Game Awards 2026 - GamingTrend
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1BMzlpeF9FcldaMlNVdEdXWkpSMzlSeGJucTItQmE3MWVvWnRmTEh5Vmd4NlN3N0liWm0ydGtmdlZxTlFZeHFnb2JIWG91UGs4QVd4d2R2VENOR3hwQUpfWEdmWnl3aV85TjB0UlkyYWUwSnJ0RTJ2Mk1wajlLQzA?oc=5
+### IMDb (2026-12-14), selo sugerido rumor
+Manchete: The Game Awards 2026: Every Winner - IMDb
+Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTHZlejdEOE1id2tqS1J2N3RiaWZrby1UWm44MDAteXZlNHdpZUVwRF9id2NadEdXZFE4eXhiSkVZNU1Edlk2RUJJM2lHMHZVVUQ5ZnByajVHRmUyRXlWRg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### GamingTrend (2026-12-12), selo sugerido rumor
-Manchete: Everything announced at The Game Awards 2026 - GamingTrend
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1BMzlpeF9FcldaMlNVdEdXWkpSMzlSeGJucTItQmE3MWVvWnRmTEh5Vmd4NlN3N0liWm0ydGtmdlZxTlFZeHFnb2JIWG91UGs4QVd4d2R2VENOR3hwQUpfWEdmWnl3aV85TjB0UlkyYWUwSnJ0RTJ2Mk1wajlLQzA?oc=5
+### IMDb (2026-12-14), selo sugerido rumor
+Manchete: The Game Awards 2026: Every Winner - IMDb
+Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTHZlejdEOE1id2tqS1J2N3RiaWZrby1UWm44MDAteXZlNHdpZUVwRF9id2NadEdXZFE4eXhiSkVZNU1Edlk2RUJJM2lHMHZVVUQ5ZnByajVHRmUyRXlWRg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Everything announced at The Game Awards 2026 - GamingTrend | Everything announced at The Game Awards 2026 - GamingTrend
+Outras manchetes: The Game Awards 2026: Every Winner - IMDb | The Game Awards 2026: Every Winner - IMDb
 
 
 ## Assunto 5
 
-### IMDb (2026-12-14), selo sugerido rumor
-Manchete: Game Awards 2026 Full Winners List - IMDb
-Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52eFRGUzR6WE5yd1llcWgxVjJfbjlUbk9zLUVYTnVCVHcxU0V6WTlDSUNkYW03ZkFEbmhzLVRZaklJcC1pZXZmZUVTWEowZ0pwNVdfeWdSbDVoWUxwSWpVZHlwOGVtbWM?oc=5
+### The Loadout (2026-12-14), selo sugerido rumor
+Manchete: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
+Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWNJcHI0dWYzWFhhYmlvS25FQmgycW5iQVRoNTVfbTgyWGlieTJzWVVWRV9PZjcyZ3k3b0MzUjdVTUFFeGJhRFVNUHVZdE4zeGFHSEthUmtsMVgwVEFRMmY0Uk5RdmlSOTVaSnJ4Mk4wVDFINWVrMWk0Z2d3cklKYTVJaEZiR1JyM21nc0RUNXU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### The State Hornet (2026-12-14), selo sugerido rumor
-Manchete: We have a winner! Celebrating 2026’s The Game Awards - The State Hornet
-Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3g2dVBWTU4yb3BhQ2k2N2ZiY2VybkJLckkwNE9QMXdOMGxfb0JVbUZuN0EyUjM2TG1Pd3NVWWtkNHVNVFVVeDUzb1dMWXdzSVZlQ29QajJab2tieFpHSGZlbUdFLUtfTHZJRHlxUTFxY0pBUEx3SFd1WjlLV1M0NVZJaFNHNGJta0tv?oc=5
+### The Loadout (2026-12-14), selo sugerido rumor
+Manchete: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
+Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWNJcHI0dWYzWFhhYmlvS25FQmgycW5iQVRoNTVfbTgyWGlieTJzWVVWRV9PZjcyZ3k3b0MzUjdVTUFFeGJhRFVNUHVZdE4zeGFHSEthUmtsMVgwVEFRMmY0Uk5RdmlSOTVaSnJ4Mk4wVDFINWVrMWk0Z2d3cklKYTVJaEZiR1JyM21nc0RUNXU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Kakuchopurei (2026-12-12), selo sugerido rumor
-Manchete: The Game Awards 2026: All The Winners & News - Kakuchopurei
-Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1ZVZ2gzN3pYMTFjUHdGd0k0WVBTRThPa0dpcDNnZEQ1WlFtN0tmc3ZRS3B2UTFnWm8tNVdEQUlNOUR5cDhWZXlDeWtRTnNya1I2d0VvVjZWbklzZ09xMWtIZklCODF3dmdUcGJvUmF5UXNkb1lKeWZmOEkxMldQZG82OHlIdw?oc=5
+### The Loadout (2026-12-14), selo sugerido rumor
+Manchete: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
+Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWNJcHI0dWYzWFhhYmlvS25FQmgycW5iQVRoNTVfbTgyWGlieTJzWVVWRV9PZjcyZ3k3b0MzUjdVTUFFeGJhRFVNUHVZdE4zeGFHSEthUmtsMVgwVEFRMmY0Uk5RdmlSOTVaSnJ4Mk4wVDFINWVrMWk0Z2d3cklKYTVJaEZiR1JyM21nc0RUNXU?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Game Awards 2026: All The Winners & News - Kakuchopurei | The Game Awards 2026: All The Winners & News - Kakuchopurei
+Outras manchetes: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout | GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
 
 
 ## Assunto 6
@@ -418,22 +418,22 @@ Outras manchetes: The Game Awards 2026 live report - all the big game reveals wh
 
 ## Assunto 8
 
-### Canaltech (2026-12-11), selo sugerido relato
-Manchete: Hollywood teme que GTA 6 esvazie cinemas e derrube audiência de séries - Canaltech
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3NaVXpKdFdjWEpzZjRUSExnbVA0b0p1VEpadkVsU1ZMeEdJS19NR3ZkZFJNRDhndmdKZEtESXNqaGZzNExuM0hxVEFTMDROZjUzemRRM3pJdUN3WGxLcGNzTUNacEJ2ZFcxRmVuZDlVRVUwZVVwZDVuRzRwWDRpc1h4NWhHQy1Tb3p1ampEajAycXFDU3pJWTRES2tNN1dFaFlOTWsxMGg3dEVaaG9IOQ?oc=5
+### IGN India (2026-12-14), selo sugerido relato
+Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Canaltech (2026-12-11), selo sugerido relato
-Manchete: Hollywood teme que GTA 6 esvazie cinemas e derrube audiência de séries - Canaltech
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3NaVXpKdFdjWEpzZjRUSExnbVA0b0p1VEpadkVsU1ZMeEdJS19NR3ZkZFJNRDhndmdKZEtESXNqaGZzNExuM0hxVEFTMDROZjUzemRRM3pJdUN3WGxLcGNzTUNacEJ2ZFcxRmVuZDlVRVUwZVVwZDVuRzRwWDRpc1h4NWhHQy1Tb3p1ampEajAycXFDU3pJWTRES2tNN1dFaFlOTWsxMGg3dEVaaG9IOQ?oc=5
+### IGN India (2026-12-14), selo sugerido relato
+Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Canaltech (2026-12-11), selo sugerido relato
-Manchete: Hollywood teme que GTA 6 esvazie cinemas e derrube audiência de séries - Canaltech
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3NaVXpKdFdjWEpzZjRUSExnbVA0b0p1VEpadkVsU1ZMeEdJS19NR3ZkZFJNRDhndmdKZEtESXNqaGZzNExuM0hxVEFTMDROZjUzemRRM3pJdUN3WGxLcGNzTUNacEJ2ZFcxRmVuZDlVRVUwZVVwZDVuRzRwWDRpc1h4NWhHQy1Tb3p1ampEajAycXFDU3pJWTRES2tNN1dFaFlOTWsxMGg3dEVaaG9IOQ?oc=5
+### IGN India (2026-12-14), selo sugerido relato
+Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Hollywood teme que GTA 6 esvazie cinemas e derrube audiência de séries - Canaltech | Hollywood teme que GTA 6 esvazie cinemas e derrube audiência de séries - Canaltech
+Outras manchetes: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India | Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India

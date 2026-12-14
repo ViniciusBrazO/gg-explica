@@ -1258,5 +1258,13 @@
     "situacao": "agendado",
     "message_id": 1188,
     "enviado": "2026-12-14T07:21:14.618547"
+  },
+  "552c2cdfaf": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-14_gg_explica.json",
+    "video": "radar_2026-12-14_empurrar_jetski_reel",
+    "impressao": "9c52748cbbb2",
+    "situacao": "agendado",
+    "message_id": 1202,
+    "enviado": "2026-12-14T17:15:35.117347"
   }
 }

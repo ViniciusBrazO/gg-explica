@@ -3422,5 +3422,30 @@
     ],
     "estilo_capa": "faixa",
     "registrado": "2026-12-14T07:20"
+  },
+  "2026-12-14|radar_2026-12-14_empurrar_jetski_reel": {
+    "data": "2026-12-14",
+    "horario": "19:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@538.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@538.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1108.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1108.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1108.5",
+      "clipes/oficial/screenshots/Leonida_Keys_05.jpg",
+      "clipes/oficial/screenshots/Leonida_Keys_02.jpg",
+      "clipes/oficial/Leonida_Keys_01.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@750.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@750.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@750.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1572.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1550.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1550.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@895.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@397.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@397.3"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-14T17:15"
   }
 }
