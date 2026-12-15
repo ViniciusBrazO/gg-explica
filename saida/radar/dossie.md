@@ -24,9 +24,10 @@ Phil Hornshaw PlayStation Blog Contributor
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Liz O’Dell Marketing & Community Manager, FarSight Studios
+Julia Galus Marketing Specialist, Silver Lining Interactive
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-Tim Turi (he/him) Content Communications Manager, Sony Interactive Entertainment
+Grace Orlady Communications Director, Santa Monica Studio
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -47,9 +48,10 @@ Phil Hornshaw PlayStation Blog Contributor
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Liz O’Dell Marketing & Community Manager, FarSight Studios
+Julia Galus Marketing Specialist, Silver Lining Interactive
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-Tim Turi (he/him) Content Communications Manager, Sony Interactive Entertainment
+Grace Orlady Communications Director, Santa Monica Studio
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -70,60 +72,107 @@ Phil Hornshaw PlayStation Blog Contributor
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Liz O’Dell Marketing & Community Manager, FarSight Studios
+Julia Galus Marketing Specialist, Silver Lining Interactive
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-Tim Turi (he/him) Content Communications Manager, Sony Interactive Entertainment
+Grace Orlady Communications Director, Santa Monica Studio
 
 Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Grand Theft Auto VI
 
 
 ## Assunto 2
 
-### IGN Africa (2026-12-14), selo sugerido relato
-Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
-Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxONnd5MjJXajJabHNObWQ4aE5IRjN6Wll2ME16OEtUcThteEZpUkxCaXdqQ0hNTkJlRk01YmZNMmFMWC13VHJHQ0NtMkoteWxMc2ZIZEllODl2aW4wNklkUEk4d1NxeXJSUlpHYjFMc2dQYjdNRm5KaFYwMDh4NGpVbmZmMlRYcEc1Znc?oc=5
+### IGN (2026-12-15), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
+Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQOE1udmxtMEozYUhxVWtrc3BlNXpYblV5TWZJeGhQS3BqRXVFWlpHQ3kzYllfYkh4c09qTWJTbWljSGFYRmZRN1Y4bTdTa1JPZ2JoZl84M3loeGh1LWRpX0FhYXdjdUt0cDRtb0g5SnhVamdYTWtjTnozRmxoVjZra2d0T3lUOEtJSFVGVG9Ta3B3eC1Pai1QRVpUMmIwdGp6ZmFhWDJvWGVubkhjNkdrcUJPVHpOSGpIVGhRUDdvM1VLcHhIOUJYcw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Africa (2026-12-14), selo sugerido relato
-Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa
-Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxONTc2dml0NDJ4YlRpVnFsU1J4ckVGQS1YU1h2RnRjR01rZWJ4UjlRZVQ1UmIteHd6UnVERGF4aC1wWkIzR1hGQjItenp4aHZvWTVET01kcXIway01YVl6RmFrMmY4SmoxVno5cnV5aDJ1d1g5TEpkRTRaZFU0ZGNGMzFQLUprNE0tZ1pPLVo2b0dMWlRZV01nUURuRVlyc0NlVUotVGZqdFFzdTJMZExKOEQ2WUxuejZrd0x4bXlZNmpxaUVsMWRrQnZsZ2xkdw?oc=5
+### IGN (2026-12-15), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
+Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQOE1udmxtMEozYUhxVWtrc3BlNXpYblV5TWZJeGhQS3BqRXVFWlpHQ3kzYllfYkh4c09qTWJTbWljSGFYRmZRN1Y4bTdTa1JPZ2JoZl84M3loeGh1LWRpX0FhYXdjdUt0cDRtb0g5SnhVamdYTWtjTnozRmxoVjZra2d0T3lUOEtJSFVGVG9Ta3B3eC1Pai1QRVpUMmIwdGp6ZmFhWDJvWGVubkhjNkdrcUJPVHpOSGpIVGhRUDdvM1VLcHhIOUJYcw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Africa (2026-12-14), selo sugerido relato
-Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
-Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxONnd5MjJXajJabHNObWQ4aE5IRjN6Wll2ME16OEtUcThteEZpUkxCaXdqQ0hNTkJlRk01YmZNMmFMWC13VHJHQ0NtMkoteWxMc2ZIZEllODl2aW4wNklkUEk4d1NxeXJSUlpHYjFMc2dQYjdNRm5KaFYwMDh4NGpVbmZmMlRYcEc1Znc?oc=5
+### IGN (2026-12-15), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
+Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQOE1udmxtMEozYUhxVWtrc3BlNXpYblV5TWZJeGhQS3BqRXVFWlpHQ3kzYllfYkh4c09qTWJTbWljSGFYRmZRN1Y4bTdTa1JPZ2JoZl84M3loeGh1LWRpX0FhYXdjdUt0cDRtb0g5SnhVamdYTWtjTnozRmxoVjZra2d0T3lUOEtJSFVGVG9Ta3B3eC1Pai1QRVpUMmIwdGp6ZmFhWDJvWGVubkhjNkdrcUJPVHpOSGpIVGhRUDdvM1VLcHhIOUJYcw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa | Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
+Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN | Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
 
 
 ## Assunto 3
 
-### Varnam Malaysia (2026-12-15), selo sugerido rumor
-Manchete: Veera Sets a Historic Milestone as the First Tamil-Language Trailer at The Game Awards 2026 - Varnam Malaysia
-Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejB5RlJoY3FrQU5jN01OYV9sV2tZa2N3aTNSMkV0X2VETzBQM253aFZSVS1ycGR2VnZ1cDV4UUVEMkNOaUZyWlhmNXlmZVpkLTZvUlRiZUNGQVVrc0w2SEtYb3lpQmVpMmpLdGZvaVRIU3hBQ1UzY0ZnOTRTY3M5Z2RPdC1LNWhkRkR6MExCZUF2VmQ0MU16LTBqYjYzRnIzMHBBWnJRMC1qdmlfMXdqMHFSdGNTMmxF?oc=5
+### gamespot.com (2026-12-14), selo sugerido relato
+Manchete: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
+Link: https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/
 
 (só a manchete: a matéria não abriu)
 
-### IGN India (2026-12-14), selo sugerido relato
-Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
-Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
+### gamespot.com (2026-12-14), selo sugerido relato
+Manchete: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
+Link: https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/
 
 (só a manchete: a matéria não abriu)
 
-### IGN India (2026-12-14), selo sugerido relato
-Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
-Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
+### gamespot.com (2026-12-14), selo sugerido relato
+Manchete: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
+Link: https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station | Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
+
+
+## Assunto 4
+
+### Eurogamer.net (2026-12-15), selo sugerido relato
+Manchete: Star Wars: Knights of The Old Republic Remake does not use AI, "only humans," says developer - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxOZzc2bjRNcFhWS3pyMV9DWHZFbVA5ZXNlcDZhRXBxY0lFYkxsT0FZejdRcnRiMndjNTVHUEgyalNxd21QTmN6UmRidXp5WWVWTllMbDZMeUFGUWdkQXF0dHVrLWhZeDB6ci1CeHJEZXZDWE9DSi1KdkZMMUZnODVGV29n?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Eurogamer.net (2026-12-15), selo sugerido relato
+Manchete: Star Wars: Knights of The Old Republic Remake does not use AI, "only humans," says developer - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxOZzc2bjRNcFhWS3pyMV9DWHZFbVA5ZXNlcDZhRXBxY0lFYkxsT0FZejdRcnRiMndjNTVHUEgyalNxd21QTmN6UmRidXp5WWVWTllMbDZMeUFGUWdkQXF0dHVrLWhZeDB6ci1CeHJEZXZDWE9DSi1KdkZMMUZnODVGV29n?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### GameSpot (2026-12-14), selo sugerido relato
+Manchete: KOTOR Remake Does Not Use GenAI, Dev Claims: "Only Humans" - GameSpot
+Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEhfbmVBX1lxcHZ1c1VkMTJlS2Z4T0pxMXQxc1pnYnJkMzFaQUNOb1VzaUM3N1BKZzhFUzc2SzgwMU0td2dnRDVjMXNxa3plMHVqM2hFN0ZiVEFKTExsODdRUzB5c3lhRzRjYV9sSkNHZUZGUTJTSGNqRHRRQU54bXlVejBBc1EzWFZBWnNwSHU3NGs?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Trailer for ‘Star Wars: Knights of the Old Republic Remake’ Revealed at 2026 Game Awards - Daps Magic | Trailer for ‘Star Wars: Knights of the Old Republic Remake’ Revealed at 2026 Game Awards - Daps Magic
+
+
+## Assunto 5
+
+### THE MAGIC RAIN (2026-12-15), selo sugerido rumor
+Manchete: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
+Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd1d4dFgwQ19vbGR4aEEwcUdxWnNXS3VYWmpMYm5IQ2hzU1ZON2NHTXRLRUVJU0UxTWdtZFBQejFfOVY0NUNtUWluX1Qyd0VPNjcxZmJ2OEs5SmpWanBYNHpiX00xQXN5dkh4cDBnTFhGWTROSFRlVWtzMmh5ZWFRWE01V0ZEcnI5Szc4di1QWVJNQTBJWmFtMm1DUQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### THE MAGIC RAIN (2026-12-15), selo sugerido rumor
+Manchete: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
+Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd1d4dFgwQ19vbGR4aEEwcUdxWnNXS3VYWmpMYm5IQ2hzU1ZON2NHTXRLRUVJU0UxTWdtZFBQejFfOVY0NUNtUWluX1Qyd0VPNjcxZmJ2OEs5SmpWanBYNHpiX00xQXN5dkh4cDBnTFhGWTROSFRlVWtzMmh5ZWFRWE01V0ZEcnI5Szc4di1QWVJNQTBJWmFtMm1DUQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### THE MAGIC RAIN (2026-12-15), selo sugerido rumor
+Manchete: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
+Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd1d4dFgwQ19vbGR4aEEwcUdxWnNXS3VYWmpMYm5IQ2hzU1ZON2NHTXRLRUVJU0UxTWdtZFBQejFfOVY0NUNtUWluX1Qyd0VPNjcxZmJ2OEs5SmpWanBYNHpiX00xQXN5dkh4cDBnTFhGWTROSFRlVWtzMmh5ZWFRWE01V0ZEcnI5Szc4di1QWVJNQTBJWmFtMm1DUQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India | Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
 
 
-## Assunto 4
+## Assunto 6
 
 ### eurogamer.net (2026-12-10), selo sugerido relato
 Manchete: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
@@ -350,7 +399,7 @@ Didn’t get much sleep last night - but welcome to show day for The Game
 Outras manchetes: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything | The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
 
 
-## Assunto 5
+## Assunto 7
 
 ### Eurogamer.net (2026-12-14), selo sugerido relato
 Manchete: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
@@ -373,30 +422,7 @@ Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOV3JIekNnVEZ5ZHphb3NxS
 Outras manchetes: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net | Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
 
 
-## Assunto 6
-
-### IGN Brasil (2026-12-14), selo sugerido relato
-Manchete: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkpIRWpidHduMERILUF0dUVqVUhpc0Y1cjFrbUZlZGxBRWpIaEk0ZFRMV2t0bkhxNWVjbFlBOVlBLXBVX1VvSmFCSS0xRjZ1UjhjeTllVTlZZEtzTG4yT1VLelJiUmpxZ3Y3WTVZWDROSmFKZkVGODJOZ3VUNzgwWmlWTDd5S1lRWWxLUER6Zi04b0ZzMGxaVUZkd05jX3UzbF9ZWWV1ODE4aWZ1ZzNvZF9KMXJ1Tk5CNjhJbTVKUzBraWZGeFVpYU0zX0Y5U05xTHNpX29RdlczNDRlYkV0anNBdnNZX0pYTDhV?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Brasil (2026-12-14), selo sugerido relato
-Manchete: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkpIRWpidHduMERILUF0dUVqVUhpc0Y1cjFrbUZlZGxBRWpIaEk0ZFRMV2t0bkhxNWVjbFlBOVlBLXBVX1VvSmFCSS0xRjZ1UjhjeTllVTlZZEtzTG4yT1VLelJiUmpxZ3Y3WTVZWDROSmFKZkVGODJOZ3VUNzgwWmlWTDd5S1lRWWxLUER6Zi04b0ZzMGxaVUZkd05jX3UzbF9ZWWV1ODE4aWZ1ZzNvZF9KMXJ1Tk5CNjhJbTVKUzBraWZGeFVpYU0zX0Y5U05xTHNpX29RdlczNDRlYkV0anNBdnNZX0pYTDhV?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Brasil (2026-12-14), selo sugerido relato
-Manchete: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkpIRWpidHduMERILUF0dUVqVUhpc0Y1cjFrbUZlZGxBRWpIaEk0ZFRMV2t0bkhxNWVjbFlBOVlBLXBVX1VvSmFCSS0xRjZ1UjhjeTllVTlZZEtzTG4yT1VLelJiUmpxZ3Y3WTVZWDROSmFKZkVGODJOZ3VUNzgwWmlWTDd5S1lRWWxLUER6Zi04b0ZzMGxaVUZkd05jX3UzbF9ZWWV1ODE4aWZ1ZzNvZF9KMXJ1Tk5CNjhJbTVKUzBraWZGeFVpYU0zX0Y5U05xTHNpX29RdlczNDRlYkV0anNBdnNZX0pYTDhV?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil | Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
-
-
-## Assunto 7
+## Assunto 8
 
 ### IGN Brasil (2026-12-14), selo sugerido relato
 Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
@@ -417,24 +443,3 @@ Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0N
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil | The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
-
-
-## Assunto 8
-
-### Polygon.com (2026-12-13), selo sugerido relato
-Manchete: CD Projekt Red reveals how The Witcher 4 landed Lady Gaga: 'A perfect marriage' - Polygon.com
-Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE02Qm9sVFh2bmtNcW05cV92eG40OWJxV295OG5QcWpoNGJPTHdiZXBwVzh3WkJDckNvaHI2UVFoSmw4dWxRMGd2RE4tSF9RMWRLU1pxQXYxekdhR3JUbmdwQXA2Tk42TUZERDY5NGtNbERDY1pLT0ZDTnFhNA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-13), selo sugerido relato
-Manchete: CD Projekt Red reveals how The Witcher 4 landed Lady Gaga: 'A perfect marriage' - Polygon.com
-Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE02Qm9sVFh2bmtNcW05cV92eG40OWJxV295OG5QcWpoNGJPTHdiZXBwVzh3WkJDckNvaHI2UVFoSmw4dWxRMGd2RE4tSF9RMWRLU1pxQXYxekdhR3JUbmdwQXA2Tk42TUZERDY5NGtNbERDY1pLT0ZDTnFhNA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-13), selo sugerido relato
-Manchete: CD Projekt Red reveals how The Witcher 4 landed Lady Gaga: 'A perfect marriage' - Polygon.com
-Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE02Qm9sVFh2bmtNcW05cV92eG40OWJxV295OG5QcWpoNGJPTHdiZXBwVzh3WkJDckNvaHI2UVFoSmw4dWxRMGd2RE4tSF9RMWRLU1pxQXYxekdhR3JUbmdwQXA2Tk42TUZERDY5NGtNbERDY1pLT0ZDTnFhNA?oc=5
-
-(só a manchete: a matéria não abriu)

@@ -661,6 +661,102 @@
       ],
       "notas_revisao": "RELATO: a matéria da IGN Brasil (14/12) não abriu; números (250 GB, 212 GB, 155 GB, 100 GB, RTX 2060, abril 2027) vieram de busca com TweakTown/KitGuru. O 212 GB do GTA 6 está só no TweakTown: confira antes de aprovar.",
       "chamada_seguir": "Amanhã: os prédios azuis que dá pra entrar"
+    },
+    {
+      "id": "radar_2026-12-15_pesca_reel",
+      "serie": "radar",
+      "status": "rascunho",
+      "data": "2026-12-15",
+      "horario": "19:00:00",
+      "formato": "reel",
+      "gerar_reel": true,
+      "plataformas": ["instagram", "facebook"],
+      "legenda_post": "O TRUQUE DA PESCA NO GTA 6!\nPeixe se debatendo? Para de puxar a linha.\nPuxa o analógico esquerdo contra o lado pra onde ele nada.\nQuando ele se acalmar, volta a puxar e repete até pegar.\nRelato de jogadores, sem confirmação da Rockstar.\nFonte: GGRecon, 27/11/2026\nManda pro parceiro que perde peixe. Você já pescou no GTA 6? Sim ou não?",
+      "hashtags": [],
+      "publi": false,
+      "voz_ia": true,
+      "produtos": [],
+      "cenas": [
+        {
+          "tipo": "gancho",
+          "narracao": "Peixe brigando na pesca do GTA 6? Tem um jeito certo.",
+          "estilo": "manchete",
+          "kicker": "GTA 6",
+          "titulo": "Pesca no GTA 6: *o truque*",
+          "texto": "Pescaria",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:lancha mar dia",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Quando o peixe começar a se debater, para de puxar a linha.",
+          "estilo": "cartao",
+          "titulo": "Peixe se debate? *Para*",
+          "texto": "Não puxa",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:praia vice city dia",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Aí, puxa o analógico esquerdo contra o lado pra onde ele nada.",
+          "estilo": "cartao",
+          "titulo": "Analógico *contra* o peixe",
+          "texto": "Stick esquerdo",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:porto pier entardecer",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Quando ele se acalmar, volta a puxar. É só repetir até pegar.",
+          "estilo": "cartao",
+          "titulo": "Acalmou? *Puxa de novo*",
+          "texto": "Repete",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:jason barco mar",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Segundo o GGRecon, isso vem de relatos de jogadores, e a Rockstar não confirmou.",
+          "estilo": "cartao",
+          "titulo": "Relato de *jogadores*",
+          "texto": "Sem confirmação",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:leonida keys água",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "cta",
+          "narracao": "Manda pro parceiro que vive perdendo peixe. Amanhã, os prédios azuis do mapa que dá pra entrar, segue pra não perder. Você já pescou no GTA 6?",
+          "estilo": "cartao",
+          "titulo": "Já *pescou* no GTA 6?",
+          "texto": "Sim ou não",
+          "selo": null,
+          "fundo_clipe": "busca:lucia rosto close pôr do sol",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        }
+      ],
+      "notas_revisao": "RELATO: GGRecon (27/11/2026), aberto nesta execução; dica de jogadores, sem fonte oficial. Confira no jogo. Cumpre a promessa de amanhã: prédios azuis (dica 1 do mesmo guia).",
+      "chamada_seguir": "Amanhã: os prédios azuis que dá pra entrar"
     }
   ]
 }
