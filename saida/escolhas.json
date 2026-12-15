@@ -3521,5 +3521,27 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-15T07:18"
+  },
+  "2026-12-15|radar_2026-12-15_pesca_reel": {
+    "data": "2026-12-15",
+    "horario": "19:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1042.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1042.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1108.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1108.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1042.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1042.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1572.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1572.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1036.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1036.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@580.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@580.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@720.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@580.4"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-15T20:13"
   }
 }

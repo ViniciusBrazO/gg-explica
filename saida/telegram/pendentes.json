@@ -1290,5 +1290,13 @@
     "situacao": "agendado",
     "message_id": 1209,
     "enviado": "2026-12-15T07:18:36.693493"
+  },
+  "013736d011": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-15_gg_explica.json",
+    "video": "radar_2026-12-15_pesca_reel",
+    "impressao": "da9ea58135bc",
+    "situacao": "agendado",
+    "message_id": 1223,
+    "enviado": "2026-12-15T20:13:33.670001"
   }
 }
