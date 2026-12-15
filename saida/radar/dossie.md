@@ -1,32 +1,32 @@
-# Dossiê do radar (14/12/2026)
+# Dossiê do radar (15/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
 
 ## Assunto 1
 
-### GamingBolt (2026-12-14), selo sugerido rumor
-Manchete: Grand Theft Auto 6: The Original Score is Out Now on Vinyl and CD - GamingBolt
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxPcUc4bHRIYXc2cG9VZVB2NDVnYUNEWjVRUDJDZzgzYVVlQ0FXWmVnbkxfSEpRekQ3cE4weTRiUmdYOVNaZjh5eUo0eWF4VHNRM3BveWlCMUpxT3J0Wm1FNEpmZkVTblpoMFZCaEF4c3Y2NUxpTEUzZ0tfR1NqVWRRc19LSVItZkUxOUlhVlBJcXc?oc=5
+### blog.playstation.com (2026-12-11), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI
+Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
 
-(só a manchete: a matéria não abriu)
-
-### THE MAGIC RAIN (2026-12-14), selo sugerido rumor
-Manchete: The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN
-Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxORUhGWGVKUk9zMjN2RGJCN0lTTjBJTVRXTXZVanhjVHBJYU12RTA1N1Q5Z19qaERGTTRwSm5IQWdxUzFVdUUzTUVfLTVhUUlPbzlhbHlVS1g1MmhJRlNGaXdWVUhGdDRpSXg2Sm4tc3F1T2dObWdMUHNkMmxGVVdCNzRmTGZNNWZjYjFiZ0c2ZW82UXJPR0c3SFJPb0t4Mk16dUE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### THE MAGIC RAIN (2026-12-14), selo sugerido rumor
-Manchete: The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN
-Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxORUhGWGVKUk9zMjN2RGJCN0lTTjBJTVRXTXZVanhjVHBJYU12RTA1N1Q5Z19qaERGTTRwSm5IQWdxUzFVdUUzTUVfLTVhUUlPbzlhbHlVS1g1MmhJRlNGaXdWVUhGdDRpSXg2Sm4tc3F1T2dObWdMUHNkMmxGVVdCNzRmTGZNNWZjYjFiZ0c2ZW82UXJPR0c3SFJPb0t4Mk16dUE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN | The ‘Grand Theft Auto VI’ Original Score Is Out Now On All Platforms - THE MAGIC RAIN
-
-
-## Assunto 2
+Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+SheikhSadi80 shared Lucia and Jason at a yacht party
+Photomode_Raro shared Jason and Lucia riding away on a motorcycle
+adambomb2mk shared Jason walking away from a plane
+KintsugiRonin shared Brian’s plane flying near a jet
+lilactric_ shares Lucia posed near a pink sportscar
+lets_gaming.vp shares Lucia and Jason riding alongside the sun
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
+Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+Phil Hornshaw PlayStation Blog Contributor
+Eric Zheng Head of Where Winds Meet Publishing
+Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
+O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
+Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+Tim Turi (he/him) Content Communications Manager, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -49,6 +49,7 @@ Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+Tim Turi (he/him) Content Communications Manager, Sony Interactive Entertainment
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -71,33 +72,12 @@ Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
-
-### blog.playstation.com (2026-12-11), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI
-Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
-
-Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-SheikhSadi80 shared Lucia and Jason at a yacht party
-Photomode_Raro shared Jason and Lucia riding away on a motorcycle
-adambomb2mk shared Jason walking away from a plane
-KintsugiRonin shared Brian’s plane flying near a jet
-lilactric_ shares Lucia posed near a pink sportscar
-lets_gaming.vp shares Lucia and Jason riding alongside the sun
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
-Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-Phil Hornshaw PlayStation Blog Contributor
-Eric Zheng Head of Where Winds Meet Publishing
-Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
-O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
-James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
-Adam Michel Senior Director, Game Services, Sony Interactive Entertainment
+Tim Turi (he/him) Content Communications Manager, Sony Interactive Entertainment
 
 Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Grand Theft Auto VI
 
 
-## Assunto 3
+## Assunto 2
 
 ### IGN Africa (2026-12-14), selo sugerido relato
 Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
@@ -120,76 +100,30 @@ Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxONnd5MjJXajJabHNObWQ4a
 Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa | Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
 
 
+## Assunto 3
+
+### Varnam Malaysia (2026-12-15), selo sugerido rumor
+Manchete: Veera Sets a Historic Milestone as the First Tamil-Language Trailer at The Game Awards 2026 - Varnam Malaysia
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejB5RlJoY3FrQU5jN01OYV9sV2tZa2N3aTNSMkV0X2VETzBQM253aFZSVS1ycGR2VnZ1cDV4UUVEMkNOaUZyWlhmNXlmZVpkLTZvUlRiZUNGQVVrc0w2SEtYb3lpQmVpMmpLdGZvaVRIU3hBQ1UzY0ZnOTRTY3M5Z2RPdC1LNWhkRkR6MExCZUF2VmQ0MU16LTBqYjYzRnIzMHBBWnJRMC1qdmlfMXdqMHFSdGNTMmxF?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN India (2026-12-14), selo sugerido relato
+Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN India (2026-12-14), selo sugerido relato
+Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India | Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
+
+
 ## Assunto 4
-
-### IMDb (2026-12-14), selo sugerido rumor
-Manchete: The Game Awards 2026: Every Winner - IMDb
-Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTHZlejdEOE1id2tqS1J2N3RiaWZrby1UWm44MDAteXZlNHdpZUVwRF9id2NadEdXZFE4eXhiSkVZNU1Edlk2RUJJM2lHMHZVVUQ5ZnByajVHRmUyRXlWRg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IMDb (2026-12-14), selo sugerido rumor
-Manchete: The Game Awards 2026: Every Winner - IMDb
-Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTHZlejdEOE1id2tqS1J2N3RiaWZrby1UWm44MDAteXZlNHdpZUVwRF9id2NadEdXZFE4eXhiSkVZNU1Edlk2RUJJM2lHMHZVVUQ5ZnByajVHRmUyRXlWRg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IMDb (2026-12-14), selo sugerido rumor
-Manchete: The Game Awards 2026: Every Winner - IMDb
-Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTHZlejdEOE1id2tqS1J2N3RiaWZrby1UWm44MDAteXZlNHdpZUVwRF9id2NadEdXZFE4eXhiSkVZNU1Edlk2RUJJM2lHMHZVVUQ5ZnByajVHRmUyRXlWRg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Game Awards 2026: Every Winner - IMDb | The Game Awards 2026: Every Winner - IMDb
-
-
-## Assunto 5
-
-### The Loadout (2026-12-14), selo sugerido rumor
-Manchete: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWNJcHI0dWYzWFhhYmlvS25FQmgycW5iQVRoNTVfbTgyWGlieTJzWVVWRV9PZjcyZ3k3b0MzUjdVTUFFeGJhRFVNUHVZdE4zeGFHSEthUmtsMVgwVEFRMmY0Uk5RdmlSOTVaSnJ4Mk4wVDFINWVrMWk0Z2d3cklKYTVJaEZiR1JyM21nc0RUNXU?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### The Loadout (2026-12-14), selo sugerido rumor
-Manchete: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWNJcHI0dWYzWFhhYmlvS25FQmgycW5iQVRoNTVfbTgyWGlieTJzWVVWRV9PZjcyZ3k3b0MzUjdVTUFFeGJhRFVNUHVZdE4zeGFHSEthUmtsMVgwVEFRMmY0Uk5RdmlSOTVaSnJ4Mk4wVDFINWVrMWk0Z2d3cklKYTVJaEZiR1JyM21nc0RUNXU?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### The Loadout (2026-12-14), selo sugerido rumor
-Manchete: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWNJcHI0dWYzWFhhYmlvS25FQmgycW5iQVRoNTVfbTgyWGlieTJzWVVWRV9PZjcyZ3k3b0MzUjdVTUFFeGJhRFVNUHVZdE4zeGFHSEthUmtsMVgwVEFRMmY0Uk5RdmlSOTVaSnJ4Mk4wVDFINWVrMWk0Z2d3cklKYTVJaEZiR1JyM21nc0RUNXU?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout | GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026 - The Loadout
-
-
-## Assunto 6
-
-### IMDb (2026-12-13), selo sugerido rumor
-Manchete: The Duskbloods: The Game Awards 2026 Trailer - IMDb
-Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BYTB3RUxoWUFIczM2emJrUmZ2Qkt2d0c2ZldUUDROQXFRMm1ROW0zczZ0Q1BwWnFkMmstN0RGWlNmcEtfNDVFR0duUi13Z2JQOHc?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IMDb (2026-12-13), selo sugerido rumor
-Manchete: The Duskbloods: The Game Awards 2026 Trailer - IMDb
-Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BYTB3RUxoWUFIczM2emJrUmZ2Qkt2d0c2ZldUUDROQXFRMm1ROW0zczZ0Q1BwWnFkMmstN0RGWlNmcEtfNDVFR0duUi13Z2JQOHc?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IMDb (2026-12-13), selo sugerido rumor
-Manchete: The Duskbloods: The Game Awards 2026 Trailer - IMDb
-Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BYTB3RUxoWUFIczM2emJrUmZ2Qkt2d0c2ZldUUDROQXFRMm1ROW0zczZ0Q1BwWnFkMmstN0RGWlNmcEtfNDVFR0duUi13Z2JQOHc?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Duskbloods: The Game Awards 2026 Trailer - IMDb | The Duskbloods: The Game Awards 2026 Trailer - IMDb
-
-
-## Assunto 7
 
 ### eurogamer.net (2026-12-10), selo sugerido relato
 Manchete: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
@@ -416,24 +350,91 @@ Didn’t get much sleep last night - but welcome to show day for The Game
 Outras manchetes: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything | The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
 
 
+## Assunto 5
+
+### Eurogamer.net (2026-12-14), selo sugerido relato
+Manchete: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOV3JIekNnVEZ5ZHphb3NxSkZfS1p1aXF6TU5jSllBQ0RrRGlVRnNSVG9VdDZ4bEtNN0dCX1Q5Tk1lZUx0VmtlbWVLWldXdkNfaXo1RFdIeExseU9kVUs0OF9BUnE5cWNFeW4yM2pUZk1qdTRlZ0FtUlBCYUVpV0ZJdGVrdGJ6ejl2eVpYdXNHRTVJdEstRTJfOTU1ZnNvdw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Eurogamer.net (2026-12-14), selo sugerido relato
+Manchete: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOV3JIekNnVEZ5ZHphb3NxSkZfS1p1aXF6TU5jSllBQ0RrRGlVRnNSVG9VdDZ4bEtNN0dCX1Q5Tk1lZUx0VmtlbWVLWldXdkNfaXo1RFdIeExseU9kVUs0OF9BUnE5cWNFeW4yM2pUZk1qdTRlZ0FtUlBCYUVpV0ZJdGVrdGJ6ejl2eVpYdXNHRTVJdEstRTJfOTU1ZnNvdw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Eurogamer.net (2026-12-14), selo sugerido relato
+Manchete: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOV3JIekNnVEZ5ZHphb3NxSkZfS1p1aXF6TU5jSllBQ0RrRGlVRnNSVG9VdDZ4bEtNN0dCX1Q5Tk1lZUx0VmtlbWVLWldXdkNfaXo1RFdIeExseU9kVUs0OF9BUnE5cWNFeW4yM2pUZk1qdTRlZ0FtUlBCYUVpV0ZJdGVrdGJ6ejl2eVpYdXNHRTVJdEstRTJfOTU1ZnNvdw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net | Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
+
+
+## Assunto 6
+
+### IGN Brasil (2026-12-14), selo sugerido relato
+Manchete: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkpIRWpidHduMERILUF0dUVqVUhpc0Y1cjFrbUZlZGxBRWpIaEk0ZFRMV2t0bkhxNWVjbFlBOVlBLXBVX1VvSmFCSS0xRjZ1UjhjeTllVTlZZEtzTG4yT1VLelJiUmpxZ3Y3WTVZWDROSmFKZkVGODJOZ3VUNzgwWmlWTDd5S1lRWWxLUER6Zi04b0ZzMGxaVUZkd05jX3UzbF9ZWWV1ODE4aWZ1ZzNvZF9KMXJ1Tk5CNjhJbTVKUzBraWZGeFVpYU0zX0Y5U05xTHNpX29RdlczNDRlYkV0anNBdnNZX0pYTDhV?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Brasil (2026-12-14), selo sugerido relato
+Manchete: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkpIRWpidHduMERILUF0dUVqVUhpc0Y1cjFrbUZlZGxBRWpIaEk0ZFRMV2t0bkhxNWVjbFlBOVlBLXBVX1VvSmFCSS0xRjZ1UjhjeTllVTlZZEtzTG4yT1VLelJiUmpxZ3Y3WTVZWDROSmFKZkVGODJOZ3VUNzgwWmlWTDd5S1lRWWxLUER6Zi04b0ZzMGxaVUZkd05jX3UzbF9ZWWV1ODE4aWZ1ZzNvZF9KMXJ1Tk5CNjhJbTVKUzBraWZGeFVpYU0zX0Y5U05xTHNpX29RdlczNDRlYkV0anNBdnNZX0pYTDhV?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Brasil (2026-12-14), selo sugerido relato
+Manchete: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkpIRWpidHduMERILUF0dUVqVUhpc0Y1cjFrbUZlZGxBRWpIaEk0ZFRMV2t0bkhxNWVjbFlBOVlBLXBVX1VvSmFCSS0xRjZ1UjhjeTllVTlZZEtzTG4yT1VLelJiUmpxZ3Y3WTVZWDROSmFKZkVGODJOZ3VUNzgwWmlWTDd5S1lRWWxLUER6Zi04b0ZzMGxaVUZkd05jX3UzbF9ZWWV1ODE4aWZ1ZzNvZF9KMXJ1Tk5CNjhJbTVKUzBraWZGeFVpYU0zX0Y5U05xTHNpX29RdlczNDRlYkV0anNBdnNZX0pYTDhV?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil | Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6 - IGN Brasil
+
+
+## Assunto 7
+
+### IGN Brasil (2026-12-14), selo sugerido relato
+Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0NlAxMDZxcWNESmdmemg5M3dvaTc3TVA5WjFJYkhwOXRaU2h6ZXdVQWJSTFFnUllPUDMzbWhHRWpoSjk2N1RybjZGU0NMbmZObWxIbUt5WXVDV0hrVy0zQ24wZ3k3WUcwd0t4REdud3RCdF9uZElhV2JBSzhQRnhpejFwVld5cGNkRjFGdUd5SGtnanRwUERURVRYanh1c25UQUN4N1I4MjhjLWd3b0R2RndocXJJcWQ4OQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Brasil (2026-12-14), selo sugerido relato
+Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0NlAxMDZxcWNESmdmemg5M3dvaTc3TVA5WjFJYkhwOXRaU2h6ZXdVQWJSTFFnUllPUDMzbWhHRWpoSjk2N1RybjZGU0NMbmZObWxIbUt5WXVDV0hrVy0zQ24wZ3k3WUcwd0t4REdud3RCdF9uZElhV2JBSzhQRnhpejFwVld5cGNkRjFGdUd5SGtnanRwUERURVRYanh1c25UQUN4N1I4MjhjLWd3b0R2RndocXJJcWQ4OQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Brasil (2026-12-14), selo sugerido relato
+Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0NlAxMDZxcWNESmdmemg5M3dvaTc3TVA5WjFJYkhwOXRaU2h6ZXdVQWJSTFFnUllPUDMzbWhHRWpoSjk2N1RybjZGU0NMbmZObWxIbUt5WXVDV0hrVy0zQ24wZ3k3WUcwd0t4REdud3RCdF9uZElhV2JBSzhQRnhpejFwVld5cGNkRjFGdUd5SGtnanRwUERURVRYanh1c25UQUN4N1I4MjhjLWd3b0R2RndocXJJcWQ4OQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil | The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
+
+
 ## Assunto 8
 
-### IGN India (2026-12-14), selo sugerido relato
-Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
-Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
+### Polygon.com (2026-12-13), selo sugerido relato
+Manchete: CD Projekt Red reveals how The Witcher 4 landed Lady Gaga: 'A perfect marriage' - Polygon.com
+Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE02Qm9sVFh2bmtNcW05cV92eG40OWJxV295OG5QcWpoNGJPTHdiZXBwVzh3WkJDckNvaHI2UVFoSmw4dWxRMGd2RE4tSF9RMWRLU1pxQXYxekdhR3JUbmdwQXA2Tk42TUZERDY5NGtNbERDY1pLT0ZDTnFhNA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN India (2026-12-14), selo sugerido relato
-Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
-Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
+### Polygon.com (2026-12-13), selo sugerido relato
+Manchete: CD Projekt Red reveals how The Witcher 4 landed Lady Gaga: 'A perfect marriage' - Polygon.com
+Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE02Qm9sVFh2bmtNcW05cV92eG40OWJxV295OG5QcWpoNGJPTHdiZXBwVzh3WkJDckNvaHI2UVFoSmw4dWxRMGd2RE4tSF9RMWRLU1pxQXYxekdhR3JUbmdwQXA2Tk42TUZERDY5NGtNbERDY1pLT0ZDTnFhNA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN India (2026-12-14), selo sugerido relato
-Manchete: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
-Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5
+### Polygon.com (2026-12-13), selo sugerido relato
+Manchete: CD Projekt Red reveals how The Witcher 4 landed Lady Gaga: 'A perfect marriage' - Polygon.com
+Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE02Qm9sVFh2bmtNcW05cV92eG40OWJxV295OG5QcWpoNGJPTHdiZXBwVzh3WkJDckNvaHI2UVFoSmw4dWxRMGd2RE4tSF9RMWRLU1pxQXYxekdhR3JUbmdwQXA2Tk42TUZERDY5NGtNbERDY1pLT0ZDTnFhNA?oc=5
 
 (só a manchete: a matéria não abriu)
-
-Outras manchetes: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India | Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
