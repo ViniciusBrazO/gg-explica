@@ -1,4 +1,4 @@
-# Dossiê do radar (15/12/2026)
+# Dossiê do radar (16/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
@@ -105,25 +105,25 @@ Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The G
 
 ## Assunto 3
 
-### gamespot.com (2026-12-14), selo sugerido relato
-Manchete: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
-Link: https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/
+### IGN Brasil (2026-12-15), selo sugerido relato
+Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### gamespot.com (2026-12-14), selo sugerido relato
-Manchete: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
-Link: https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/
+### IGN Brasil (2026-12-15), selo sugerido relato
+Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### gamespot.com (2026-12-14), selo sugerido relato
-Manchete: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
-Link: https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/
+### IGN Brasil (2026-12-15), selo sugerido relato
+Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station | Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station
+Outras manchetes: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil | Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
 
 
 ## Assunto 4
@@ -169,7 +169,7 @@ Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India | Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India
+Outras manchetes: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN | Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
 
 
 ## Assunto 6
@@ -401,29 +401,6 @@ Outras manchetes: The Game Awards 2026 live report - all the big game reveals wh
 
 ## Assunto 7
 
-### Eurogamer.net (2026-12-14), selo sugerido relato
-Manchete: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOV3JIekNnVEZ5ZHphb3NxSkZfS1p1aXF6TU5jSllBQ0RrRGlVRnNSVG9VdDZ4bEtNN0dCX1Q5Tk1lZUx0VmtlbWVLWldXdkNfaXo1RFdIeExseU9kVUs0OF9BUnE5cWNFeW4yM2pUZk1qdTRlZ0FtUlBCYUVpV0ZJdGVrdGJ6ejl2eVpYdXNHRTVJdEstRTJfOTU1ZnNvdw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Eurogamer.net (2026-12-14), selo sugerido relato
-Manchete: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOV3JIekNnVEZ5ZHphb3NxSkZfS1p1aXF6TU5jSllBQ0RrRGlVRnNSVG9VdDZ4bEtNN0dCX1Q5Tk1lZUx0VmtlbWVLWldXdkNfaXo1RFdIeExseU9kVUs0OF9BUnE5cWNFeW4yM2pUZk1qdTRlZ0FtUlBCYUVpV0ZJdGVrdGJ6ejl2eVpYdXNHRTVJdEstRTJfOTU1ZnNvdw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Eurogamer.net (2026-12-14), selo sugerido relato
-Manchete: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOV3JIekNnVEZ5ZHphb3NxSkZfS1p1aXF6TU5jSllBQ0RrRGlVRnNSVG9VdDZ4bEtNN0dCX1Q5Tk1lZUx0VmtlbWVLWldXdkNfaXo1RFdIeExseU9kVUs0OF9BUnE5cWNFeW4yM2pUZk1qdTRlZ0FtUlBCYUVpV0ZJdGVrdGJ6ejl2eVpYdXNHRTVJdEstRTJfOTU1ZnNvdw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net | Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says - Eurogamer.net
-
-
-## Assunto 8
-
 ### IGN Brasil (2026-12-14), selo sugerido relato
 Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
 Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0NlAxMDZxcWNESmdmemg5M3dvaTc3TVA5WjFJYkhwOXRaU2h6ZXdVQWJSTFFnUllPUDMzbWhHRWpoSjk2N1RybjZGU0NMbmZObWxIbUt5WXVDV0hrVy0zQ24wZ3k3WUcwd0t4REdud3RCdF9uZElhV2JBSzhQRnhpejFwVld5cGNkRjFGdUd5SGtnanRwUERURVRYanh1c25UQUN4N1I4MjhjLWd3b0R2RndocXJJcWQ4OQ?oc=5
@@ -443,3 +420,26 @@ Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0N
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil | The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
+
+
+## Assunto 8
+
+### IGN Polska (2026-12-15), selo sugerido relato
+Manchete: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0JFT1ByeGloWTdOU2xCckRfQWFtck9RdXQyUXdLd05LQndZUWM1dFowYVl6bHpMODY3Q2todnRtaVhnZVEyZTFSdEFiWWtDZUJxYkFFZy1RZk1zaWdvZnhVajJ0S19zdFdtcjBWS2FKbG5keFhKSEZVZUxuMnZpY3RvNlo2MVRQT0xXaURBbW40NjZud0tVeWc1U0FHOVpBZlJGZk0xalYyeFBXZkhoUw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Polska (2026-12-15), selo sugerido relato
+Manchete: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0JFT1ByeGloWTdOU2xCckRfQWFtck9RdXQyUXdLd05LQndZUWM1dFowYVl6bHpMODY3Q2todnRtaVhnZVEyZTFSdEFiWWtDZUJxYkFFZy1RZk1zaWdvZnhVajJ0S19zdFdtcjBWS2FKbG5keFhKSEZVZUxuMnZpY3RvNlo2MVRQT0xXaURBbW40NjZud0tVeWc1U0FHOVpBZlJGZk0xalYyeFBXZkhoUw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Polska (2026-12-15), selo sugerido relato
+Manchete: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0JFT1ByeGloWTdOU2xCckRfQWFtck9RdXQyUXdLd05LQndZUWM1dFowYVl6bHpMODY3Q2todnRtaVhnZVEyZTFSdEFiWWtDZUJxYkFFZy1RZk1zaWdvZnhVajJ0S19zdFdtcjBWS2FKbG5keFhKSEZVZUxuMnZpY3RvNlo2MVRQT0xXaURBbW40NjZud0tVeWc1U0FHOVpBZlJGZk0xalYyeFBXZkhoUw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
