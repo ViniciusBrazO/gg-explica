@@ -82,6 +82,29 @@ Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Gr
 
 ## Assunto 2
 
+### Game Developer (2026-12-16), selo sugerido rumor
+Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Game Developer (2026-12-16), selo sugerido rumor
+Manchete: Report: The Game Awards wanted cash to show leaked KOTOR trailer - Game Developer
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Eurogamer.net (2026-12-16), selo sugerido relato
+Manchete: The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxQeS1QNy16UGhuZHFJc0xQZkxhNGtfbmZvZnVoa2NZTFJqWGxyNVhuUS1ZTUFSQjR3bTRhWWszUmdDU2lfVHFXdnloaS15MXFGdXMxcUdQWnRCWWpLSnJ0RVh2OVFlU2lTRENtRWJDTHpvZkdObjlrNmZWXzAtZlpsSW1YQk9ZWFAyb2w0a2x3UkE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early - Eurogamer.net | The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early - Eurogamer.net
+
+
+## Assunto 3
+
 ### IGN (2026-12-15), selo sugerido relato
 Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
 Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQOE1udmxtMEozYUhxVWtrc3BlNXpYblV5TWZJeGhQS3BqRXVFWlpHQ3kzYllfYkh4c09qTWJTbWljSGFYRmZRN1Y4bTdTa1JPZ2JoZl84M3loeGh1LWRpX0FhYXdjdUt0cDRtb0g5SnhVamdYTWtjTnozRmxoVjZra2d0T3lUOEtJSFVGVG9Ta3B3eC1Pai1QRVpUMmIwdGp6ZmFhWDJvWGVubkhjNkdrcUJPVHpOSGpIVGhRUDdvM1VLcHhIOUJYcw?oc=5
@@ -103,7 +126,7 @@ Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQO
 Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN | Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
 
 
-## Assunto 3
+## Assunto 4
 
 ### IGN Brasil (2026-12-15), selo sugerido relato
 Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
@@ -126,30 +149,30 @@ Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc
 Outras manchetes: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil | Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
 
 
-## Assunto 4
-
-### Eurogamer.net (2026-12-15), selo sugerido relato
-Manchete: Star Wars: Knights of The Old Republic Remake does not use AI, "only humans," says developer - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxOZzc2bjRNcFhWS3pyMV9DWHZFbVA5ZXNlcDZhRXBxY0lFYkxsT0FZejdRcnRiMndjNTVHUEgyalNxd21QTmN6UmRidXp5WWVWTllMbDZMeUFGUWdkQXF0dHVrLWhZeDB6ci1CeHJEZXZDWE9DSi1KdkZMMUZnODVGV29n?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Eurogamer.net (2026-12-15), selo sugerido relato
-Manchete: Star Wars: Knights of The Old Republic Remake does not use AI, "only humans," says developer - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxOZzc2bjRNcFhWS3pyMV9DWHZFbVA5ZXNlcDZhRXBxY0lFYkxsT0FZejdRcnRiMndjNTVHUEgyalNxd21QTmN6UmRidXp5WWVWTllMbDZMeUFGUWdkQXF0dHVrLWhZeDB6ci1CeHJEZXZDWE9DSi1KdkZMMUZnODVGV29n?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### GameSpot (2026-12-14), selo sugerido relato
-Manchete: KOTOR Remake Does Not Use GenAI, Dev Claims: "Only Humans" - GameSpot
-Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEhfbmVBX1lxcHZ1c1VkMTJlS2Z4T0pxMXQxc1pnYnJkMzFaQUNOb1VzaUM3N1BKZzhFUzc2SzgwMU0td2dnRDVjMXNxa3plMHVqM2hFN0ZiVEFKTExsODdRUzB5c3lhRzRjYV9sSkNHZUZGUTJTSGNqRHRRQU54bXlVejBBc1EzWFZBWnNwSHU3NGs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Trailer for ‘Star Wars: Knights of the Old Republic Remake’ Revealed at 2026 Game Awards - Daps Magic | Trailer for ‘Star Wars: Knights of the Old Republic Remake’ Revealed at 2026 Game Awards - Daps Magic
-
-
 ## Assunto 5
+
+### Howl.Link (2026-12-16), selo sugerido rumor
+Manchete: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
+Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE56Zm52SmJ0SUoybDFPUnhqaXFuRzFyMUNZTWhFNW15R3VYQTdVRXV2emhsSE5jTHBlOGw0?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Howl.Link (2026-12-16), selo sugerido rumor
+Manchete: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
+Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE56Zm52SmJ0SUoybDFPUnhqaXFuRzFyMUNZTWhFNW15R3VYQTdVRXV2emhsSE5jTHBlOGw0?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Howl.Link (2026-12-16), selo sugerido rumor
+Manchete: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
+Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE56Zm52SmJ0SUoybDFPUnhqaXFuRzFyMUNZTWhFNW15R3VYQTdVRXV2emhsSE5jTHBlOGw0?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link | Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
+
+
+## Assunto 6
 
 ### THE MAGIC RAIN (2026-12-15), selo sugerido rumor
 Manchete: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
@@ -172,7 +195,30 @@ Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd
 Outras manchetes: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN | Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
 
 
-## Assunto 6
+## Assunto 7
+
+### games.gg (2026-12-16), selo sugerido rumor
+Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### games.gg (2026-12-16), selo sugerido rumor
+Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### games.gg (2026-12-16), selo sugerido rumor
+Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6 Officially Bags 8 Nominations at the New York Game Awards 2027 - FandomWire | GTA 6 Officially Bags 8 Nominations at the New York Game Awards 2027 - FandomWire
+
+
+## Assunto 8
 
 ### eurogamer.net (2026-12-10), selo sugerido relato
 Manchete: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
@@ -397,49 +443,3 @@ What else has Geoff been saying, I wonder?
 Didn’t get much sleep last night - but welcome to show day for The Game 
 
 Outras manchetes: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything | The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
-
-
-## Assunto 7
-
-### IGN Brasil (2026-12-14), selo sugerido relato
-Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0NlAxMDZxcWNESmdmemg5M3dvaTc3TVA5WjFJYkhwOXRaU2h6ZXdVQWJSTFFnUllPUDMzbWhHRWpoSjk2N1RybjZGU0NMbmZObWxIbUt5WXVDV0hrVy0zQ24wZ3k3WUcwd0t4REdud3RCdF9uZElhV2JBSzhQRnhpejFwVld5cGNkRjFGdUd5SGtnanRwUERURVRYanh1c25UQUN4N1I4MjhjLWd3b0R2RndocXJJcWQ4OQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Brasil (2026-12-14), selo sugerido relato
-Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0NlAxMDZxcWNESmdmemg5M3dvaTc3TVA5WjFJYkhwOXRaU2h6ZXdVQWJSTFFnUllPUDMzbWhHRWpoSjk2N1RybjZGU0NMbmZObWxIbUt5WXVDV0hrVy0zQ24wZ3k3WUcwd0t4REdud3RCdF9uZElhV2JBSzhQRnhpejFwVld5cGNkRjFGdUd5SGtnanRwUERURVRYanh1c25UQUN4N1I4MjhjLWd3b0R2RndocXJJcWQ4OQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Brasil (2026-12-14), selo sugerido relato
-Manchete: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGd6SVdRcjV3Z0Z1ZTd0NlAxMDZxcWNESmdmemg5M3dvaTc3TVA5WjFJYkhwOXRaU2h6ZXdVQWJSTFFnUllPUDMzbWhHRWpoSjk2N1RybjZGU0NMbmZObWxIbUt5WXVDV0hrVy0zQ24wZ3k3WUcwd0t4REdud3RCdF9uZElhV2JBSzhQRnhpejFwVld5cGNkRjFGdUd5SGtnanRwUERURVRYanh1c25UQUN4N1I4MjhjLWd3b0R2RndocXJJcWQ4OQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil | The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer - IGN Brasil
-
-
-## Assunto 8
-
-### IGN Polska (2026-12-15), selo sugerido relato
-Manchete: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0JFT1ByeGloWTdOU2xCckRfQWFtck9RdXQyUXdLd05LQndZUWM1dFowYVl6bHpMODY3Q2todnRtaVhnZVEyZTFSdEFiWWtDZUJxYkFFZy1RZk1zaWdvZnhVajJ0S19zdFdtcjBWS2FKbG5keFhKSEZVZUxuMnZpY3RvNlo2MVRQT0xXaURBbW40NjZud0tVeWc1U0FHOVpBZlJGZk0xalYyeFBXZkhoUw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Polska (2026-12-15), selo sugerido relato
-Manchete: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0JFT1ByeGloWTdOU2xCckRfQWFtck9RdXQyUXdLd05LQndZUWM1dFowYVl6bHpMODY3Q2todnRtaVhnZVEyZTFSdEFiWWtDZUJxYkFFZy1RZk1zaWdvZnhVajJ0S19zdFdtcjBWS2FKbG5keFhKSEZVZUxuMnZpY3RvNlo2MVRQT0xXaURBbW40NjZud0tVeWc1U0FHOVpBZlJGZk0xalYyeFBXZkhoUw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Polska (2026-12-15), selo sugerido relato
-Manchete: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0JFT1ByeGloWTdOU2xCckRfQWFtck9RdXQyUXdLd05LQndZUWM1dFowYVl6bHpMODY3Q2todnRtaVhnZVEyZTFSdEFiWWtDZUJxYkFFZy1RZk1zaWdvZnhVajJ0S19zdFdtcjBWS2FKbG5keFhKSEZVZUxuMnZpY3RvNlo2MVRQT0xXaURBbW40NjZud0tVeWc1U0FHOVpBZlJGZk0xalYyeFBXZkhoUw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Tainted Grail: A King Foretold – Official Reveal Trailer - IGN Polska
