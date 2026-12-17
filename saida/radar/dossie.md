@@ -24,9 +24,9 @@ Phil Hornshaw PlayStation Blog Contributor
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Matt Beckett Product Marketing Manager, Secret Mode
+John Vega Head of Independent Partner Relations, SIE
 Liz O’Dell Marketing & Community Manager, FarSight Studios
-Julia Galus Marketing Specialist, Silver Lining Interactive
-James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -47,9 +47,9 @@ Phil Hornshaw PlayStation Blog Contributor
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Matt Beckett Product Marketing Manager, Secret Mode
+John Vega Head of Independent Partner Relations, SIE
 Liz O’Dell Marketing & Community Manager, FarSight Studios
-Julia Galus Marketing Specialist, Silver Lining Interactive
-James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -70,9 +70,9 @@ Phil Hornshaw PlayStation Blog Contributor
 Eric Zheng Head of Where Winds Meet Publishing
 Katherine Baskin Social Media and Community Manager, Arrowhead Game Studios
 O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainment
+Matt Beckett Product Marketing Manager, Secret Mode
+John Vega Head of Independent Partner Relations, SIE
 Liz O’Dell Marketing & Community Manager, FarSight Studios
-Julia Galus Marketing Specialist, Silver Lining Interactive
-James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
 
 Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Grand Theft Auto VI
 
@@ -85,8 +85,68 @@ Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2E5Nk4zRmpBZGVNTWRKY
 
 (só a manchete: a matéria não abriu)
 
+### Rockstar Games (2026-12-16), selo sugerido confirmado
+Manchete: Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2E5Nk4zRmpBZGVNTWRKYlYwVWtUZVV6eHZPWkhTYnpJMC1zSkIwNUlNRnhfWC1JdVE2UjFNaC13M0lLUEFmc082eFFEZDNmRHV6eHhhcXB0UnhWY3NnLVBPTGR4WWFyME01SElrTGZLcWJ1ZEpERDNqQjJzLUo1T0lSZ19HZl9hWHJOX1RrS1VYMmw3VUtueDN6ck1DeUx4VFZPNmxyS3FiWGJoQzhHRVVVY1FpVHc?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Rockstar Games (2026-12-16), selo sugerido confirmado
+Manchete: Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2E5Nk4zRmpBZGVNTWRKYlYwVWtUZVV6eHZPWkhTYnpJMC1zSkIwNUlNRnhfWC1JdVE2UjFNaC13M0lLUEFmc082eFFEZDNmRHV6eHhhcXB0UnhWY3NnLVBPTGR4WWFyME01SElrTGZLcWJ1ZEpERDNqQjJzLUo1T0lSZ19HZl9hWHJOX1RrS1VYMmw3VUtueDN6ck1DeUx4VFZPNmxyS3FiWGJoQzhHRVVVY1FpVHc?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games | Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games
+
 
 ## Assunto 3
+
+### www.levelup.com (2026-12-17), selo sugerido rumor
+Manchete: Star Wars: Knights of the Old Republic Remake Almost Cut From The Game Awards 2026 Due to a Leak - www.levelup.com
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPTnJfX1M4d0pnRi1EVWpxVllYbl81b3R3MVk3ZUJjcklmVzBWek41c2tFSWtJZ3FoZUdTTUs1N3NTVTlmUmVfQmh2NXNxbEFRZDduWTVJT25YLXBRbDVGRnA2STBDNDdUVEJxWTg1MWNXc2J3UDRwUGt1cUtxNGgzUFFSU3k2dE9lSWhLQlJFVkZXU1FHR1c4VGRBVUExbGZnS1JlZXhlWlZBZUN1MjVib1BlbUtOd0dyeGEzOGU1ZHI0d001YnZV?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### www.levelup.com (2026-12-17), selo sugerido rumor
+Manchete: Star Wars: Knights of the Old Republic Remake Almost Cut From The Game Awards 2026 Due to a Leak - www.levelup.com
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPTnJfX1M4d0pnRi1EVWpxVllYbl81b3R3MVk3ZUJjcklmVzBWek41c2tFSWtJZ3FoZUdTTUs1N3NTVTlmUmVfQmh2NXNxbEFRZDduWTVJT25YLXBRbDVGRnA2STBDNDdUVEJxWTg1MWNXc2J3UDRwUGt1cUtxNGgzUFFSU3k2dE9lSWhLQlJFVkZXU1FHR1c4VGRBVUExbGZnS1JlZXhlWlZBZUN1MjVib1BlbUtOd0dyeGEzOGU1ZHI0d001YnZV?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### www.levelup.com (2026-12-17), selo sugerido rumor
+Manchete: Star Wars: Knights of the Old Republic Remake Almost Cut From The Game Awards 2026 Due to a Leak - www.levelup.com
+Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPTnJfX1M4d0pnRi1EVWpxVllYbl81b3R3MVk3ZUJjcklmVzBWek41c2tFSWtJZ3FoZUdTTUs1N3NTVTlmUmVfQmh2NXNxbEFRZDduWTVJT25YLXBRbDVGRnA2STBDNDdUVEJxWTg1MWNXc2J3UDRwUGt1cUtxNGgzUFFSU3k2dE9lSWhLQlJFVkZXU1FHR1c4VGRBVUExbGZnS1JlZXhlWlZBZUN1MjVib1BlbUtOd0dyeGEzOGU1ZHI0d001YnZV?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Star Wars: Knights of the Old Republic Remake Almost Cut From The Game Awards 2026 Due to a Leak - LevelUp | Star Wars: Knights of the Old Republic Remake Trailer Was Almost Pulled from TGA Due to Leak – Rumor - GamingBolt
+
+
+## Assunto 4
+
+### KarloBag.eu (2026-12-17), selo sugerido rumor
+Manchete: GTA 6: eight New York Game Awards 2027 nominations - KarloBag.eu
+Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1Naby1sWXNQaDN6ZUJLRS1vcHpvVlN4LTlfeTBDcTI3SGx5WjNNbEZ1cHJ6Y0V3XzAtRkh5ekh2dTVvRjlwVkZTTkVkNFVieGRFMDB4VE1UeFFDd0pHU2V2Tl8zSUlGY283OWdFQUJsanpsckcwNzNDb0drQm5SRVJDXzd0V1lzTWdXaXNGalZGYTRad2w2Z3pHQ1YyQ19ZZEpidWN2SF9tSEpfU044N18xN1VYbkRyeVZzd2Zn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### KarloBag.eu (2026-12-17), selo sugerido rumor
+Manchete: GTA 6: eight New York Game Awards 2027 nominations - KarloBag.eu
+Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1Naby1sWXNQaDN6ZUJLRS1vcHpvVlN4LTlfeTBDcTI3SGx5WjNNbEZ1cHJ6Y0V3XzAtRkh5ekh2dTVvRjlwVkZTTkVkNFVieGRFMDB4VE1UeFFDd0pHU2V2Tl8zSUlGY283OWdFQUJsanpsckcwNzNDb0drQm5SRVJDXzd0V1lzTWdXaXNGalZGYTRad2w2Z3pHQ1YyQ19ZZEpidWN2SF9tSEpfU044N18xN1VYbkRyeVZzd2Zn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### KarloBag.eu (2026-12-17), selo sugerido rumor
+Manchete: GTA 6: eight New York Game Awards 2027 nominations - KarloBag.eu
+Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1Naby1sWXNQaDN6ZUJLRS1vcHpvVlN4LTlfeTBDcTI3SGx5WjNNbEZ1cHJ6Y0V3XzAtRkh5ekh2dTVvRjlwVkZTTkVkNFVieGRFMDB4VE1UeFFDd0pHU2V2Tl8zSUlGY283OWdFQUJsanpsckcwNzNDb0drQm5SRVJDXzd0V1lzTWdXaXNGalZGYTRad2w2Z3pHQ1YyQ19ZZEpidWN2SF9tSEpfU044N18xN1VYbkRyeVZzd2Zn?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6: eight New York Game Awards 2027 nominations - KarloBag.eu | GTA 6: eight New York Game Awards 2027 nominations - KarloBag.eu
+
+
+## Assunto 5
 
 ### Howl.Link (2026-12-16), selo sugerido rumor
 Manchete: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
@@ -109,30 +169,7 @@ Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE56Zm52SmJ0SUoybDFPUnhqa
 Outras manchetes: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link | Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
 
 
-## Assunto 4
-
-### Game Developer (2026-12-16), selo sugerido rumor
-Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Game Developer (2026-12-16), selo sugerido rumor
-Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Game Developer (2026-12-16), selo sugerido rumor
-Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer | Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
-
-
-## Assunto 5
+## Assunto 6
 
 ### IGN Brasil (2026-12-15), selo sugerido relato
 Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
@@ -155,70 +192,47 @@ Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc
 Outras manchetes: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil | Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
 
 
-## Assunto 6
-
-### PC Gamer (2026-12-16), selo sugerido rumor
-Manchete: PC Gamer's Game of the Year Awards 2026 - PC Gamer
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5TdDNWeU9YdDNCTWFyN2xxN1hYR3ZmbUw4OFN1RmZ5MnNkR0lSZEFsWEJ2MGRRR0JObjFZVlNEOTJ5VDRLMUpfMHREWG5OdVBUMDM3aXFfbUtPdFlCSm1WRTdqbVZrellUN0VxQmEtdnRwTEtfVGhLSg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### PC Gamer (2026-12-16), selo sugerido rumor
-Manchete: PC Gamer's Game of the Year Awards 2026 - PC Gamer
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5TdDNWeU9YdDNCTWFyN2xxN1hYR3ZmbUw4OFN1RmZ5MnNkR0lSZEFsWEJ2MGRRR0JObjFZVlNEOTJ5VDRLMUpfMHREWG5OdVBUMDM3aXFfbUtPdFlCSm1WRTdqbVZrellUN0VxQmEtdnRwTEtfVGhLSg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### PC Gamer (2026-12-16), selo sugerido rumor
-Manchete: PC Gamer's Game of the Year Awards 2026 - PC Gamer
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5TdDNWeU9YdDNCTWFyN2xxN1hYR3ZmbUw4OFN1RmZ5MnNkR0lSZEFsWEJ2MGRRR0JObjFZVlNEOTJ5VDRLMUpfMHREWG5OdVBUMDM3aXFfbUtPdFlCSm1WRTdqbVZrellUN0VxQmEtdnRwTEtfVGhLSg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: PC Gamer's Game of the Year Awards 2026 - PC Gamer | PC Gamer's Game of the Year Awards 2026 - PC Gamer
-
-
 ## Assunto 7
 
-### games.gg (2026-12-16), selo sugerido rumor
-Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+### Yahoo Tech (2026-12-17), selo sugerido rumor
+Manchete: GTA 6 Sweeps The Game Awards 2026 - Yahoo Tech
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE8xdUE5RnMtRzhGUnNLX3lleGpUM21MOXJzUThKdktRbGZFYjJhanh5VmgwMnBwbFlmcnZqSHZEcjVxOXkwQlZUdXdZX2o3VWhSdlJKVHFHUmJ3a1ZYVGhhNVprQndRb2x3amNJdDBGNHJlRFpuTWJILQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### games.gg (2026-12-16), selo sugerido rumor
-Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+### Digg (2026-12-17), selo sugerido rumor
+Manchete: The Game Awards 2026: GTA 6 sweep? Let’s get to the ceremony first - Digg
+Link: https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rQkR0TDcwbnlTYm5aQ3RaTW9XYjZiLUtPcWw1TFRyYlhVNnpsMmZRWUJHUDF4Q1djbVo4dDZjQXBXUUhybXI0?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### games.gg (2026-12-16), selo sugerido rumor
-Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+### SempreUpdate (2026-12-17), selo sugerido rumor
+Manchete: GTA VI vence Jogo do Ano no The Game Awards 2026 - SempreUpdate
+Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZUnBRRXF3UmFEZEo1ZW82R2tmeEhWb1pBQTI3SGl4RWMycG5YV1lpNGNONnhpd1BQYk0wSEhLQVloTEtpUnU4Q2tDejFQQzVfc2txdGIxa3huLU1IOTYyb0ZkeWxyUGx4emxHdFBCcFFDS0dra3F3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: New York Game Awards 2027 names nominees, adds three categories - games.gg | New York Game Awards 2027 names nominees, adds three categories - games.gg
+Outras manchetes: The Game Awards 2026 (TV Special 2026) - Ratings - IMDb | PC Gamer's Game of the Year Awards 2026 - PC Gamer
 
 
 ## Assunto 8
 
-### IGN Africa (2026-12-15), selo sugerido relato
-Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPejZOQzY2MWRuMEN0Q1NGM0NCeEF2VDR4dndELUx6ZExPQ3lUbzctSkw5R1FnbGIxRk53dHBlZXZLQWVwZnNJT3NwRG1XSk5Xc3ZxX1pyc0huV3RrM0doOGp6TU10Y3lhcTJ1c0V3MzhPb2tmdk9CZjRSaFNFOVdnREgzN255UGIxNENiNzRPQQ?oc=5
+### 80 Level (2026-12-17), selo sugerido rumor
+Manchete: Geoff Keighley Reportedly Asked Saber to Pay for KOTOR Remake's Game Awards Spot After Leak - 80 Level
+Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGJrcHdZWXdQd01FZmZReGpTSzRXdWQ0eGlWZ3ZPd2hBQ2ZJa09sdGRjNnlrb3lBT2N3eW9wUXc1aWpiek5EVGxzSHQxSkkxOWlzOS13d3MwSldVbnQ2Rm9HMzhQbHBEaWtNYXJpWkpWQ0p3cGRqYXdhT2pyMVFTSkhuMlVTZnY2dTFsNEFDaE1GYllMblpPZU9peU9VOHpQZU1wT2pCT3psWkxfMGhGbExOZkg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Africa (2026-12-15), selo sugerido relato
-Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa
-Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdHhWVnE4SERsSzZDNmx2cG1Zc1ZyQThwQ1FSai1pRnFFT090SllESGNDbTl2RTA3d0JCUlR4TDdReXd5enVPa1B4OERXWFY3eGIyc3p4djRDYUVSUmFtQkV4RWZUMGp4LXZOdTRnTWNUeXN3WGY1Q05HdnMyOExPNEFJM3ZTeS1yeTdLamxlOEdpY3QtZ1Ztb09DMVVZZi13WWhGRDA2THU5MlFjZ0xHTFJDSE1wYmZnWHpfU0xkVFVVMVA3WktYN09IVjJRM0N2ZHVj?oc=5
+### 80 Level (2026-12-17), selo sugerido rumor
+Manchete: Geoff Keighley Reportedly Asked Saber to Pay for KOTOR Remake's Game Awards Spot After Leak - 80 Level
+Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGJrcHdZWXdQd01FZmZReGpTSzRXdWQ0eGlWZ3ZPd2hBQ2ZJa09sdGRjNnlrb3lBT2N3eW9wUXc1aWpiek5EVGxzSHQxSkkxOWlzOS13d3MwSldVbnQ2Rm9HMzhQbHBEaWtNYXJpWkpWQ0p3cGRqYXdhT2pyMVFTSkhuMlVTZnY2dTFsNEFDaE1GYllMblpPZU9peU9VOHpQZU1wT2pCT3psWkxfMGhGbExOZkg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN Africa (2026-12-15), selo sugerido relato
-Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPejZOQzY2MWRuMEN0Q1NGM0NCeEF2VDR4dndELUx6ZExPQ3lUbzctSkw5R1FnbGIxRk53dHBlZXZLQWVwZnNJT3NwRG1XSk5Xc3ZxX1pyc0huV3RrM0doOGp6TU10Y3lhcTJ1c0V3MzhPb2tmdk9CZjRSaFNFOVdnREgzN255UGIxNENiNzRPQQ?oc=5
+### 80 Level (2026-12-17), selo sugerido rumor
+Manchete: Geoff Keighley Reportedly Asked Saber to Pay for KOTOR Remake's Game Awards Spot After Leak - 80 Level
+Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGJrcHdZWXdQd01FZmZReGpTSzRXdWQ0eGlWZ3ZPd2hBQ2ZJa09sdGRjNnlrb3lBT2N3eW9wUXc1aWpiek5EVGxzSHQxSkkxOWlzOS13d3MwSldVbnQ2Rm9HMzhQbHBEaWtNYXJpWkpWQ0p3cGRqYXdhT2pyMVFTSkhuMlVTZnY2dTFsNEFDaE1GYllMblpPZU9peU9VOHpQZU1wT2pCT3psWkxfMGhGbExOZkg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa | Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
+Outras manchetes: Geoff Keighley Reportedly Asked Saber to Pay for KOTOR Remake's Game Awards Spot After Leak - 80 Level | KOTOR Remake Trailer Leak: Keighley Asked Saber to Pay - EGW.News
