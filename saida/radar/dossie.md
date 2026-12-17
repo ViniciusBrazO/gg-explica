@@ -27,7 +27,6 @@ O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainme
 Liz O’Dell Marketing & Community Manager, FarSight Studios
 Julia Galus Marketing Specialist, Silver Lining Interactive
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
-Grace Orlady Communications Director, Santa Monica Studio
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -51,7 +50,6 @@ O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainme
 Liz O’Dell Marketing & Community Manager, FarSight Studios
 Julia Galus Marketing Specialist, Silver Lining Interactive
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
-Grace Orlady Communications Director, Santa Monica Studio
 
 ### blog.playstation.com (2026-12-11), selo sugerido confirmado
 Manchete: Share of the Week: Grand Theft Auto VI
@@ -75,32 +73,17 @@ O'Dell Harmon Jr. Content Communication Specialist, Sony Interactive Entertainme
 Liz O’Dell Marketing & Community Manager, FarSight Studios
 Julia Galus Marketing Specialist, Silver Lining Interactive
 James Marshall Lead Music Supervisor, Creative Arts, PlayStation Studios
-Grace Orlady Communications Director, Santa Monica Studio
 
 Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Grand Theft Auto VI
 
 
 ## Assunto 2
 
-### Game Developer (2026-12-16), selo sugerido rumor
-Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
+### Rockstar Games (2026-12-16), selo sugerido confirmado
+Manchete: Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2E5Nk4zRmpBZGVNTWRKYlYwVWtUZVV6eHZPWkhTYnpJMC1zSkIwNUlNRnhfWC1JdVE2UjFNaC13M0lLUEFmc082eFFEZDNmRHV6eHhhcXB0UnhWY3NnLVBPTGR4WWFyME01SElrTGZLcWJ1ZEpERDNqQjJzLUo1T0lSZ19HZl9hWHJOX1RrS1VYMmw3VUtueDN6ck1DeUx4VFZPNmxyS3FiWGJoQzhHRVVVY1FpVHc?oc=5
 
 (só a manchete: a matéria não abriu)
-
-### Game Developer (2026-12-16), selo sugerido rumor
-Manchete: Report: The Game Awards wanted cash to show leaked KOTOR trailer - Game Developer
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Eurogamer.net (2026-12-16), selo sugerido relato
-Manchete: The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxQeS1QNy16UGhuZHFJc0xQZkxhNGtfbmZvZnVoa2NZTFJqWGxyNVhuUS1ZTUFSQjR3bTRhWWszUmdDU2lfVHFXdnloaS15MXFGdXMxcUdQWnRCWWpLSnJ0RVh2OVFlU2lTRENtRWJDTHpvZkdObjlrNmZWXzAtZlpsSW1YQk9ZWFAyb2w0a2x3UkE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early - Eurogamer.net | The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early - Eurogamer.net
 
 
 ## Assunto 3
@@ -174,272 +157,68 @@ Outras manchetes: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg 
 
 ## Assunto 6
 
-### THE MAGIC RAIN (2026-12-15), selo sugerido rumor
-Manchete: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
-Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd1d4dFgwQ19vbGR4aEEwcUdxWnNXS3VYWmpMYm5IQ2hzU1ZON2NHTXRLRUVJU0UxTWdtZFBQejFfOVY0NUNtUWluX1Qyd0VPNjcxZmJ2OEs5SmpWanBYNHpiX00xQXN5dkh4cDBnTFhGWTROSFRlVWtzMmh5ZWFRWE01V0ZEcnI5Szc4di1QWVJNQTBJWmFtMm1DUQ?oc=5
+### Game Developer (2026-12-16), selo sugerido rumor
+Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### THE MAGIC RAIN (2026-12-15), selo sugerido rumor
-Manchete: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
-Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd1d4dFgwQ19vbGR4aEEwcUdxWnNXS3VYWmpMYm5IQ2hzU1ZON2NHTXRLRUVJU0UxTWdtZFBQejFfOVY0NUNtUWluX1Qyd0VPNjcxZmJ2OEs5SmpWanBYNHpiX00xQXN5dkh4cDBnTFhGWTROSFRlVWtzMmh5ZWFRWE01V0ZEcnI5Szc4di1QWVJNQTBJWmFtMm1DUQ?oc=5
+### Game Developer (2026-12-16), selo sugerido rumor
+Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### THE MAGIC RAIN (2026-12-15), selo sugerido rumor
-Manchete: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
-Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFdtVVBiaGZVb2RLOUhWd1d4dFgwQ19vbGR4aEEwcUdxWnNXS3VYWmpMYm5IQ2hzU1ZON2NHTXRLRUVJU0UxTWdtZFBQejFfOVY0NUNtUWluX1Qyd0VPNjcxZmJ2OEs5SmpWanBYNHpiX00xQXN5dkh4cDBnTFhGWTROSFRlVWtzMmh5ZWFRWE01V0ZEcnI5Szc4di1QWVJNQTBJWmFtMm1DUQ?oc=5
+### Game Developer (2026-12-16), selo sugerido rumor
+Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
+Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQXdnSEFQUjZseDlnVWJFQks1eDVKaFBzSlNBRFNsWjdrN1VtUC1jV2lURERld3JoMy1udmt5ZWJOR0swOWRXVWkwQnh1TFhGVzRtR3J5OEhoMmowalV6Y2dwNEFiUXliMmlnTWxzSWo4UDB4UXBMcUdvcWRlX3F6UWdnM1VtalJncVNOaktVTU5FMllPdU9HcmtFUnhNRUE5aDliZUtud0U?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN | Veera, the Next Game from Venba Creators, Revealed at The Game Awards 2026 - THE MAGIC RAIN
+Outras manchetes: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer | Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
 
 
 ## Assunto 7
 
-### games.gg (2026-12-16), selo sugerido rumor
-Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+### PC Gamer (2026-12-16), selo sugerido rumor
+Manchete: PC Gamer's Game of the Year Awards 2026 - PC Gamer
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5TdDNWeU9YdDNCTWFyN2xxN1hYR3ZmbUw4OFN1RmZ5MnNkR0lSZEFsWEJ2MGRRR0JObjFZVlNEOTJ5VDRLMUpfMHREWG5OdVBUMDM3aXFfbUtPdFlCSm1WRTdqbVZrellUN0VxQmEtdnRwTEtfVGhLSg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### games.gg (2026-12-16), selo sugerido rumor
-Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+### PC Gamer (2026-12-16), selo sugerido rumor
+Manchete: PC Gamer's Game of the Year Awards 2026 - PC Gamer
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5TdDNWeU9YdDNCTWFyN2xxN1hYR3ZmbUw4OFN1RmZ5MnNkR0lSZEFsWEJ2MGRRR0JObjFZVlNEOTJ5VDRLMUpfMHREWG5OdVBUMDM3aXFfbUtPdFlCSm1WRTdqbVZrellUN0VxQmEtdnRwTEtfVGhLSg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### games.gg (2026-12-16), selo sugerido rumor
-Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
+### PC Gamer (2026-12-16), selo sugerido rumor
+Manchete: PC Gamer's Game of the Year Awards 2026 - PC Gamer
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5TdDNWeU9YdDNCTWFyN2xxN1hYR3ZmbUw4OFN1RmZ5MnNkR0lSZEFsWEJ2MGRRR0JObjFZVlNEOTJ5VDRLMUpfMHREWG5OdVBUMDM3aXFfbUtPdFlCSm1WRTdqbVZrellUN0VxQmEtdnRwTEtfVGhLSg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 Officially Bags 8 Nominations at the New York Game Awards 2027 - FandomWire | GTA 6 Officially Bags 8 Nominations at the New York Game Awards 2027 - FandomWire
+Outras manchetes: PC Gamer's Game of the Year Awards 2026 - PC Gamer | PC Gamer's Game of the Year Awards 2026 - PC Gamer
 
 
 ## Assunto 8
 
-### eurogamer.net (2026-12-10), selo sugerido relato
-Manchete: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
-Link: https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements
+### games.gg (2026-12-16), selo sugerido rumor
+Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
 
-The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
-Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here.
-The pre-show "Opening Act" begins at 12.30am GMT (7.30pm ET / 4.30pm PT) and usually runs for half-an-hour, which means the main show probably begins at 1am GMT. There's no official end-time but The Game Awards is a long event, tending to last three hours, combining, as it does, game awards, game announcements, and live performances. A finish time of around 4am GMT is likely.
-Tonight's show is shaping up to be an exciting one, though. We've been teased a showing of The Witcher 4 already, and the re-reveal of the Star Wars KOTOR Remake has already leaked online. There's a chance the much-rumoured fighting game Injustice 3 is on the slate, and we may well hear more about GTA Online now GTA 6 is out.
-Game Awards host and founder Geoff Keighley also teased that he's "premiering a new technology live on our stage that will literally change your future" - a message accompanied by a picture with the word "soul" on it. People seem to think this relates to BioShock creator Ken Levine's new game Judas, because of things he said about the game's fictional technology in an interview with IGN. Coincidentally, though, a couple of BioShock collections have been age-rated ahead of the show.
-Elsewhere, we wonder what Capcom might bring - more Resident Evil: Veronica? - and whether Naughty Dog's Intergalactic is ready to show in any way. And what of FromSoftware, of Bethesda, of Square Enix, PlayStation and Xbox? There's plenty that could be there.
-The night will crown the winners of the titular Game Awards as well, which this year is led by Grand Theft Auto 6 - a controversial presence in the awards because of how close it was to the entry cut-off date. It's expected to win big, but could an upset be on the cards? Plenty to think about, and maybe just enough to stay up for.
-Our live coverage of this event has finished.
-04:33 am 12/11/2026 Catch up on all of the trailers in our handy roundup
-04:11 am 12/11/2026 The final award, Game of the Year, goes to Grand Theft Auto 6
-04:05 am 12/11/2026 A new Phoenix Wright is the final game announcement
-03:59 am 12/11/2026 The KOTOR Remake is unveiled, and Benn Starr and Alex Wilton Regan voice the player in it
-03:55 am 12/11/2026 Best Adaptation goes to the Resident Evil film!
-03:51 am 12/11/2026 Injustice 3 announced and given a release date
-03:45 am 12/11/2026 Big Walk scoops another award, and GTA 6 bags two more
-03:38 am 12/11/2026 Resident Evil: Veronica is out autumn 2027
-03:27 am 12/11/2026 Ken Levine's Judas is apparently going to be out next year
-03:23 am 12/11/2026 A new Armored Core announced by FromSoftware
-03:20 am 12/11/2026 Best Game Direction goes to GTA 6
-03:13 am 12/11/2026 A new Cyberpunk animation anthology Night City Stories is coming next year
-03:05 am 12/11/2026 Best RPG goes to The Blood of Dawnwalker - wow!
-02:59 am 12/11/2026 Post Malone is making a collectible card game for some reason
-02:57 am 12/11/2026 Crimson Desert wins Best Community Support, and GTA 6 wins Best Narrative
-02:55 am 12/11/2026 The new Spyro gets a release date
-02:47 am 12/11/2026 Back 4 Blood 2 announced and it's out next May
-02:45 am 12/11/2026 Cygames announces a new RPG called Lost Order
-02:40 am 12/11/2026 Best Independent Game goes to Mina the Hollower
-02:39 am 12/11/2026 It Takes Two is getting a sequel
-02:34 am 12/11/2026 GTA 6 wins the Audio award, Pokemon Pokopia gets Sim/Strategy
-02:30 am 12/11/2026 The Simpsons: Hit & Run is back
-02:27 am 12/11/2026 Resi Requiem is getting story DLC with Chris Redfield in March
-02:23 am 12/11/2026 Games for Impact award goes to Big Walk!
-02:11 am 12/11/2026 The Forza Horizon-like Clutch gets a March release date
-02:08 am 12/11/2026 A demo for the Mass Effect-like Exodus is out now
-02:06 am 12/11/2026 Crystal Dynamics is making a Lord of the Rings: Legolas action game
-02:01 am 12/11/2026 The Duskbloods finally gets a release date
-01:56 am 12/11/2026 Best Score goes to GTA 6 - of course it does
-01:47 am 12/11/2026 Shinji Mikami announces his new horror game Project Sangus, and two other games
-01:34 am 12/11/2026 Best Action Game goes to Phantom Blade Zero
-01:25 am 12/11/2026 It IS Lady Gaga - she's in The Witcher 4!
-01:23 am 12/11/2026 A brand new trailer for The Witcher 4 - and Geralt's in it
-01:19 am 12/11/2026 BioShock 1 is being remade as well, and it's coming early 2028
-01:15 am 12/11/2026 A new BioShock game announced!
-01:11 am 12/11/2026 Best Performance goes to GTA 6's Manni L Perez
-01:03 am 12/11/2026 A GTA 6 musical performance opens the show
-01:01 am 12/11/2026 The Game Awards 2026 starts proper
-01:00 am 12/11/2026 Tales of the Abyss: Reprise announced for 2027
-00:59 am 12/11/2026 Best Ongoing Game goes to The Witcher 3
-00:54 am 12/11/2026 Best Art Direction goes to Ocarina of Time, not GTA 6
-00:49 am 12/11/2026 Sea of Stars dev reveals N64-looking action adventure Ovates of the Wheel
-00:46 am 12/11/2026 Best Debut Indie game goes to Orbitals
-00:45 am 12/11/2026 Venba studio reveals perspective-shifting new game Veera
-00:42 am 12/11/2026 Chants of Senaar studio reveals colourful new puzzle RPG The Fall of Silmyrha
-00:38 am 12/11/2026 Monster Hunter Wilds Ascendence open beta begins tonight
-00:37 am 12/11/2026 Innovation in Accessibility award goes to Marvel's Wolverine
-00:34 am 12/11/2026 Star Wars: Galactic Racer wins Best Sports/Racing Game
-00:31 am 12/11/2026 The TGA 2026 pre-show begins
-00:06 am 12/11/2026 Half-an-hour to the pre-show
-21:19 pm 12/10/2026 Coverage begins just after midnight UK time
-And, I wish people would stop complaining about the cut off date. Wasn't it confirmed the jurors got advance copies?
-The controversy revolves around whether enough jurors had played it by then in order for it to be organically voted for enough. But as you say, it's well deserving of its nominations nonetheless - especially Manni L. Perez.
-I wonder if it will triumph in some of the more specialist categories though, such as Action Game. Could that be where we see other games sneak past it?
-Haha! I thought about it but my patience ran out.
-There've been similar shouts for the game internally at Eurogamer!
-Esoteric Ebb! Gosh there have been some good indie games released this year.
-Incidentally, there are various places you can watch The Game Awards, including on Disney+ of all places.
-Watch #TheGameAwards live today at 7:30p ET / 4:30p PT / 12:30a GMTYoutube (4K60): https://t.co/R69gRCfdTITwitch (2K): https://t.co/4EUg5ViUbxDisney+: https://t.co/gtRCVjViGVPrime Video: https://t.co/ty3Ffy3pPHSteam: https://t.co/hIXiMHNknjX:https://t.co/jvmvr1MRKl
-What else has Geoff been saying, I wonder?
-Didn’t get much sleep last night - but welcome to show day for The Game 
+(só a manchete: a matéria não abriu)
 
-### eurogamer.net (2026-12-10), selo sugerido relato
-Manchete: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
-Link: https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements
+### games.gg (2026-12-16), selo sugerido rumor
+Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
 
-The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
-Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here.
-The pre-show "Opening Act" begins at 12.30am GMT (7.30pm ET / 4.30pm PT) and usually runs for half-an-hour, which means the main show probably begins at 1am GMT. There's no official end-time but The Game Awards is a long event, tending to last three hours, combining, as it does, game awards, game announcements, and live performances. A finish time of around 4am GMT is likely.
-Tonight's show is shaping up to be an exciting one, though. We've been teased a showing of The Witcher 4 already, and the re-reveal of the Star Wars KOTOR Remake has already leaked online. There's a chance the much-rumoured fighting game Injustice 3 is on the slate, and we may well hear more about GTA Online now GTA 6 is out.
-Game Awards host and founder Geoff Keighley also teased that he's "premiering a new technology live on our stage that will literally change your future" - a message accompanied by a picture with the word "soul" on it. People seem to think this relates to BioShock creator Ken Levine's new game Judas, because of things he said about the game's fictional technology in an interview with IGN. Coincidentally, though, a couple of BioShock collections have been age-rated ahead of the show.
-Elsewhere, we wonder what Capcom might bring - more Resident Evil: Veronica? - and whether Naughty Dog's Intergalactic is ready to show in any way. And what of FromSoftware, of Bethesda, of Square Enix, PlayStation and Xbox? There's plenty that could be there.
-The night will crown the winners of the titular Game Awards as well, which this year is led by Grand Theft Auto 6 - a controversial presence in the awards because of how close it was to the entry cut-off date. It's expected to win big, but could an upset be on the cards? Plenty to think about, and maybe just enough to stay up for.
-Our live coverage of this event has finished.
-04:33 am 12/11/2026 Catch up on all of the trailers in our handy roundup
-04:11 am 12/11/2026 The final award, Game of the Year, goes to Grand Theft Auto 6
-04:05 am 12/11/2026 A new Phoenix Wright is the final game announcement
-03:59 am 12/11/2026 The KOTOR Remake is unveiled, and Benn Starr and Alex Wilton Regan voice the player in it
-03:55 am 12/11/2026 Best Adaptation goes to the Resident Evil film!
-03:51 am 12/11/2026 Injustice 3 announced and given a release date
-03:45 am 12/11/2026 Big Walk scoops another award, and GTA 6 bags two more
-03:38 am 12/11/2026 Resident Evil: Veronica is out autumn 2027
-03:27 am 12/11/2026 Ken Levine's Judas is apparently going to be out next year
-03:23 am 12/11/2026 A new Armored Core announced by FromSoftware
-03:20 am 12/11/2026 Best Game Direction goes to GTA 6
-03:13 am 12/11/2026 A new Cyberpunk animation anthology Night City Stories is coming next year
-03:05 am 12/11/2026 Best RPG goes to The Blood of Dawnwalker - wow!
-02:59 am 12/11/2026 Post Malone is making a collectible card game for some reason
-02:57 am 12/11/2026 Crimson Desert wins Best Community Support, and GTA 6 wins Best Narrative
-02:55 am 12/11/2026 The new Spyro gets a release date
-02:47 am 12/11/2026 Back 4 Blood 2 announced and it's out next May
-02:45 am 12/11/2026 Cygames announces a new RPG called Lost Order
-02:40 am 12/11/2026 Best Independent Game goes to Mina the Hollower
-02:39 am 12/11/2026 It Takes Two is getting a sequel
-02:34 am 12/11/2026 GTA 6 wins the Audio award, Pokemon Pokopia gets Sim/Strategy
-02:30 am 12/11/2026 The Simpsons: Hit & Run is back
-02:27 am 12/11/2026 Resi Requiem is getting story DLC with Chris Redfield in March
-02:23 am 12/11/2026 Games for Impact award goes to Big Walk!
-02:11 am 12/11/2026 The Forza Horizon-like Clutch gets a March release date
-02:08 am 12/11/2026 A demo for the Mass Effect-like Exodus is out now
-02:06 am 12/11/2026 Crystal Dynamics is making a Lord of the Rings: Legolas action game
-02:01 am 12/11/2026 The Duskbloods finally gets a release date
-01:56 am 12/11/2026 Best Score goes to GTA 6 - of course it does
-01:47 am 12/11/2026 Shinji Mikami announces his new horror game Project Sangus, and two other games
-01:34 am 12/11/2026 Best Action Game goes to Phantom Blade Zero
-01:25 am 12/11/2026 It IS Lady Gaga - she's in The Witcher 4!
-01:23 am 12/11/2026 A brand new trailer for The Witcher 4 - and Geralt's in it
-01:19 am 12/11/2026 BioShock 1 is being remade as well, and it's coming early 2028
-01:15 am 12/11/2026 A new BioShock game announced!
-01:11 am 12/11/2026 Best Performance goes to GTA 6's Manni L Perez
-01:03 am 12/11/2026 A GTA 6 musical performance opens the show
-01:01 am 12/11/2026 The Game Awards 2026 starts proper
-01:00 am 12/11/2026 Tales of the Abyss: Reprise announced for 2027
-00:59 am 12/11/2026 Best Ongoing Game goes to The Witcher 3
-00:54 am 12/11/2026 Best Art Direction goes to Ocarina of Time, not GTA 6
-00:49 am 12/11/2026 Sea of Stars dev reveals N64-looking action adventure Ovates of the Wheel
-00:46 am 12/11/2026 Best Debut Indie game goes to Orbitals
-00:45 am 12/11/2026 Venba studio reveals perspective-shifting new game Veera
-00:42 am 12/11/2026 Chants of Senaar studio reveals colourful new puzzle RPG The Fall of Silmyrha
-00:38 am 12/11/2026 Monster Hunter Wilds Ascendence open beta begins tonight
-00:37 am 12/11/2026 Innovation in Accessibility award goes to Marvel's Wolverine
-00:34 am 12/11/2026 Star Wars: Galactic Racer wins Best Sports/Racing Game
-00:31 am 12/11/2026 The TGA 2026 pre-show begins
-00:06 am 12/11/2026 Half-an-hour to the pre-show
-21:19 pm 12/10/2026 Coverage begins just after midnight UK time
-And, I wish people would stop complaining about the cut off date. Wasn't it confirmed the jurors got advance copies?
-The controversy revolves around whether enough jurors had played it by then in order for it to be organically voted for enough. But as you say, it's well deserving of its nominations nonetheless - especially Manni L. Perez.
-I wonder if it will triumph in some of the more specialist categories though, such as Action Game. Could that be where we see other games sneak past it?
-Haha! I thought about it but my patience ran out.
-There've been similar shouts for the game internally at Eurogamer!
-Esoteric Ebb! Gosh there have been some good indie games released this year.
-Incidentally, there are various places you can watch The Game Awards, including on Disney+ of all places.
-Watch #TheGameAwards live today at 7:30p ET / 4:30p PT / 12:30a GMTYoutube (4K60): https://t.co/R69gRCfdTITwitch (2K): https://t.co/4EUg5ViUbxDisney+: https://t.co/gtRCVjViGVPrime Video: https://t.co/ty3Ffy3pPHSteam: https://t.co/hIXiMHNknjX:https://t.co/jvmvr1MRKl
-What else has Geoff been saying, I wonder?
-Didn’t get much sleep last night - but welcome to show day for The Game 
+(só a manchete: a matéria não abriu)
 
-### eurogamer.net (2026-12-10), selo sugerido relato
-Manchete: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
-Link: https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements
+### games.gg (2026-12-16), selo sugerido rumor
+Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
+Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCVHoxeVNuWXgxWVhIUW01QnRDTVhzaWxtclRKb3FSclkzeDFiRkJUenF1czJ2ZVYyamF4N0RrckxjMWxaYjk5cFVHUm9mZWxxaUcyb2hCSGJNc0dPR2xPTUNlQTZIVXBTdS11ZjBWdm5weFh2THhJbXRmZ0tEVlpB?oc=5
 
-The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
-Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here.
-The pre-show "Opening Act" begins at 12.30am GMT (7.30pm ET / 4.30pm PT) and usually runs for half-an-hour, which means the main show probably begins at 1am GMT. There's no official end-time but The Game Awards is a long event, tending to last three hours, combining, as it does, game awards, game announcements, and live performances. A finish time of around 4am GMT is likely.
-Tonight's show is shaping up to be an exciting one, though. We've been teased a showing of The Witcher 4 already, and the re-reveal of the Star Wars KOTOR Remake has already leaked online. There's a chance the much-rumoured fighting game Injustice 3 is on the slate, and we may well hear more about GTA Online now GTA 6 is out.
-Game Awards host and founder Geoff Keighley also teased that he's "premiering a new technology live on our stage that will literally change your future" - a message accompanied by a picture with the word "soul" on it. People seem to think this relates to BioShock creator Ken Levine's new game Judas, because of things he said about the game's fictional technology in an interview with IGN. Coincidentally, though, a couple of BioShock collections have been age-rated ahead of the show.
-Elsewhere, we wonder what Capcom might bring - more Resident Evil: Veronica? - and whether Naughty Dog's Intergalactic is ready to show in any way. And what of FromSoftware, of Bethesda, of Square Enix, PlayStation and Xbox? There's plenty that could be there.
-The night will crown the winners of the titular Game Awards as well, which this year is led by Grand Theft Auto 6 - a controversial presence in the awards because of how close it was to the entry cut-off date. It's expected to win big, but could an upset be on the cards? Plenty to think about, and maybe just enough to stay up for.
-Our live coverage of this event has finished.
-04:33 am 12/11/2026 Catch up on all of the trailers in our handy roundup
-04:11 am 12/11/2026 The final award, Game of the Year, goes to Grand Theft Auto 6
-04:05 am 12/11/2026 A new Phoenix Wright is the final game announcement
-03:59 am 12/11/2026 The KOTOR Remake is unveiled, and Benn Starr and Alex Wilton Regan voice the player in it
-03:55 am 12/11/2026 Best Adaptation goes to the Resident Evil film!
-03:51 am 12/11/2026 Injustice 3 announced and given a release date
-03:45 am 12/11/2026 Big Walk scoops another award, and GTA 6 bags two more
-03:38 am 12/11/2026 Resident Evil: Veronica is out autumn 2027
-03:27 am 12/11/2026 Ken Levine's Judas is apparently going to be out next year
-03:23 am 12/11/2026 A new Armored Core announced by FromSoftware
-03:20 am 12/11/2026 Best Game Direction goes to GTA 6
-03:13 am 12/11/2026 A new Cyberpunk animation anthology Night City Stories is coming next year
-03:05 am 12/11/2026 Best RPG goes to The Blood of Dawnwalker - wow!
-02:59 am 12/11/2026 Post Malone is making a collectible card game for some reason
-02:57 am 12/11/2026 Crimson Desert wins Best Community Support, and GTA 6 wins Best Narrative
-02:55 am 12/11/2026 The new Spyro gets a release date
-02:47 am 12/11/2026 Back 4 Blood 2 announced and it's out next May
-02:45 am 12/11/2026 Cygames announces a new RPG called Lost Order
-02:40 am 12/11/2026 Best Independent Game goes to Mina the Hollower
-02:39 am 12/11/2026 It Takes Two is getting a sequel
-02:34 am 12/11/2026 GTA 6 wins the Audio award, Pokemon Pokopia gets Sim/Strategy
-02:30 am 12/11/2026 The Simpsons: Hit & Run is back
-02:27 am 12/11/2026 Resi Requiem is getting story DLC with Chris Redfield in March
-02:23 am 12/11/2026 Games for Impact award goes to Big Walk!
-02:11 am 12/11/2026 The Forza Horizon-like Clutch gets a March release date
-02:08 am 12/11/2026 A demo for the Mass Effect-like Exodus is out now
-02:06 am 12/11/2026 Crystal Dynamics is making a Lord of the Rings: Legolas action game
-02:01 am 12/11/2026 The Duskbloods finally gets a release date
-01:56 am 12/11/2026 Best Score goes to GTA 6 - of course it does
-01:47 am 12/11/2026 Shinji Mikami announces his new horror game Project Sangus, and two other games
-01:34 am 12/11/2026 Best Action Game goes to Phantom Blade Zero
-01:25 am 12/11/2026 It IS Lady Gaga - she's in The Witcher 4!
-01:23 am 12/11/2026 A brand new trailer for The Witcher 4 - and Geralt's in it
-01:19 am 12/11/2026 BioShock 1 is being remade as well, and it's coming early 2028
-01:15 am 12/11/2026 A new BioShock game announced!
-01:11 am 12/11/2026 Best Performance goes to GTA 6's Manni L Perez
-01:03 am 12/11/2026 A GTA 6 musical performance opens the show
-01:01 am 12/11/2026 The Game Awards 2026 starts proper
-01:00 am 12/11/2026 Tales of the Abyss: Reprise announced for 2027
-00:59 am 12/11/2026 Best Ongoing Game goes to The Witcher 3
-00:54 am 12/11/2026 Best Art Direction goes to Ocarina of Time, not GTA 6
-00:49 am 12/11/2026 Sea of Stars dev reveals N64-looking action adventure Ovates of the Wheel
-00:46 am 12/11/2026 Best Debut Indie game goes to Orbitals
-00:45 am 12/11/2026 Venba studio reveals perspective-shifting new game Veera
-00:42 am 12/11/2026 Chants of Senaar studio reveals colourful new puzzle RPG The Fall of Silmyrha
-00:38 am 12/11/2026 Monster Hunter Wilds Ascendence open beta begins tonight
-00:37 am 12/11/2026 Innovation in Accessibility award goes to Marvel's Wolverine
-00:34 am 12/11/2026 Star Wars: Galactic Racer wins Best Sports/Racing Game
-00:31 am 12/11/2026 The TGA 2026 pre-show begins
-00:06 am 12/11/2026 Half-an-hour to the pre-show
-21:19 pm 12/10/2026 Coverage begins just after midnight UK time
-And, I wish people would stop complaining about the cut off date. Wasn't it confirmed the jurors got advance copies?
-The controversy revolves around whether enough jurors had played it by then in order for it to be organically voted for enough. But as you say, it's well deserving of its nominations nonetheless - especially Manni L. Perez.
-I wonder if it will triumph in some of the more specialist categories though, such as Action Game. Could that be where we see other games sneak past it?
-Haha! I thought about it but my patience ran out.
-There've been similar shouts for the game internally at Eurogamer!
-Esoteric Ebb! Gosh there have been some good indie games released this year.
-Incidentally, there are various places you can watch The Game Awards, including on Disney+ of all places.
-Watch #TheGameAwards live today at 7:30p ET / 4:30p PT / 12:30a GMTYoutube (4K60): https://t.co/R69gRCfdTITwitch (2K): https://t.co/4EUg5ViUbxDisney+: https://t.co/gtRCVjViGVPrime Video: https://t.co/ty3Ffy3pPHSteam: https://t.co/hIXiMHNknjX:https://t.co/jvmvr1MRKl
-What else has Geoff been saying, I wonder?
-Didn’t get much sleep last night - but welcome to show day for The Game 
+(só a manchete: a matéria não abriu)
 
-Outras manchetes: The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything | The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything
+Outras manchetes: New York Game Awards 2027 names nominees, adds three categories - games.gg | New York Game Awards 2027 names nominees, adds three categories - games.gg
