@@ -1,4 +1,4 @@
-# Dossiê do radar (16/12/2026)
+# Dossiê do radar (17/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
@@ -88,52 +88,6 @@ Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2E5Nk4zRmpBZGVNTWRKY
 
 ## Assunto 3
 
-### IGN (2026-12-15), selo sugerido relato
-Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
-Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQOE1udmxtMEozYUhxVWtrc3BlNXpYblV5TWZJeGhQS3BqRXVFWlpHQ3kzYllfYkh4c09qTWJTbWljSGFYRmZRN1Y4bTdTa1JPZ2JoZl84M3loeGh1LWRpX0FhYXdjdUt0cDRtb0g5SnhVamdYTWtjTnozRmxoVjZra2d0T3lUOEtJSFVGVG9Ta3B3eC1Pai1QRVpUMmIwdGp6ZmFhWDJvWGVubkhjNkdrcUJPVHpOSGpIVGhRUDdvM1VLcHhIOUJYcw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-15), selo sugerido relato
-Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
-Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQOE1udmxtMEozYUhxVWtrc3BlNXpYblV5TWZJeGhQS3BqRXVFWlpHQ3kzYllfYkh4c09qTWJTbWljSGFYRmZRN1Y4bTdTa1JPZ2JoZl84M3loeGh1LWRpX0FhYXdjdUt0cDRtb0g5SnhVamdYTWtjTnozRmxoVjZra2d0T3lUOEtJSFVGVG9Ta3B3eC1Pai1QRVpUMmIwdGp6ZmFhWDJvWGVubkhjNkdrcUJPVHpOSGpIVGhRUDdvM1VLcHhIOUJYcw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-15), selo sugerido relato
-Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
-Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVh1U29lZEhoek0xVlpQOE1udmxtMEozYUhxVWtrc3BlNXpYblV5TWZJeGhQS3BqRXVFWlpHQ3kzYllfYkh4c09qTWJTbWljSGFYRmZRN1Y4bTdTa1JPZ2JoZl84M3loeGh1LWRpX0FhYXdjdUt0cDRtb0g5SnhVamdYTWtjTnozRmxoVjZra2d0T3lUOEtJSFVGVG9Ta3B3eC1Pai1QRVpUMmIwdGp6ZmFhWDJvWGVubkhjNkdrcUJPVHpOSGpIVGhRUDdvM1VLcHhIOUJYcw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN | Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN
-
-
-## Assunto 4
-
-### IGN Brasil (2026-12-15), selo sugerido relato
-Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Brasil (2026-12-15), selo sugerido relato
-Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Brasil (2026-12-15), selo sugerido relato
-Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil | Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
-
-
-## Assunto 5
-
 ### Howl.Link (2026-12-16), selo sugerido rumor
 Manchete: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
 Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE56Zm52SmJ0SUoybDFPUnhqaXFuRzFyMUNZTWhFNW15R3VYQTdVRXV2emhsSE5jTHBlOGw0?oc=5
@@ -155,7 +109,7 @@ Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE56Zm52SmJ0SUoybDFPUnhqa
 Outras manchetes: Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link | Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link
 
 
-## Assunto 6
+## Assunto 4
 
 ### Game Developer (2026-12-16), selo sugerido rumor
 Manchete: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
@@ -178,7 +132,30 @@ Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNeklVVWo4TlJ5Q25oNFRtQ
 Outras manchetes: Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer | Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast - Game Developer
 
 
-## Assunto 7
+## Assunto 5
+
+### IGN Brasil (2026-12-15), selo sugerido relato
+Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Brasil (2026-12-15), selo sugerido relato
+Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Brasil (2026-12-15), selo sugerido relato
+Manchete: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjYyb3VXS05XS1dpbnZPc1BnUkFsUzFxRzVJQUhGYXpXTUJBbkNtWDVIenZjX2hIQW0yam5TZmZWUEVFR05Mb1RkUlY3MHhLY3FWZkUzNXJkdmtWRldlWGJFMHZidk5mdWU5VzRkeXRsRVpWcTM3b1VLREU1V0FTYXRxSnlkekFZSE05akd3QjhOM3luUi1vV2lWZDhEZ29qRVhNNlJuOUlvRlNKdTY4Wmdpbm44OG5yMnhPa09DMnV6V0wwT0paeUstQ2RYYzVFMmZxYzF6OUs2cmVsT3Zv?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil | Vocalista do Avenged Sevenfold se pronuncia após Kerry King, do Slayer, revelar que vetou bandas das quais não gostava para estação de rádio de GTA 6 - IGN Brasil
+
+
+## Assunto 6
 
 ### PC Gamer (2026-12-16), selo sugerido rumor
 Manchete: PC Gamer's Game of the Year Awards 2026 - PC Gamer
@@ -201,7 +178,7 @@ Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5TdDNWeU9YdDNCTWFyN2xxN
 Outras manchetes: PC Gamer's Game of the Year Awards 2026 - PC Gamer | PC Gamer's Game of the Year Awards 2026 - PC Gamer
 
 
-## Assunto 8
+## Assunto 7
 
 ### games.gg (2026-12-16), selo sugerido rumor
 Manchete: New York Game Awards 2027 names nominees, adds three categories - games.gg
@@ -222,3 +199,26 @@ Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNNExaUldGaWhCZkh3V2tCV
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: New York Game Awards 2027 names nominees, adds three categories - games.gg | New York Game Awards 2027 names nominees, adds three categories - games.gg
+
+
+## Assunto 8
+
+### IGN Africa (2026-12-15), selo sugerido relato
+Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
+Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPejZOQzY2MWRuMEN0Q1NGM0NCeEF2VDR4dndELUx6ZExPQ3lUbzctSkw5R1FnbGIxRk53dHBlZXZLQWVwZnNJT3NwRG1XSk5Xc3ZxX1pyc0huV3RrM0doOGp6TU10Y3lhcTJ1c0V3MzhPb2tmdk9CZjRSaFNFOVdnREgzN255UGIxNENiNzRPQQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Africa (2026-12-15), selo sugerido relato
+Manchete: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa
+Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdHhWVnE4SERsSzZDNmx2cG1Zc1ZyQThwQ1FSai1pRnFFT090SllESGNDbTl2RTA3d0JCUlR4TDdReXd5enVPa1B4OERXWFY3eGIyc3p4djRDYUVSUmFtQkV4RWZUMGp4LXZOdTRnTWNUeXN3WGY1Q05HdnMyOExPNEFJM3ZTeS1yeTdLamxlOEdpY3QtZ1Ztb09DMVVZZi13WWhGRDA2THU5MlFjZ0xHTFJDSE1wYmZnWHpfU0xkVFVVMVA3WktYN09IVjJRM0N2ZHVj?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Africa (2026-12-15), selo sugerido relato
+Manchete: Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa
+Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPejZOQzY2MWRuMEN0Q1NGM0NCeEF2VDR4dndELUx6ZExPQ3lUbzctSkw5R1FnbGIxRk53dHBlZXZLQWVwZnNJT3NwRG1XSk5Xc3ZxX1pyc0huV3RrM0doOGp6TU10Y3lhcTJ1c0V3MzhPb2tmdk9CZjRSaFNFOVdnREgzN255UGIxNENiNzRPQQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Slideshow: The Lord of the Rings: Legolas Teaser Trailer The Game Awards 2026 - Screenshots - IGN Africa | Slideshow: Persona 6 Character Tease - The Game Awards 2026 - IGN Africa

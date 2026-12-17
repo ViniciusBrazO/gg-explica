@@ -3629,5 +3629,69 @@
     ],
     "estilo_capa": "faixa",
     "registrado": "2026-12-16T17:16"
+  },
+  "2026-12-17|radar_2026-12-17_encalhado_reel": {
+    "data": "2026-12-17",
+    "horario": "09:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@538.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@538.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1164.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@467.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1100.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1550.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1550.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1550.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1029.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@95.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@999.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@392.1"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-17T07:16"
+  },
+  "2026-12-17|radar_2026-12-17_monstrociti_reel": {
+    "data": "2026-12-17",
+    "horario": "12:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1091.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@960.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@955.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@881.6",
+      "clipes/oficial/artes_e_wallpapers/Mount_Kalaga_National_Park_Postcard_phone.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1067.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1067.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@53.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@251.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1443.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1175.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1187.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@262.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@330.1"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-17T07:21"
+  },
+  "2026-12-17|radar_2026-12-17_neve_online_reel": {
+    "data": "2026-12-17",
+    "horario": "15:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1114.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1114.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1326.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1513.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1264.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1314.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1508.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@229.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@324.3",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_Robbery_With_Logo_square.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_01_tablet.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_Robbery_landscape.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-17T07:24"
   }
 }
