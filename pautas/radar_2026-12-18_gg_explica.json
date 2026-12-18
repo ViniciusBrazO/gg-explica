@@ -562,6 +562,76 @@
       ],
       "notas_revisao": "RELATO: GGRecon (27/11/2026), aberto nesta execução; dicas reportadas por jogadores, sem fonte oficial.",
       "chamada_seguir": "Amanhã: mais um truque que o jogo não conta"
+    },
+    {
+      "id": "radar_2026-12-18_lanche_seta_reel",
+      "serie": "radar",
+      "status": "rascunho",
+      "data": "2026-12-18",
+      "horario": "19:00:00",
+      "formato": "reel",
+      "gerar_reel": true,
+      "plataformas": ["instagram", "facebook"],
+      "legenda_post": "DÁ PRA DIVIDIR UM LANCHE COM O PARCEIRO NO GTA 6!\nMira no parceiro e usa a interação de mão: você passa um dos dois itens separados pra ele. Segundo jogadores, já libera no capítulo 2.\nNo carro, toca esquerda ou direita no direcional pra ligar a seta. Um jogador relata que ela se desliga sozinha depois da curva.\nRelato de jogadores, sem confirmação da Rockstar.\nFonte: GGRecon, 27/11/2026\nManda pro parceiro que esquece da seta. Você usa a seta no jogo ou é no improviso?",
+      "hashtags": [],
+      "publi": false,
+      "voz_ia": true,
+      "produtos": [],
+      "cenas": [
+        {
+          "tipo": "gancho",
+          "narracao": "Dá pra dividir um lanche com o seu parceiro no GTA 6.",
+          "estilo": "manchete",
+          "kicker": "GTA 6",
+          "titulo": "Divide o *lanche* com o parceiro",
+          "texto": "Detalhe que ninguém conta",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:casal sentados varanda pôr do sol",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Mira no parceiro e usa a interação de mão. Você passa um dos dois itens separados pra ele. Segundo jogadores, já libera no capítulo 2.",
+          "estilo": "cartao",
+          "titulo": "Interação de *mão*",
+          "texto": "Libera no capítulo 2",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:jason lucia conversando perto",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Outro detalhe: no carro, toca esquerda ou direita no direcional pra ligar a seta. Um jogador diz que ela se desliga sozinha depois da curva.",
+          "estilo": "cartao",
+          "titulo": "Seta no *direcional*",
+          "texto": "Esquerda ou direita",
+          "selo": "relato",
+          "fonte": "GGRecon, 27/11/2026",
+          "fonte_url": "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+          "fundo_clipe": "busca:carro curva avenida noite luzes",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "cta",
+          "narracao": "Manda pro parceiro que esquece da seta. Amanhã, mais um truque que o jogo não conta, segue pra não perder. Você usa a seta no jogo?",
+          "estilo": "cartao",
+          "titulo": "Você usa a *seta*?",
+          "texto": "Conta aqui",
+          "selo": null,
+          "fundo_clipe": "busca:lucia sorrindo close noite",
+          "midia_terceiros": true,
+          "credito": "Imagens: Rockstar Games"
+        }
+      ],
+      "notas_revisao": "RELATO: GGRecon (27/11/2026), aberto nesta execução; dicas reportadas por jogadores, sem fonte oficial. Cumpre a promessa de ontem (mais um truque). Game Awards já foi coberto em 10 a 16/12; Nexus Mods/mods fora por regra.",
+      "chamada_seguir": "Amanhã: mais um truque que o jogo não conta"
     }
   ]
 }

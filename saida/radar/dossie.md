@@ -5,6 +5,77 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
+### blog.playstation.com (2026-12-18), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
+
+Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+BelieveInFate shared Jason and Lucia taking in a Leonida sunset
+NicoIsHereDude shared Jason and Lucia dancing in the club
+PhotoModeColin shared Lucia and Jason masks up in front of their pink car
+screengrape shared Lucia and Jason hugging in front of a burning plane
+_szilard77 shares Jason and Lucia with long hair under club lights
+fz_vp23 shares Jason driving while Lucia leans out the window
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
+The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+David Poole Social Media Specialist, Capcom
+Matt Beckett Product Marketing Manager, Secret Mode
+John Vega Head of Independent Partner Relations, SIE
+Takashi Kimura Social Media and Community Manager, Aniplex
+Nick Maguire VP, Global Services, Global Sales and Business Operations, SIE
+
+### blog.playstation.com (2026-12-18), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
+
+Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+BelieveInFate shared Jason and Lucia taking in a Leonida sunset
+NicoIsHereDude shared Jason and Lucia dancing in the club
+PhotoModeColin shared Lucia and Jason masks up in front of their pink car
+screengrape shared Lucia and Jason hugging in front of a burning plane
+_szilard77 shares Jason and Lucia with long hair under club lights
+fz_vp23 shares Jason driving while Lucia leans out the window
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
+The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+David Poole Social Media Specialist, Capcom
+Matt Beckett Product Marketing Manager, Secret Mode
+John Vega Head of Independent Partner Relations, SIE
+Takashi Kimura Social Media and Community Manager, Aniplex
+Nick Maguire VP, Global Services, Global Sales and Business Operations, SIE
+
+### blog.playstation.com (2026-12-18), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
+
+Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+BelieveInFate shared Jason and Lucia taking in a Leonida sunset
+NicoIsHereDude shared Jason and Lucia dancing in the club
+PhotoModeColin shared Lucia and Jason masks up in front of their pink car
+screengrape shared Lucia and Jason hugging in front of a burning plane
+_szilard77 shares Jason and Lucia with long hair under club lights
+fz_vp23 shares Jason driving while Lucia leans out the window
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
+The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+David Poole Social Media Specialist, Capcom
+Matt Beckett Product Marketing Manager, Secret Mode
+John Vega Head of Independent Partner Relations, SIE
+Takashi Kimura Social Media and Community Manager, Aniplex
+Nick Maguire VP, Global Services, Global Sales and Business Operations, SIE
+
+Outras manchetes: Share of the Week: Grand Theft Auto VI – Jason and Lucia | Share of the Week: Grand Theft Auto VI
+
+
+## Assunto 2
+
 ### Rockstar Games (2026-12-16), selo sugerido confirmado
 Manchete: Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games
 Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2E5Nk4zRmpBZGVNTWRKYlYwVWtUZVV6eHZPWkhTYnpJMC1zSkIwNUlNRnhfWC1JdVE2UjFNaC13M0lLUEFmc082eFFEZDNmRHV6eHhhcXB0UnhWY3NnLVBPTGR4WWFyME01SElrTGZLcWJ1ZEpERDNqQjJzLUo1T0lSZ19HZl9hWHJOX1RrS1VYMmw3VUtueDN6ck1DeUx4VFZPNmxyS3FiWGJoQzhHRVVVY1FpVHc?oc=5
@@ -26,77 +97,19 @@ Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2E5Nk4zRmpBZGVNTWRKY
 Outras manchetes: Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games | Grand Theft Auto: Episodes from Liberty City - Princess Robot Bubblegum - Rockstar Games
 
 
-## Assunto 2
-
-### blog.playstation.com (2026-12-18), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
-
-Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-BelieveInFate shared Jason and Lucia taking in a Leonida sunset
-NicoIsHereDude shared Jason and Lucia dancing in the club
-PhotoModeColin shared Lucia and Jason masks up in front of their pink car
-screengrape shared Lucia and Jason hugging in front of a burning plane
-_szilard77 shares Jason and Lucia with long hair under club lights
-fz_vp23 shares Jason driving while Lucia leans out the window
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
-The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-David Poole Social Media Specialist, Capcom
-Matt Beckett Product Marketing Manager, Secret Mode
-John Vega Head of Independent Partner Relations, SIE
-Takashi Kimura Social Media and Community Manager, Aniplex
-Nick Maguire VP, Global Services, Global Sales and Business Operations, SIE
-
-### blog.playstation.com (2026-12-18), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
-
-Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-BelieveInFate shared Jason and Lucia taking in a Leonida sunset
-NicoIsHereDude shared Jason and Lucia dancing in the club
-PhotoModeColin shared Lucia and Jason masks up in front of their pink car
-screengrape shared Lucia and Jason hugging in front of a burning plane
-_szilard77 shares Jason and Lucia with long hair under club lights
-fz_vp23 shares Jason driving while Lucia leans out the window
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
-The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-David Poole Social Media Specialist, Capcom
-Matt Beckett Product Marketing Manager, Secret Mode
-John Vega Head of Independent Partner Relations, SIE
-Takashi Kimura Social Media and Community Manager, Aniplex
-Nick Maguire VP, Global Services, Global Sales and Business Operations, SIE
-
-### blog.playstation.com (2026-12-11), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI
-Link: https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/
-
-Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-SheikhSadi80 shared Lucia and Jason at a yacht party
-Photomode_Raro shared Jason and Lucia riding away on a motorcycle
-adambomb2mk shared Jason walking away from a plane
-KintsugiRonin shared Brian’s plane flying near a jet
-lilactric_ shares Lucia posed near a pink sportscar
-lets_gaming.vp shares Lucia and Jason riding alongside the sun
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Grand Theft Auto VI – Jason and LuciaSUBMIT BY: 11:59 PM PT on December 16, 2026
-Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-David Poole Social Media Specialist, Capcom
-Matt Beckett Product Marketing Manager, Secret Mode
-John Vega Head of Independent Partner Relations, SIE
-Takashi Kimura Social Media and Community Manager, Aniplex
-Nick Maguire VP, Global Services, Global Sales and Business Operations, SIE
-
-Outras manchetes: Share of the Week: Grand Theft Auto VI | Share of the Week: Grand Theft Auto VI
-
-
 ## Assunto 3
+
+### PlayStation.Blog (2026-12-18), selo sugerido confirmado
+Manchete: PS Blog Game of the Year 2026: The Winners - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQYW5UUGhPNVZETjVtMHVyWHl5Q3oxdGR3anBpQktIdi1LakVJSnpHTk55bVFrZU1keXR2MTJVX091TlhqbFUzdU9SYS1NbVF0aEwwSGFiYVpVNE5ESmFaVVUxVENfWFpjS0RJTk5nU0RzMVJOS3pqWWU1SVh6enNrbzhCdksxcjFSZUE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### PlayStation.Blog (2026-12-18), selo sugerido confirmado
+Manchete: PS Blog Game of the Year 2026: The Winners - PlayStation.Blog
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQYW5UUGhPNVZETjVtMHVyWHl5Q3oxdGR3anBpQktIdi1LakVJSnpHTk55bVFrZU1keXR2MTJVX091TlhqbFUzdU9SYS1NbVF0aEwwSGFiYVpVNE5ESmFaVVUxVENfWFpjS0RJTk5nU0RzMVJOS3pqWWU1SVh6enNrbzhCdksxcjFSZUE?oc=5
+
+(só a manchete: a matéria não abriu)
 
 ### PlayStation.Blog (2026-12-18), selo sugerido confirmado
 Manchete: PS Blog Game of the Year 2026: The Winners - PlayStation.Blog
@@ -148,7 +161,7 @@ Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtTzhkVnJHdXRUVmhiRkJvS
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 Sweeps The Game Awards 2026 - Yahoo Tech | GTA 6 Sweeps The Game Awards 2026 - Yahoo Tech
+Outras manchetes: Slideshow: The Game Awards 2026 - IGN | Slideshow: The Game Awards 2026 - IGN
 
 
 ## Assunto 6
@@ -217,4 +230,4 @@ Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTl2U2NHSFR5OE1DR1AyZ
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Game Awards 2026 bate recorde com 205 milhões de visualizações ao vivo - Olhar Digital | The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
+Outras manchetes: The Game Awards 2026 Sets Record With 205 Million Livestreams - VGChartz | The Game Awards 2026 Sets Record With 205 Million Livestreams - VGChartz
