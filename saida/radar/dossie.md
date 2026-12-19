@@ -5,25 +5,25 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### Future Behind (2026-12-18), selo sugerido rumor
-Manchete: GTA 6 vence nove prémios Platinum no PS Blog Game of the Year 2026 - Future Behind
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucnhGOWlNaVdKVTR0UW55M3lsVEJtNFhFUi1iY0tta1RNLTNkYXRieWdGbnh0MXVFS09hWEpOaUFyOEFORFNhLUprQTRTV2YxM2hXS2JrRlotWnRLSHQyYm9ocGVSUlQ0TFR4Szd6ZzJSUVhvWjlCYTAxcy05UEk?oc=5
+### Readers Fusion (2026-12-19), selo sugerido rumor
+Manchete: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPZXBVYUR2UExKRkFWejFKZlNia0JqbUN5Z1RPNGJvR2Mxa2pmSGhCSFRVN1ZQMzVSUXN2Rkp1dWVoenVHR2lWdDU3aTAwYkIxZWpzd3M2N3E4ZlltWnYybC1KcEFNM3JDMnVLYVVQNzFrTGhQaWJNellJYjlqMXBkS004ek10ZkF1R3dVNElINXNiRm1Lam1MQmVib05zUQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Future Behind (2026-12-18), selo sugerido rumor
-Manchete: GTA 6 vence nove prémios Platinum no PS Blog Game of the Year 2026 - Future Behind
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucnhGOWlNaVdKVTR0UW55M3lsVEJtNFhFUi1iY0tta1RNLTNkYXRieWdGbnh0MXVFS09hWEpOaUFyOEFORFNhLUprQTRTV2YxM2hXS2JrRlotWnRLSHQyYm9ocGVSUlQ0TFR4Szd6ZzJSUVhvWjlCYTAxcy05UEk?oc=5
+### TechJuice (2026-12-19), selo sugerido rumor
+Manchete: The Game Awards 2026 Complete Winners List! - TechJuice
+Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE50ZUZRLUlxdUplREg2SkVCNHhodncxWnV3RVY5WG5POXRSWTNTSG5JYk9NTURKZFJXVnNiLU1nbkI1Q3QxRUw3UkloOXM0bWNxSEdpYzZPSHhhblZMcXluRGJUQnUwdDVIdHNDcW9JcUNCN2hueFV3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Future Behind (2026-12-18), selo sugerido rumor
-Manchete: GTA 6 vence nove prémios Platinum no PS Blog Game of the Year 2026 - Future Behind
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucnhGOWlNaVdKVTR0UW55M3lsVEJtNFhFUi1iY0tta1RNLTNkYXRieWdGbnh0MXVFS09hWEpOaUFyOEFORFNhLUprQTRTV2YxM2hXS2JrRlotWnRLSHQyYm9ocGVSUlQ0TFR4Szd6ZzJSUVhvWjlCYTAxcy05UEk?oc=5
+### Gamers Heroes (2026-12-18), selo sugerido rumor
+Manchete: Resident Evil: Requiem Wins Grand Game Awards 2026 Grand Game of the Year Winner - Gamers Heroes
+Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNODdZUl9saFVKMktKNTVRM1YtMWpyUWJzLVZjT2tyS1gxbkRQY1NyUml4cjFiRXVSVWVkQ2xNc3RXSjVwWVJFanVjMkVMTm9MSi1ybDhMM3VGSjFVbmtCUVR4UHFvaUlMV3Y3NnhvZ01yMGpLTlVFRVRTdWdlV2QyTDN5YU1oVUhwZGxNbkZJX291ZFhkdEQyS2lWUzZsbTA1S3hiZkVjNW5KMFBZX21WY0NqN1FlQW5nbEQ2anRR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 vence nove prémios Platinum no PS Blog Game of the Year 2026 - Future Behind | GTA 6 vence nove prémios Platinum no PS Blog Game of the Year 2026 - Future Behind
+Outras manchetes: Resident Evil: Requiem Wins Grand Game Awards 2026 Grand Game of the Year Winner - Gamers Heroes | Resident Evil: Requiem Wins Grand Game Awards 2026 Grand Game of the Year Winner - Gamers Heroes
 
 
 ## Assunto 2
@@ -171,68 +171,68 @@ Outras manchetes: Cyberpunk: Night City Stories - Official Announcement Trailer 
 
 ## Assunto 6
 
-### shattered.io (2026-12-18), selo sugerido rumor
-Manchete: KOTOR Remake Nearly Cut From Game Awards After 1 Leak - shattered.io
-Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxQQl9aa3VTRDF0X081QWdaeFVUdGNxc19Gbkl2NVM2MjBfZThSbUhaa1M3SkRndm5xOFdqWFgtakQ4Q1lXUHlmZFRxVGhKM3pWNXhndGZZT1JiNm4tWTJodmY5TFlDdU52U0I0RlB0S1FfeFVIcl9rcHRrVXQ0S2RLU3h6aE1peExOYWt1SGtpRFFCUQ?oc=5
+### IGN (2026-12-19), selo sugerido relato
+Manchete: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTNkemJ1NGZWLU5QdzNUMHJGcExiYjNBR216aEkzUXI0MTZVWUdFaEVwd1FGLVhDa2J2WUxXTnlMLUxTNkRVZWhlYWROUmFXS05HLVhrQnpfN0t4cnk4ODhkem0wS09Yc1YwVHppeFp1Q00zeWNaamE5bXdsaUZUREQ3TS1sUmlKQkE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### shattered.io (2026-12-18), selo sugerido rumor
-Manchete: KOTOR Remake Nearly Cut From Game Awards After 1 Leak - shattered.io
-Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxQQl9aa3VTRDF0X081QWdaeFVUdGNxc19Gbkl2NVM2MjBfZThSbUhaa1M3SkRndm5xOFdqWFgtakQ4Q1lXUHlmZFRxVGhKM3pWNXhndGZZT1JiNm4tWTJodmY5TFlDdU52U0I0RlB0S1FfeFVIcl9rcHRrVXQ0S2RLU3h6aE1peExOYWt1SGtpRFFCUQ?oc=5
+### IGN India (2026-12-19), selo sugerido relato
+Manchete: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India
+Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUFtMGpoa1Q2UmRLZjhVaWFuemNub3B3d1hUUEJReVBJU1lYS1pTMUR1clRQNkNGREMxNVVnbFVpeDNFcEZXeGpEN3ZTNDU2ZGNnVDNKdEFNYzl6eFdtWW5JM0tfMDdXbzF4cWtrRHZrZFdKaVZQUjRmZERuclZuMHAwcVdaekI3RExzSVlwclZYc29KU0RPSHhHQnV0X0xRbDhz?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### shattered.io (2026-12-18), selo sugerido rumor
-Manchete: KOTOR Remake Nearly Cut From Game Awards After 1 Leak - shattered.io
-Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxQQl9aa3VTRDF0X081QWdaeFVUdGNxc19Gbkl2NVM2MjBfZThSbUhaa1M3SkRndm5xOFdqWFgtakQ4Q1lXUHlmZFRxVGhKM3pWNXhndGZZT1JiNm4tWTJodmY5TFlDdU52U0I0RlB0S1FfeFVIcl9rcHRrVXQ0S2RLU3h6aE1peExOYWt1SGtpRFFCUQ?oc=5
+### IGN India (2026-12-19), selo sugerido relato
+Manchete: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India
+Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUFtMGpoa1Q2UmRLZjhVaWFuemNub3B3d1hUUEJReVBJU1lYS1pTMUR1clRQNkNGREMxNVVnbFVpeDNFcEZXeGpEN3ZTNDU2ZGNnVDNKdEFNYzl6eFdtWW5JM0tfMDdXbzF4cWtrRHZrZFdKaVZQUjRmZERuclZuMHAwcVdaekI3RExzSVlwclZYc29KU0RPSHhHQnV0X0xRbDhz?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: KOTOR Remake Nearly Cut From Game Awards After 1 Leak - shattered.io | KOTOR Remake Nearly Cut From Game Awards After 1 Leak - shattered.io
+Outras manchetes: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India | GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India
 
 
 ## Assunto 7
 
-### KitGuru (2026-12-18), selo sugerido rumor
-Manchete: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1pRW5YMy1EZFlEa2hZWTRWQ3p3RWNrY1NJWjJfQWFfQ1REV1JCT2pRQkE0dElEaGg5bkRlTHNLNVFCR2NSY1oxZm9hRHNQTUpNcldDbjc3YUMtVkR5cy1XalAyYjNWWnBrRW1wZHdBSkFvTmsxM0E0c1Nxc1lUeW1MSXpGR050YXFRVmZnNFJIdHRoQVFnRXZubTRXdlpCX25rZWxfV1p5LUM0V0YzV0l3V1Mzemc?oc=5
+### shattered.io (2026-12-19), selo sugerido rumor
+Manchete: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JmSjFza2NBbVg0T0YxN0hRTVRuVDRWZWRVVkNlQXZiRUw5OXJWZjRBRGE3WTB6V2lCWHRCR2hDbGc3dXJwY1loSGE3aUFZd2hPUF9Ua09SdHdFMGk3ay1PWDdaWHZoYTdtRk5lVTM5c3puLWFfeXA1dV9lVXFaTHRIZ0dNeVQ2OTRQbmNJZ2pmUWd4WS0zbFRR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### KitGuru (2026-12-18), selo sugerido rumor
-Manchete: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1pRW5YMy1EZFlEa2hZWTRWQ3p3RWNrY1NJWjJfQWFfQ1REV1JCT2pRQkE0dElEaGg5bkRlTHNLNVFCR2NSY1oxZm9hRHNQTUpNcldDbjc3YUMtVkR5cy1XalAyYjNWWnBrRW1wZHdBSkFvTmsxM0E0c1Nxc1lUeW1MSXpGR050YXFRVmZnNFJIdHRoQVFnRXZubTRXdlpCX25rZWxfV1p5LUM0V0YzV0l3V1Mzemc?oc=5
+### shattered.io (2026-12-19), selo sugerido rumor
+Manchete: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JmSjFza2NBbVg0T0YxN0hRTVRuVDRWZWRVVkNlQXZiRUw5OXJWZjRBRGE3WTB6V2lCWHRCR2hDbGc3dXJwY1loSGE3aUFZd2hPUF9Ua09SdHdFMGk3ay1PWDdaWHZoYTdtRk5lVTM5c3puLWFfeXA1dV9lVXFaTHRIZ0dNeVQ2OTRQbmNJZ2pmUWd4WS0zbFRR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### KitGuru (2026-12-18), selo sugerido rumor
-Manchete: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1pRW5YMy1EZFlEa2hZWTRWQ3p3RWNrY1NJWjJfQWFfQ1REV1JCT2pRQkE0dElEaGg5bkRlTHNLNVFCR2NSY1oxZm9hRHNQTUpNcldDbjc3YUMtVkR5cy1XalAyYjNWWnBrRW1wZHdBSkFvTmsxM0E0c1Nxc1lUeW1MSXpGR050YXFRVmZnNFJIdHRoQVFnRXZubTRXdlpCX25rZWxfV1p5LUM0V0YzV0l3V1Mzemc?oc=5
+### shattered.io (2026-12-19), selo sugerido rumor
+Manchete: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JmSjFza2NBbVg0T0YxN0hRTVRuVDRWZWRVVkNlQXZiRUw5OXJWZjRBRGE3WTB6V2lCWHRCR2hDbGc3dXJwY1loSGE3aUFZd2hPUF9Ua09SdHdFMGk3ay1PWDdaWHZoYTdtRk5lVTM5c3puLWFfeXA1dV9lVXFaTHRIZ0dNeVQ2OTRQbmNJZ2pmUWd4WS0zbFRR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru | The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
+Outras manchetes: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io | Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
 
 
 ## Assunto 8
 
-### Mashable (2026-12-19), selo sugerido rumor
-Manchete: How to watch The Game Awards 2026 live: 'GTA 6' leads with 9 nominations - Mashable
-Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFBSSGt4NTloUWxYZnh2dXVIY0VPbnlyN1hjeUhwc2lOa2ZWRzlZaV9USHA0SmVYRXhPWm9Bb2dfYWh6WXVKQW1sU0VkN0FuT1pQSE1OWlpkSHlWSVAxdmt0b1VQcXQxbS1VeXliaVVnbDlCNVp1RjdONFpUVmJ6QQ?oc=5
+### eTeknix (2026-12-19), selo sugerido rumor
+Manchete: The Game Awards 2026: Every Game Revealed - eTeknix
+Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeHExRzN6bDhCaTJ2M05xR1FxcnpxY2xxLUhkZFlXX3V1UEtPOUZpZ0M4Yy1Ccm40MGpQRXZQQmpkS2ZkZFBLZU9BOXg4TGV1MVE2RjFXT1pKX0dZdld5VEZma01RTnRfQWJhUjV3OXhlOWs?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Mashable (2026-12-18), selo sugerido rumor
-Manchete: How to watch The Game Awards 2026 live: 'GTA 6' leads with 9 nominations - Mashable
-Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFBSSGt4NTloUWxYZnh2dXVIY0VPbnlyN1hjeUhwc2lOa2ZWRzlZaV9USHA0SmVYRXhPWm9Bb2dfYWh6WXVKQW1sU0VkN0FuT1pQSE1OWlpkSHlWSVAxdmt0b1VQcXQxbS1VeXliaVVnbDlCNVp1RjdONFpUVmJ6QQ?oc=5
+### A 90s Kid (2026-12-19), selo sugerido rumor
+Manchete: Spyro: A Realm Beyond Officially Revealed at The Game Awards 2026 - A 90s Kid
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTFAxakVuYUZfR0Judi1jODVkdUF2RmxrRzZJbl9vZkxha0Y4ODV5MU9RY3JpWWVZQ0FRTWhoNHAwUXR0VVVXVWo1dW9HR1duN1JMXzJLdFUxNmZOZXRNRGdWbjNfaVpkQ2lmRGt3TFd6M1BYQQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Mashable (2026-12-18), selo sugerido rumor
-Manchete: How to watch The Game Awards 2026 live: 'GTA 6' leads with 9 nominations - Mashable
-Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFBSSGt4NTloUWxYZnh2dXVIY0VPbnlyN1hjeUhwc2lOa2ZWRzlZaV9USHA0SmVYRXhPWm9Bb2dfYWh6WXVKQW1sU0VkN0FuT1pQSE1OWlpkSHlWSVAxdmt0b1VQcXQxbS1VeXliaVVnbDlCNVp1RjdONFpUVmJ6QQ?oc=5
+### A 90s Kid (2026-12-19), selo sugerido rumor
+Manchete: Spyro: A Realm Beyond Officially Revealed at The Game Awards 2026 - A 90s Kid
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTFAxakVuYUZfR0Judi1jODVkdUF2RmxrRzZJbl9vZkxha0Y4ODV5MU9RY3JpWWVZQ0FRTWhoNHAwUXR0VVVXVWo1dW9HR1duN1JMXzJLdFUxNmZOZXRNRGdWbjNfaVpkQ2lmRGt3TFd6M1BYQQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: How to watch The Game Awards 2026 live: 'GTA 6' leads with 9 nominations - Mashable | How to watch The Game Awards 2026 live: 'GTA 6' leads with 9 nominations - Mashable
+Outras manchetes: Spyro: A Realm Beyond Officially Revealed at The Game Awards 2026 - A 90s Kid | Spyro: A Realm Beyond Officially Revealed at The Game Awards 2026 - A 90s Kid
