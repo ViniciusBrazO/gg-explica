@@ -3869,5 +3869,49 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-19T17:13"
+  },
+  "2026-12-20|radar_2026-12-20_emerus_reel": {
+    "data": "2026-12-20",
+    "horario": "09:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@511.2",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1173.8",
+      "clipes/oficial/screenshots/Port_Gellhorn_05.jpg",
+      "clipes/oficial/screenshots/Port_Gellhorn_03.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@347.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1562.0",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_VAPID_BUGGY_02.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_STOCK_305_04.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_ELECTRIC_FANG_01.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_VAPID_BUGGY_04.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_02_square.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_05.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-20T07:13"
+  },
+  "2026-12-20|radar_2026-12-20_carro_apreendido_reel": {
+    "data": "2026-12-20",
+    "horario": "12:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1309.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@291.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@544.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@667.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1111.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@639.3",
+      "clipes/oficial/artes_e_wallpapers/Vice_City_Postcard_landscape.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@232.6",
+      "clipes/oficial/screenshots/Lucia_Caminos_12.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_03.jpg",
+      "clipes/oficial/screenshots/Jason_and_Lucia_10.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@653.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@656.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@653.5"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-20T07:15"
   }
 }

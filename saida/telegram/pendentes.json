@@ -1418,5 +1418,21 @@
     "situacao": "agendado",
     "message_id": 1344,
     "enviado": "2026-12-19T17:13:29.646209"
+  },
+  "1f77e6ae25": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-20_gg_explica.json",
+    "video": "radar_2026-12-20_emerus_reel",
+    "impressao": "4f5ea6052352",
+    "situacao": "agendado",
+    "message_id": 1349,
+    "enviado": "2026-12-20T07:13:55.905747"
+  },
+  "f52a847eb3": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-20_gg_explica.json",
+    "video": "radar_2026-12-20_carro_apreendido_reel",
+    "impressao": "3c7b869aef24",
+    "situacao": "agendado",
+    "message_id": 1350,
+    "enviado": "2026-12-20T07:15:52.019409"
   }
 }
