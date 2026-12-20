@@ -3913,5 +3913,29 @@
     ],
     "estilo_capa": "faixa",
     "registrado": "2026-12-20T07:15"
+  },
+  "2026-12-20|radar_2026-12-20_fugir_policia_reel": {
+    "data": "2026-12-20",
+    "horario": "19:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1395.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1366.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1388.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@155.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@624.6",
+      "clipes/oficial/screenshots/Grassrivers_07.jpg",
+      "clipes/oficial/screenshots/Grassrivers_05.jpg",
+      "clipes/oficial/screenshots/Grassrivers_01.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1282.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@177.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@676.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@681.3",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_STOCK_305_02.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_VAPID_BUGGY_01.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_03.jpg"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-20T17:13"
   }
 }

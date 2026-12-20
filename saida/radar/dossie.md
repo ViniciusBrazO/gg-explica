@@ -11,19 +11,19 @@ Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPZXBVYUR2UExKRkFWejFKZ
 
 (só a manchete: a matéria não abriu)
 
-### Readers Fusion (2026-12-19), selo sugerido rumor
-Manchete: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPZXBVYUR2UExKRkFWejFKZlNia0JqbUN5Z1RPNGJvR2Mxa2pmSGhCSFRVN1ZQMzVSUXN2Rkp1dWVoenVHR2lWdDU3aTAwYkIxZWpzd3M2N3E4ZlltWnYybC1KcEFNM3JDMnVLYVVQNzFrTGhQaWJNellJYjlqMXBkS004ek10ZkF1R3dVNElINXNiRm1Lam1MQmVib05zUQ?oc=5
+### www.kotaworld.it (2026-12-20), selo sugerido rumor
+Manchete: Golden Cat Awards 2026: GTA 6 is the Game of the Year, here are all the winners - www.kotaworld.it
+Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTzBrTEVuczBIVDZyS2RPTklwcVkzaTgzVzJuWHI2b25vZ09lSENEdHRsTmMtVTh4Rjh0Tlp0YjlnWE9ZN2gyYXhHNnpmeDFwR3JGQ1lLcGExMUZJLVVhXzFHazJnSDJLZHdJTjZNMWI3UEdPY2piVDJROHlWNlNURlRzWWNxYWhqUk01Zkc1U1Y0NXJZT0JRTFJwTHU5eElVT0JVVDNoT2I4d0t0TVNOeXlUV05pcnVDNEN3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Readers Fusion (2026-12-19), selo sugerido rumor
-Manchete: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPZXBVYUR2UExKRkFWejFKZlNia0JqbUN5Z1RPNGJvR2Mxa2pmSGhCSFRVN1ZQMzVSUXN2Rkp1dWVoenVHR2lWdDU3aTAwYkIxZWpzd3M2N3E4ZlltWnYybC1KcEFNM3JDMnVLYVVQNzFrTGhQaWJNellJYjlqMXBkS004ek10ZkF1R3dVNElINXNiRm1Lam1MQmVib05zUQ?oc=5
+### Around Prague (2026-12-20), selo sugerido rumor
+Manchete: Who Won The Game Awards 2026? GTA VI Takes Game of the Year With Eight Wins - Around Prague
+Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNMEZ1YXVkTkhGYUF4V2NGOFROR3R2QWNqU2Y4cnk5TFE5cGl5UTRvVXlOZmFpSnczdHVMNGZFLUZ1Qk1lZERsZ0syajEtTm9UX1dENGpqVDZjMVBvNjZFNEZfSnFfNDFRWE1JY1lBZmd0TWpINEpUb0pFQWhxSVduS0V1RWJ6c0NIRHp0NDc0UGVZV1N0aGd5TUx5UUpwbjZrSkU3WlFlVEphRmRJd2c?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion | The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
+Outras manchetes: Who Won The Game Awards 2026? GTA VI Takes Game of the Year With Eight Wins - Around Prague | Who Won The Game Awards 2026? GTA VI Takes Game of the Year With Eight Wins - Around Prague
 
 
 ## Assunto 2
@@ -154,13 +154,13 @@ Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeHExRzN6bDhCaTJ2M05xR
 
 (só a manchete: a matéria não abriu)
 
-### eTeknix (2026-12-19), selo sugerido rumor
+### eTeknix (2026-12-20), selo sugerido rumor
 Manchete: The Game Awards 2026: Every Game Revealed - eTeknix
 Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeHExRzN6bDhCaTJ2M05xR1FxcnpxY2xxLUhkZFlXX3V1UEtPOUZpZ0M4Yy1Ccm40MGpQRXZQQmpkS2ZkZFBLZU9BOXg4TGV1MVE2RjFXT1pKX0dZdld5VEZma01RTnRfQWJhUjV3OXhlOWs?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### eTeknix (2026-12-19), selo sugerido rumor
+### eTeknix (2026-12-20), selo sugerido rumor
 Manchete: The Game Awards 2026: Every Game Revealed - eTeknix
 Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeHExRzN6bDhCaTJ2M05xR1FxcnpxY2xxLUhkZFlXX3V1UEtPOUZpZ0M4Yy1Ccm40MGpQRXZQQmpkS2ZkZFBLZU9BOXg4TGV1MVE2RjFXT1pKX0dZdld5VEZma01RTnRfQWJhUjV3OXhlOWs?oc=5
 
