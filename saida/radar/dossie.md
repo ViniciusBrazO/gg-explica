@@ -1,9 +1,15 @@
-# Dossiê do radar (20/12/2026)
+# Dossiê do radar (21/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
 
 ## Assunto 1
+
+### Readers Fusion (2026-12-21), selo sugerido rumor
+Manchete: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPZXBVYUR2UExKRkFWejFKZlNia0JqbUN5Z1RPNGJvR2Mxa2pmSGhCSFRVN1ZQMzVSUXN2Rkp1dWVoenVHR2lWdDU3aTAwYkIxZWpzd3M2N3E4ZlltWnYybC1KcEFNM3JDMnVLYVVQNzFrTGhQaWJNellJYjlqMXBkS004ek10ZkF1R3dVNElINXNiRm1Lam1MQmVib05zUQ?oc=5
+
+(só a manchete: a matéria não abriu)
 
 ### Readers Fusion (2026-12-20), selo sugerido rumor
 Manchete: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
@@ -11,19 +17,13 @@ Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPZXBVYUR2UExKRkFWejFKZ
 
 (só a manchete: a matéria não abriu)
 
-### www.kotaworld.it (2026-12-20), selo sugerido rumor
-Manchete: Golden Cat Awards 2026: GTA 6 is the Game of the Year, here are all the winners - www.kotaworld.it
-Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTzBrTEVuczBIVDZyS2RPTklwcVkzaTgzVzJuWHI2b25vZ09lSENEdHRsTmMtVTh4Rjh0Tlp0YjlnWE9ZN2gyYXhHNnpmeDFwR3JGQ1lLcGExMUZJLVVhXzFHazJnSDJLZHdJTjZNMWI3UEdPY2piVDJROHlWNlNURlRzWWNxYWhqUk01Zkc1U1Y0NXJZT0JRTFJwTHU5eElVT0JVVDNoT2I4d0t0TVNOeXlUV05pcnVDNEN3?oc=5
+### Readers Fusion (2026-12-20), selo sugerido rumor
+Manchete: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPZXBVYUR2UExKRkFWejFKZlNia0JqbUN5Z1RPNGJvR2Mxa2pmSGhCSFRVN1ZQMzVSUXN2Rkp1dWVoenVHR2lWdDU3aTAwYkIxZWpzd3M2N3E4ZlltWnYybC1KcEFNM3JDMnVLYVVQNzFrTGhQaWJNellJYjlqMXBkS004ek10ZkF1R3dVNElINXNiRm1Lam1MQmVib05zUQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Around Prague (2026-12-20), selo sugerido rumor
-Manchete: Who Won The Game Awards 2026? GTA VI Takes Game of the Year With Eight Wins - Around Prague
-Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNMEZ1YXVkTkhGYUF4V2NGOFROR3R2QWNqU2Y4cnk5TFE5cGl5UTRvVXlOZmFpSnczdHVMNGZFLUZ1Qk1lZERsZ0syajEtTm9UX1dENGpqVDZjMVBvNjZFNEZfSnFfNDFRWE1JY1lBZmd0TWpINEpUb0pFQWhxSVduS0V1RWJ6c0NIRHp0NDc0UGVZV1N0aGd5TUx5UUpwbjZrSkU3WlFlVEphRmRJd2c?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Who Won The Game Awards 2026? GTA VI Takes Game of the Year With Eight Wins - Around Prague | Who Won The Game Awards 2026? GTA VI Takes Game of the Year With Eight Wins - Around Prague
+Outras manchetes: The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion | The Game Awards 2026 Winners: Full List as GTA VI Takes Game of the Year - Readers Fusion
 
 
 ## Assunto 2
@@ -102,75 +102,6 @@ Outras manchetes: Share of the Week: Grand Theft Auto VI – Jason and Lucia | S
 
 ## Assunto 3
 
-### IGN (2026-12-18), selo sugerido relato
-Manchete: 'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media - IGN
-Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd2EwOFdjdGdZRVppRXlRT1kyampIeWVoQ1ZKWmpadllMMmQteGJEdUJqUEpXUDJ5UDh5T0htbUQ3NXY3SUVKcUdtYjRJVU9nNjBYQ1NwQjl6VGgzZnVqSVVXajZseWdGekMxLWtoUnFPTy04ZHdmanB0Vm1NLVZUa3c0a05jWU42QU41WXRULXJNMHd2anVCczROOUVUMWRtbVduS2hwaFZHSUhub3hwd3BvdFg3aDkzNkxjbTd2TFVtaXhMNFY1MGhNejc2Q21YZWV5bTJ0d1JnLWc2c3p2a0o0NA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-18), selo sugerido relato
-Manchete: 'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media - IGN
-Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd2EwOFdjdGdZRVppRXlRT1kyampIeWVoQ1ZKWmpadllMMmQteGJEdUJqUEpXUDJ5UDh5T0htbUQ3NXY3SUVKcUdtYjRJVU9nNjBYQ1NwQjl6VGgzZnVqSVVXajZseWdGekMxLWtoUnFPTy04ZHdmanB0Vm1NLVZUa3c0a05jWU42QU41WXRULXJNMHd2anVCczROOUVUMWRtbVduS2hwaFZHSUhub3hwd3BvdFg3aDkzNkxjbTd2TFVtaXhMNFY1MGhNejc2Q21YZWV5bTJ0d1JnLWc2c3p2a0o0NA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-18), selo sugerido relato
-Manchete: 'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media - IGN
-Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd2EwOFdjdGdZRVppRXlRT1kyampIeWVoQ1ZKWmpadllMMmQteGJEdUJqUEpXUDJ5UDh5T0htbUQ3NXY3SUVKcUdtYjRJVU9nNjBYQ1NwQjl6VGgzZnVqSVVXajZseWdGekMxLWtoUnFPTy04ZHdmanB0Vm1NLVZUa3c0a05jWU42QU41WXRULXJNMHd2anVCczROOUVUMWRtbVduS2hwaFZHSUhub3hwd3BvdFg3aDkzNkxjbTd2TFVtaXhMNFY1MGhNejc2Q21YZWV5bTJ0d1JnLWc2c3p2a0o0NA?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: 'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media - IGN | 'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media - IGN
-
-
-## Assunto 4
-
-### IGN (2026-12-19), selo sugerido relato
-Manchete: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN
-Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTNkemJ1NGZWLU5QdzNUMHJGcExiYjNBR216aEkzUXI0MTZVWUdFaEVwd1FGLVhDa2J2WUxXTnlMLUxTNkRVZWhlYWROUmFXS05HLVhrQnpfN0t4cnk4ODhkem0wS09Yc1YwVHppeFp1Q00zeWNaamE5bXdsaUZUREQ3TS1sUmlKQkE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN India (2026-12-19), selo sugerido relato
-Manchete: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India
-Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUFtMGpoa1Q2UmRLZjhVaWFuemNub3B3d1hUUEJReVBJU1lYS1pTMUR1clRQNkNGREMxNVVnbFVpeDNFcEZXeGpEN3ZTNDU2ZGNnVDNKdEFNYzl6eFdtWW5JM0tfMDdXbzF4cWtrRHZrZFdKaVZQUjRmZERuclZuMHAwcVdaekI3RExzSVlwclZYc29KU0RPSHhHQnV0X0xRbDhz?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN India (2026-12-19), selo sugerido relato
-Manchete: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India
-Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUFtMGpoa1Q2UmRLZjhVaWFuemNub3B3d1hUUEJReVBJU1lYS1pTMUR1clRQNkNGREMxNVVnbFVpeDNFcEZXeGpEN3ZTNDU2ZGNnVDNKdEFNYzl6eFdtWW5JM0tfMDdXbzF4cWtrRHZrZFdKaVZQUjRmZERuclZuMHAwcVdaekI3RExzSVlwclZYc29KU0RPSHhHQnV0X0xRbDhz?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India | GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed - IGN India
-
-
-## Assunto 5
-
-### eTeknix (2026-12-20), selo sugerido rumor
-Manchete: The Game Awards 2026: Every Game Revealed - eTeknix
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeHExRzN6bDhCaTJ2M05xR1FxcnpxY2xxLUhkZFlXX3V1UEtPOUZpZ0M4Yy1Ccm40MGpQRXZQQmpkS2ZkZFBLZU9BOXg4TGV1MVE2RjFXT1pKX0dZdld5VEZma01RTnRfQWJhUjV3OXhlOWs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### eTeknix (2026-12-20), selo sugerido rumor
-Manchete: The Game Awards 2026: Every Game Revealed - eTeknix
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeHExRzN6bDhCaTJ2M05xR1FxcnpxY2xxLUhkZFlXX3V1UEtPOUZpZ0M4Yy1Ccm40MGpQRXZQQmpkS2ZkZFBLZU9BOXg4TGV1MVE2RjFXT1pKX0dZdld5VEZma01RTnRfQWJhUjV3OXhlOWs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### eTeknix (2026-12-20), selo sugerido rumor
-Manchete: The Game Awards 2026: Every Game Revealed - eTeknix
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeHExRzN6bDhCaTJ2M05xR1FxcnpxY2xxLUhkZFlXX3V1UEtPOUZpZ0M4Yy1Ccm40MGpQRXZQQmpkS2ZkZFBLZU9BOXg4TGV1MVE2RjFXT1pKX0dZdld5VEZma01RTnRfQWJhUjV3OXhlOWs?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: The Game Awards 2026: Every Game Revealed - eTeknix | The Game Awards 2026: Every Game Revealed - eTeknix
-
-
-## Assunto 6
-
 ### shattered.io (2026-12-19), selo sugerido rumor
 Manchete: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
 Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JmSjFza2NBbVg0T0YxN0hRTVRuVDRWZWRVVkNlQXZiRUw5OXJWZjRBRGE3WTB6V2lCWHRCR2hDbGc3dXJwY1loSGE3aUFZd2hPUF9Ua09SdHdFMGk3ay1PWDdaWHZoYTdtRk5lVTM5c3puLWFfeXA1dV9lVXFaTHRIZ0dNeVQ2OTRQbmNJZ2pmUWd4WS0zbFRR?oc=5
@@ -192,30 +123,53 @@ Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JmSjFza2NBbVg0T0YxN
 Outras manchetes: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io | Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
 
 
-## Assunto 7
+## Assunto 4
 
-### KitGuru (2026-12-18), selo sugerido rumor
-Manchete: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1pRW5YMy1EZFlEa2hZWTRWQ3p3RWNrY1NJWjJfQWFfQ1REV1JCT2pRQkE0dElEaGg5bkRlTHNLNVFCR2NSY1oxZm9hRHNQTUpNcldDbjc3YUMtVkR5cy1XalAyYjNWWnBrRW1wZHdBSkFvTmsxM0E0c1Nxc1lUeW1MSXpGR050YXFRVmZnNFJIdHRoQVFnRXZubTRXdlpCX25rZWxfV1p5LUM0V0YzV0l3V1Mzemc?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### KitGuru (2026-12-18), selo sugerido rumor
-Manchete: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1pRW5YMy1EZFlEa2hZWTRWQ3p3RWNrY1NJWjJfQWFfQ1REV1JCT2pRQkE0dElEaGg5bkRlTHNLNVFCR2NSY1oxZm9hRHNQTUpNcldDbjc3YUMtVkR5cy1XalAyYjNWWnBrRW1wZHdBSkFvTmsxM0E0c1Nxc1lUeW1MSXpGR050YXFRVmZnNFJIdHRoQVFnRXZubTRXdlpCX25rZWxfV1p5LUM0V0YzV0l3V1Mzemc?oc=5
+### IGN Africa (2026-12-19), selo sugerido relato
+Manchete: Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa
+Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuV3V0SU5PZGRVdFBCdW84eDdaai1XcFkybWxUYUxDaHczQWpaMExIekpubUp1LWRieTB3akdKdmVTOTg1RUJOX2NYMmgyNDlLZGNycld2TVhhQQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### KitGuru (2026-12-18), selo sugerido rumor
-Manchete: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
-Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1pRW5YMy1EZFlEa2hZWTRWQ3p3RWNrY1NJWjJfQWFfQ1REV1JCT2pRQkE0dElEaGg5bkRlTHNLNVFCR2NSY1oxZm9hRHNQTUpNcldDbjc3YUMtVkR5cy1XalAyYjNWWnBrRW1wZHdBSkFvTmsxM0E0c1Nxc1lUeW1MSXpGR050YXFRVmZnNFJIdHRoQVFnRXZubTRXdlpCX25rZWxfV1p5LUM0V0YzV0l3V1Mzemc?oc=5
+### IGN Africa (2026-12-19), selo sugerido relato
+Manchete: Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa
+Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuV3V0SU5PZGRVdFBCdW84eDdaai1XcFkybWxUYUxDaHczQWpaMExIekpubUp1LWRieTB3akdKdmVTOTg1RUJOX2NYMmgyNDlLZGNycld2TVhhQQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: The Game Awards 2026 breaks records with over 200 million viewers - KitGuru | The Game Awards 2026 breaks records with over 200 million viewers - KitGuru
+### IGN Africa (2026-12-19), selo sugerido relato
+Manchete: Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa
+Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuV3V0SU5PZGRVdFBCdW84eDdaai1XcFkybWxUYUxDaHczQWpaMExIekpubUp1LWRieTB3akdKdmVTOTg1RUJOX2NYMmgyNDlLZGNycld2TVhhQQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa | Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa
 
 
-## Assunto 8
+## Assunto 5
+
+### Omelete (2026-12-18), selo sugerido relato
+Manchete: C6 Fest 2027 anuncia line-up com Alabama Shakes e Justice, de GTA 6 - Omelete
+Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlBMU1NDT29lc3ZleEhULVg5MWJmX2QxRkRvekhHWTFkUWFGNUJGTF9RakNROG5pemtXaFQtV09kb01lMm5YYUJUQ1hhWkg3VjhXNmxrTmsydWVETHN4TnkzSDIyNE9CVDRYbkNTRHlmR2VOMm1SWUtXcmtrX2d1cVJDWEd6WmtkRGxyc3EtOHdTWExWOUE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Omelete (2026-12-18), selo sugerido relato
+Manchete: C6 Fest 2027 anuncia line-up com Alabama Shakes e Justice, de GTA 6 - Omelete
+Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlBMU1NDT29lc3ZleEhULVg5MWJmX2QxRkRvekhHWTFkUWFGNUJGTF9RakNROG5pemtXaFQtV09kb01lMm5YYUJUQ1hhWkg3VjhXNmxrTmsydWVETHN4TnkzSDIyNE9CVDRYbkNTRHlmR2VOMm1SWUtXcmtrX2d1cVJDWEd6WmtkRGxyc3EtOHdTWExWOUE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Omelete (2026-12-18), selo sugerido relato
+Manchete: C6 Fest 2027 anuncia line-up com Alabama Shakes e Justice, de GTA 6 - Omelete
+Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlBMU1NDT29lc3ZleEhULVg5MWJmX2QxRkRvekhHWTFkUWFGNUJGTF9RakNROG5pemtXaFQtV09kb01lMm5YYUJUQ1hhWkg3VjhXNmxrTmsydWVETHN4TnkzSDIyNE9CVDRYbkNTRHlmR2VOMm1SWUtXcmtrX2d1cVJDWEd6WmtkRGxyc3EtOHdTWExWOUE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: C6 Fest 2027 anuncia line-up com Alabama Shakes e Justice, de GTA 6 - Omelete | C6 Fest 2027 anuncia line-up com Alabama Shakes e Justice, de GTA 6 - Omelete
+
+
+## Assunto 6
 
 ### IGN (2026-12-18), selo sugerido relato
 Manchete: Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026 - IGN
@@ -236,3 +190,21 @@ Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaTdLbGFJcDNOY1d0VGNPV
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026 - IGN | Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026 - IGN
+
+
+## Assunto 7
+
+### Polygon.com (2026-12-21), selo sugerido relato
+Manchete: GTA 6 Alternative Officially Coming Out in January 2027 - Polygon.com
+Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE9pMmpuT21rT3hwU1ZmajVYQ2toRy1pakZLelg0UE80R25zNUUzUlRXbXhnYUMtYUxKZ0h6ZEZ0dDFXNjY2SnhMcEdob1FhVHNoUVlxSk0zUXNsOXpmb19iVVVSUk02YXJJVmlxbzF3NTg0YVJ1Mk5ya3VZTQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 8
+
+### Polygon.com (2026-12-20), selo sugerido relato
+Manchete: The Best Co-Op Game Of the Past 10 Years Officially Returns - Polygon.com
+Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE1OaVBldFplMVBfSm5PcnJ2alhxWlpGdWdZSUdETm1Kdk83ZUI0WmRuMnlBdDdBcDBJVWVfUU1YSE5RbjhVdHdsaGpMNkFxY0VpbVFnZWNzRDJwZHo0d0pmQnphS1RNeG5aQXpBa0hXYw?oc=5
+
+(só a manchete: a matéria não abriu)
