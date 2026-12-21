@@ -562,6 +562,78 @@
       ],
       "notas_revisao": "RELATO: Critical Hits (18/12/2026), aberto nesta execução; guia de imprensa. Missão sem troféu e liberada cedo; sem spoiler de história.",
       "chamada_seguir": "Amanhã: mais um truque pra quem joga"
+    },
+    {
+      "id": "radar_2026-12-21_vida_colete_reel",
+      "serie": "radar",
+      "status": "rascunho",
+      "data": "2026-12-21",
+      "horario": "21:00:00",
+      "formato": "reel",
+      "gerar_reel": true,
+      "plataformas": ["instagram", "facebook"],
+      "legenda_post": "MORRE FÁCIL NO GTA 6? DÁ PRA AUMENTAR A VIDA PRA SEMPRE!\nTreino de força na academia (supino, puxada e levantamento terra) aumenta a barra de vida de forma permanente.\nA vida só volta em parte sozinha: dormir no esconderijo enche tudo, e comida e bebida recuperam um pouco.\nNo colete: segure L1/LB, aperte R1/RB, escolha o colete e confirme com X/A.\nGuia de veículo de imprensa, sem confirmação da Rockstar.\nFonte: Critical Hits, 20/11/2026\nManda pro parceiro que vive morrendo. Academia ou colete primeiro?",
+      "hashtags": [],
+      "publi": false,
+      "voz_ia": true,
+      "cenas": [
+        {
+          "tipo": "gancho",
+          "estilo": "manchete",
+          "kicker": "GTA 6",
+          "narracao": "Morre fácil no GTA 6? Dá pra aumentar sua vida pra sempre.",
+          "titulo": "*Morre fácil* no GTA 6? Aumenta a vida",
+          "texto": "Vida e colete",
+          "selo": "relato",
+          "fonte": "Critical Hits, 20/11/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-se-curar-e-recuperar-vida/",
+          "fundo_clipe": "busca:lucia rosto close",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Na academia, treino de força, tipo supino e levantamento terra, deixa a barra de vida maior de vez.",
+          "titulo": "Academia *aumenta a vida*",
+          "texto": "Treino de força",
+          "selo": "relato",
+          "fonte": "Critical Hits, 20/11/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-se-curar-e-recuperar-vida/",
+          "fundo_clipe": "busca:jason treino academia",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "No meio do tiroteio, o Zombix enche a vida toda. Segura L1 ou LB pra abrir o equipamento.",
+          "titulo": "*Zombix*: vida cheia",
+          "texto": "Segure L1 ou LB",
+          "selo": "relato",
+          "fonte": "Critical Hits, 20/11/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-se-curar-e-recuperar-vida/",
+          "fundo_clipe": "busca:tiroteio arma ação",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Compra colete na Ammu-Nation e guarda os extras no porta-malas do seu carro.",
+          "titulo": "Colete *reserva* no carro",
+          "texto": "Ammu-Nation",
+          "selo": "relato",
+          "fonte": "Critical Hits, 20/11/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-se-curar-e-recuperar-vida/",
+          "fundo_clipe": "busca:carro porta-malas armas",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "cta",
+          "narracao": "Porque morrer custa o dinheiro que você carrega. Manda pro parceiro que vive morrendo. Amanhã eu mostro como ter mais Foco, segue pra não perder.",
+          "titulo": "Academia ou *colete*?",
+          "texto": "Conta aqui",
+          "fundo_clipe": "busca:vice city praia pôr do sol",
+          "credito": "Imagens: Rockstar Games"
+        }
+      ],
+      "notas_revisao": "RELATO: Critical Hits (20/11/2026), aberto nesta execução; guia de imprensa, sem fonte oficial. Promessa de amanhã: como ter mais Foco (fonte: criticalhits.com.br/dicas/grand-theft-auto-6-como-melhorar-forca-cardio-e-foco/, 18/11/2026).",
+      "chamada_seguir": "Amanhã: como ter mais Foco no GTA 6"
     }
   ]
 }
