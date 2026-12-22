@@ -562,6 +562,87 @@
       ],
       "notas_revisao": "RELATO: Critical Hits (24/11/2026), aberto nesta execução; guia de imprensa. A fonte não informa o valor das peças, por isso o post não cita valor.",
       "chamada_seguir": "Quinta: os bônus da semana no GTA Online"
+    },
+    {
+      "id": "radar_2026-12-22_jatinho_reel",
+      "serie": "radar",
+      "status": "rascunho",
+      "data": "2026-12-22",
+      "horario": "19:00:00",
+      "formato": "reel",
+      "gerar_reel": true,
+      "plataformas": ["instagram", "facebook"],
+      "legenda_post": "TEM JATINHO DE GRAÇA NO GTA 6!\nÉ o Buckingham Cellerica Shamal. Jogando de Lucia no Capítulo 3, complete as 5 missões Cellerica de Andy, em modo solo.\nUma delas pede US$ 5.000, mas no fim você recebe US$ 10.000 e o acesso ao jato.\nO avião não aparece? Os próximos objetivos podem levar alguns dias de jogo. Salve e recarregue.\nGuia de veículo de imprensa, sem confirmação da Rockstar.\nFonte: Critical Hits, 18/12/2026\nVocê prefere jatinho ou lancha?",
+      "hashtags": [],
+      "publi": false,
+      "voz_ia": true,
+      "cenas": [
+        {
+          "tipo": "gancho",
+          "estilo": "manchete",
+          "narracao": "Dá pra ganhar um jatinho de graça no GTA 6.",
+          "titulo": "*Jatinho de graça* no GTA 6",
+          "selo": "relato",
+          "fonte": "Critical Hits, 18/12/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-um-jato-particular/",
+          "fundo_clipe": "busca:lucia rosto close dia",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Jogando de Lucia, no Capítulo 3, completa as cinco missões Cellerica de Andy.",
+          "titulo": "*5 missões* com a Lucia",
+          "texto": "Capítulo 3",
+          "selo": "relato",
+          "fonte": "Critical Hits, 18/12/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-um-jato-particular/",
+          "fundo_clipe": "busca:lucia rua vice city",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Uma delas cobra cinco mil dólares, mas no final você recebe dez mil e o jato.",
+          "titulo": "Paga 5 mil, *recebe 10 mil*",
+          "texto": "E ganha o jato",
+          "selo": "relato",
+          "fonte": "Critical Hits, 18/12/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-um-jato-particular/",
+          "fundo_clipe": "busca:dinheiro festa luxo noite",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Ele fica num condomínio fechado ao norte de Belville. Passa escondido pelo guarda do portão, senão ele chama a polícia.",
+          "titulo": "Norte de *Belville*",
+          "texto": "Condomínio fechado",
+          "selo": "relato",
+          "fonte": "Critical Hits, 18/12/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-um-jato-particular/",
+          "fundo_clipe": "busca:leonida mansão paisagem aérea",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "texto",
+          "narracao": "Lá dentro não tem outro guarda: você embarca e decola sem ficar procurado.",
+          "titulo": "Decola *sem estrelas*",
+          "texto": "Sem nível de procurado",
+          "selo": "relato",
+          "fonte": "Critical Hits, 18/12/2026",
+          "fonte_url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-um-jato-particular/",
+          "fundo_clipe": "busca:avião voando céu pôr do sol",
+          "credito": "Imagens: Rockstar Games"
+        },
+        {
+          "tipo": "cta",
+          "narracao": "Manda pro parceiro que vive preso no trânsito. Quinta tem os bônus do GTA Online, então segue pra não perder.",
+          "titulo": "Jatinho ou *lancha*?",
+          "texto": "Conta aqui",
+          "fundo_clipe": "busca:casal lancha mar",
+          "credito": "Imagens: Rockstar Games"
+        }
+      ],
+      "notas_revisao": "RELATO: Critical Hits (18/12/2026), aberto nesta execução; guia de imprensa, sem fonte oficial. 'De graça' = sem comprar o avião: as missões pedem US$ 5.000 e devolvem US$ 10.000. Confira no jogo.",
+      "chamada_seguir": "Quinta: os bônus da semana no GTA Online"
     }
   ]
 }

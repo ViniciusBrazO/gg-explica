@@ -128,6 +128,52 @@ Outras manchetes: BioShock creator says that Grand Theft Auto 6 'clearly knocked
 
 ## Assunto 4
 
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
+Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
+Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Collider (2026-12-22), selo sugerido rumor
+Manchete: Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release - Collider
+Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnBmdkhRSlFFcGk2SFBhaTJxeGo5X0tpbG94M0pjM2JIWm55V2w1SDRtaG9pWjIzd1RBX29GVERlMmNzNERtRnd6ajNDRFdWelRYTnlBRkVvdlZvb291QzFmTkk1WUlSVkVxTkFkLXlBWTBaV29BUnBaRG9jaFBuX3ZEWFphQQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release - Collider | Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release - Collider
+
+
+## Assunto 5
+
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: BioShock’s Best Replacement Officially Releases in 2027 - Polygon.com
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1XZGswZzBZUDMzbXpqVTR1N1pfVVVsYXlRek94NFdGVEtPQThoRk5mbVNxYUE5VHVseXBCVUFJNGRhZy1Xd2F4VjZ1cG85MzNTd20wbTdjU0RlN3ByODl1Zy1YanptMXNvaDI0UXZSUkloUQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: BioShock’s Best Replacement Officially Releases in 2027 - Polygon.com
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1XZGswZzBZUDMzbXpqVTR1N1pfVVVsYXlRek94NFdGVEtPQThoRk5mbVNxYUE5VHVseXBCVUFJNGRhZy1Xd2F4VjZ1cG85MzNTd20wbTdjU0RlN3ByODl1Zy1YanptMXNvaDI0UXZSUkloUQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: BioShock’s Best Replacement Officially Releases in 2027 - Polygon.com
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1XZGswZzBZUDMzbXpqVTR1N1pfVVVsYXlRek94NFdGVEtPQThoRk5mbVNxYUE5VHVseXBCVUFJNGRhZy1Xd2F4VjZ1cG85MzNTd20wbTdjU0RlN3ByODl1Zy1YanptMXNvaDI0UXZSUkloUQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: BioShock’s Best Replacement Officially Releases in 2027 - Polygon.com | BioShock’s Best Replacement Officially Releases in 2027 - Polygon.com
+
+
+## Assunto 6
+
 ### IGN Africa (2026-12-19), selo sugerido relato
 Manchete: Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa
 Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuV3V0SU5PZGRVdFBCdW84eDdaai1XcFkybWxUYUxDaHczQWpaMExIekpubUp1LWRieTB3akdKdmVTOTg1RUJOX2NYMmgyNDlLZGNycld2TVhhQQ?oc=5
@@ -149,7 +195,7 @@ Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuV3V0SU5PZGRVdFBCdW84e
 Outras manchetes: Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa | Slideshow: The Duskbloods Release Date Trailer The Game Awards 2026 - Screenshots - IGN Africa
 
 
-## Assunto 5
+## Assunto 7
 
 ### shattered.io (2026-12-19), selo sugerido rumor
 Manchete: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
@@ -172,7 +218,7 @@ Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JmSjFza2NBbVg0T0YxN
 Outras manchetes: Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io | Game Awards 2026 Viewership: 205M Livestreams, Up 20% - shattered.io
 
 
-## Assunto 6
+## Assunto 8
 
 ### Polygon.com (2026-12-21), selo sugerido relato
 Manchete: The Best Pokémon Game In Years Just Hit Its Lowest Price Ever - Polygon.com
@@ -193,21 +239,3 @@ Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE5DVUI2QWRYbHVERTY0OGYzQ
 (só a manchete: a matéria não abriu)
 
 Outras manchetes: The Best Pokémon Game In Years Just Hit Its Lowest Price Ever - Polygon.com | The Best Pokémon Game In Years Just Hit Its Lowest Price Ever - Polygon.com
-
-
-## Assunto 7
-
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: BioShock’s Best Replacement Officially Releases in 2027 - Polygon.com
-Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1XZGswZzBZUDMzbXpqVTR1N1pfVVVsYXlRek94NFdGVEtPQThoRk5mbVNxYUE5VHVseXBCVUFJNGRhZy1Xd2F4VjZ1cG85MzNTd20wbTdjU0RlN3ByODl1Zy1YanptMXNvaDI0UXZSUkloUQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 8
-
-### Polygon.com (2026-12-21), selo sugerido relato
-Manchete: GTA 6 Alternative Officially Coming Out in January 2027 - Polygon.com
-Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE9pMmpuT21rT3hwU1ZmajVYQ2toRy1pakZLelg0UE80R25zNUUzUlRXbXhnYUMtYUxKZ0h6ZEZ0dDFXNjY2SnhMcEdob1FhVHNoUVlxSk0zUXNsOXpmb19iVVVSUk02YXJJVmlxbzF3NTg0YVJ1Mk5ya3VZTQ?oc=5
-
-(só a manchete: a matéria não abriu)
