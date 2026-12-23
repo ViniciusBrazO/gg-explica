@@ -4109,5 +4109,62 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-22T19:14"
+  },
+  "2026-12-23|radar_2026-12-23_chapeu_arthur_reel": {
+    "data": "2026-12-23",
+    "horario": "09:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@597.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@608.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1238.0",
+      "clipes/oficial/screenshots/Port_Gellhorn_02.jpg",
+      "clipes/oficial/screenshots/Port_Gellhorn_01.jpg",
+      "clipes/oficial/artes_e_wallpapers/Port_Gellhorn_Postcard_portrait.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1003.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1278.2",
+      "clipes/oficial/artes_e_wallpapers/Grassrivers_Postcard_phone.jpg",
+      "clipes/oficial/screenshots/Grassrivers_08.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-23T07:13"
+  },
+  "2026-12-23|radar_2026-12-23_helicoptero_gratis_reel": {
+    "data": "2026-12-23",
+    "horario": "12:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1013.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@686.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1204.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@516.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@778.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@778.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@778.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1036.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1036.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1569.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1569.9"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-23T07:15"
+  },
+  "2026-12-23|radar_2026-12-23_ovni_reel": {
+    "data": "2026-12-23",
+    "horario": "15:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@29.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@131.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1273.5",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@119.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@17.9",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_ELECTRIC_FANG_03.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_06.jpg",
+      "clipes/oficial/screenshots/Grassrivers_03.jpg",
+      "clipes/oficial/screenshots/Grassrivers_02.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@467.6",
+      "clipes/oficial/screenshots/Vice_City_18.jpg",
+      "clipes/oficial/artes_e_wallpapers/Vice_City_Postcard_ultrawide.jpg"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-23T07:17"
   }
 }

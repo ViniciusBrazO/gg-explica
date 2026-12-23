@@ -1506,5 +1506,29 @@
     "situacao": "agendado",
     "message_id": 1393,
     "enviado": "2026-12-22T19:14:45.893844"
+  },
+  "02dca00e4a": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-23_gg_explica.json",
+    "video": "radar_2026-12-23_chapeu_arthur_reel",
+    "impressao": "faef026e2455",
+    "situacao": "agendado",
+    "message_id": 1402,
+    "enviado": "2026-12-23T07:13:49.091846"
+  },
+  "74f4408e3a": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-23_gg_explica.json",
+    "video": "radar_2026-12-23_helicoptero_gratis_reel",
+    "impressao": "20e2158a2e9b",
+    "situacao": "agendado",
+    "message_id": 1403,
+    "enviado": "2026-12-23T07:15:25.773560"
+  },
+  "0c51fc29e9": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-23_gg_explica.json",
+    "video": "radar_2026-12-23_ovni_reel",
+    "impressao": "df7eac9e2377",
+    "situacao": "agendado",
+    "message_id": 1404,
+    "enviado": "2026-12-23T07:17:15.056143"
   }
 }
