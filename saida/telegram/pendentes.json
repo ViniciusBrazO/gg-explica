@@ -1554,5 +1554,13 @@
     "situacao": "agendado",
     "message_id": 1448,
     "enviado": "2026-12-24T07:30:47.339346"
+  },
+  "e7c64c9ca6": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-24_gg_explica.json",
+    "video": "radar_2026-12-24_barco_dourado_reel",
+    "impressao": "e0939c7fdac0",
+    "situacao": "agendado",
+    "message_id": 1454,
+    "enviado": "2026-12-24T17:14:16.109194"
   }
 }

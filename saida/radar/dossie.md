@@ -82,6 +82,29 @@ Outras manchetes: Share of the Week: Grand Theft Auto VI – Jason and Lucia | S
 
 ## Assunto 2
 
+### Diário do Centro do Mundo (2026-12-24), selo sugerido rumor
+Manchete: Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3Jva1FFRkNnUWxUTV9mUDBLd1B0ejZvdEk1NzVNMTlxalRxRW5nLXN3X3gza3JHZFB2aGtYUDFucHdQa1Q4dE5DdkctZkFoWjZ6ZWMwaFU4VG9qdU5SdEJxckVPQk5PNC11WUd1OEg1bzUxbkJJM2ZRalY3ekVVZWpWdW1PWjc5cnJhNGk0N1lDaU9FTlZnSg?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Diário do Centro do Mundo (2026-12-24), selo sugerido rumor
+Manchete: Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3Jva1FFRkNnUWxUTV9mUDBLd1B0ejZvdEk1NzVNMTlxalRxRW5nLXN3X3gza3JHZFB2aGtYUDFucHdQa1Q4dE5DdkctZkFoWjZ6ZWMwaFU4VG9qdU5SdEJxckVPQk5PNC11WUd1OEg1bzUxbkJJM2ZRalY3ekVVZWpWdW1PWjc5cnJhNGk0N1lDaU9FTlZnSg?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Diário do Centro do Mundo (2026-12-24), selo sugerido rumor
+Manchete: Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3Jva1FFRkNnUWxUTV9mUDBLd1B0ejZvdEk1NzVNMTlxalRxRW5nLXN3X3gza3JHZFB2aGtYUDFucHdQa1Q4dE5DdkctZkFoWjZ6ZWMwaFU4VG9qdU5SdEJxckVPQk5PNC11WUd1OEg1bzUxbkJJM2ZRalY3ekVVZWpWdW1PWjc5cnJhNGk0N1lDaU9FTlZnSg?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo | Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo
+
+
+## Assunto 3
+
 ### IGN (2026-12-23), selo sugerido relato
 Manchete: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
 Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT19feHRZZE9mTnV6RlpUcldaQkFSNVFpRzJEUXpxRkxEbEZZdnJaYmtESy1xMGRDYThnSXZSY1FzMTV6d0tRYmdZdExxaVNyT3NEanJPZnZXSkRXYjljeFdqMkhFWUViUkpEWU1xQmZmbzNlanhiSHJBYTZWNkhGRUJwWnZ2eERVUzctbWVtZTdoelBJRy1yZkJwZVZ2WDJnbHlRMkh3TVRhNFFnSERhSFU5YVF4bzEtTWJGZ1VyRjE4Nl9wM2d5blF0VUZySi1xY3Rn?oc=5
@@ -103,7 +126,30 @@ Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT
 Outras manchetes: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN | Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
 
 
-## Assunto 3
+## Assunto 4
+
+### IGN India (2026-12-22), selo sugerido relato
+Manchete: Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story - IGN India
+Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTVDSmMtMEk4dmp0eUdudm1rY3p2SzRWVV9feFVpeDF2bV9hejFmZTlVMTBmZGxLU3JCbmxUQTdralMwR3RSUzhtckx0QjNTQW9DX2ktbmNNMmxCYlJ4djZrS3l4aGZoZzJVa3BqUWIzRE9HU2RIWW8yaHNzczAxSlQ2OHhFdnBvZUxCTnlyVVJENE5MeERIelVHNUxFQ1ZY?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN (2026-12-22), selo sugerido relato
+Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN (2026-12-22), selo sugerido relato
+Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN | Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
+
+
+## Assunto 5
 
 ### IGN India (2026-12-23), selo sugerido relato
 Manchete: GTA 6: The Missing Link | Gameplay Walkthrough (4K) - IGN India
@@ -126,7 +172,7 @@ Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10UGhFaGJIdkdzcGwtOXVZU
 Outras manchetes: GTA 6 The Missing Link walkthrough - Eurogamer.net | GTA 6 The Missing Link walkthrough - Eurogamer.net
 
 
-## Assunto 4
+## Assunto 6
 
 ### IGN India (2026-12-23), selo sugerido relato
 Manchete: GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) - IGN India
@@ -149,7 +195,7 @@ Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBsUFQ3a2NHTXJ5c2NIMFpBY
 Outras manchetes: GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) - IGN | GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) - IGN
 
 
-## Assunto 5
+## Assunto 7
 
 ### IGN India (2026-12-23), selo sugerido relato
 Manchete: GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K) - IGN India
@@ -172,62 +218,24 @@ Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNb1BHVC1fTFdzOFVBMmVhW
 Outras manchetes: GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K) - IGN | GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K) - IGN
 
 
-## Assunto 6
-
-### IGN India (2026-12-22), selo sugerido relato
-Manchete: Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story - IGN India
-Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTVDSmMtMEk4dmp0eUdudm1rY3p2SzRWVV9feFVpeDF2bV9hejFmZTlVMTBmZGxLU3JCbmxUQTdralMwR3RSUzhtckx0QjNTQW9DX2ktbmNNMmxCYlJ4djZrS3l4aGZoZzJVa3BqUWIzRE9HU2RIWW8yaHNzczAxSlQ2OHhFdnBvZUxCTnlyVVJENE5MeERIelVHNUxFQ1ZY?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-22), selo sugerido relato
-Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 7
-
-### TweakTown (2026-12-24), selo sugerido rumor
-Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
-Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### TweakTown (2026-12-24), selo sugerido rumor
-Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
-Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### TweakTown (2026-12-24), selo sugerido rumor
-Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
-Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: ‘GTA 6’ Actor Gets Death Threats Over How His Character Treated Lucia - Forbes | ‘GTA 6’ Actor Gets Death Threats Over How His Character Treated Lucia - Forbes
-
-
 ## Assunto 8
 
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+### TweakTown (2026-12-24), selo sugerido rumor
+Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+### TweakTown (2026-12-24), selo sugerido rumor
+Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+### TweakTown (2026-12-24), selo sugerido rumor
+Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com | Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
+Outras manchetes: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown | A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
