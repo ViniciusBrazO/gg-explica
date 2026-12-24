@@ -1,4 +1,4 @@
-# Dossiê do radar (23/12/2026)
+# Dossiê do radar (24/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
@@ -105,59 +105,6 @@ Outras manchetes: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past 
 
 ## Assunto 3
 
-### canaltech.com.br (2026-12-23), selo sugerido relato
-Manchete: Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia
-Link: https://canaltech.com.br/games/ator-de-gta-6-revela-ameacas-de-morte-de-fas-por-causa-de-lucia/
-
-Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia
-O ator Mike Forbs, que interpreta o personagem Boobie Ike em GTA 6, afirmou recentemente que recebeu ameaças de morte de fãs. A reclamação do público é sobre a forma como a figura trata Lucia dentro da narrativa do jogo da Rockstar.
-Em entrevista para Young Deuces, ele revela que ficou surpreso com as reações da comunidade. Do seu ponto de vista, os jogadores veem a protagonista como seu par romântico e não aceitam a postura do empresário ao longo da história.
-Isso foi o suficiente para desencadear centenas de mensagens de ódio nas suas redes sociais, o que obrigou Forbs a mudar sua vida. Por conta dos ataques, o ator teve de se expor menos e até evitar revelar informações sobre sua família e pessoas próximas.
-Porém, a movimentação não ocorreu apenas online. Um fã de GTA 6 enviou uma carta cheia de ofensas ao artista — algo que ele nunca tinha recebido até o lançamento do game. Não foi revelado se ele acionou as autoridades para se proteger das investidas, e a Rockstar não se pronunciou oficialmente sobre o assunto.
-É muito importante termos em mente que atores interpretam um papel e que Boobie Ike não é Mike Forbs. As opiniões, trejeitos e personalidade do personagem não são um indicativo sólido de que o astro compartilha desses pensamentos e age do mesmo modo na vida real.
-O problema não é só em Grand Theft Auto VI
-Ainda que Grand Theft Auto VI tenha sido um grande sucesso e “furado a bolha”, não foi o único caso de ofensas gratuitas de fãs que confundem as coisas. No mundo dos games, ocorreu o mesmo com Laura Bailey em The Last of Us Parte 2 (2020) e Lily Gao no remake de Resident Evil 4 (2023).
-Além de Mike Forbs, recentemente o ator Rahul Kohli, de Saros, afirmou que perdeu o interesse em trabalhar na indústria dos jogos eletrônicos por conta da hostilidade e por ter recebido diversas ameaças desde o lançamento da obra — principalmente por sua ascendência indiana.
-No Brasil, apesar de não ocorrer a mesma situação por causa de GTA 6, já foi visto um comportamento similar por interpretações em novelas. Artistas como Regiane Alves e Dan Stulbach (Mulheres Apaixonadas), Deborah Secco (Laços de Família) e Lázaro Ramos (Insensato Coração) já foram perseguidos.
-Vale separar os personagens dos atores, que apenas emprestaram seu rosto e voz para dar vida às principais obras do entretenimento — o que inclui jogos eletrônicos. Confira tudo sobre GTA 6 Online: quando o modo multiplayer vai estrear e o que sabemos.
-
-### canaltech.com.br (2026-12-23), selo sugerido relato
-Manchete: Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia
-Link: https://canaltech.com.br/games/ator-de-gta-6-revela-ameacas-de-morte-de-fas-por-causa-de-lucia/
-
-Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia
-O ator Mike Forbs, que interpreta o personagem Boobie Ike em GTA 6, afirmou recentemente que recebeu ameaças de morte de fãs. A reclamação do público é sobre a forma como a figura trata Lucia dentro da narrativa do jogo da Rockstar.
-Em entrevista para Young Deuces, ele revela que ficou surpreso com as reações da comunidade. Do seu ponto de vista, os jogadores veem a protagonista como seu par romântico e não aceitam a postura do empresário ao longo da história.
-Isso foi o suficiente para desencadear centenas de mensagens de ódio nas suas redes sociais, o que obrigou Forbs a mudar sua vida. Por conta dos ataques, o ator teve de se expor menos e até evitar revelar informações sobre sua família e pessoas próximas.
-Porém, a movimentação não ocorreu apenas online. Um fã de GTA 6 enviou uma carta cheia de ofensas ao artista — algo que ele nunca tinha recebido até o lançamento do game. Não foi revelado se ele acionou as autoridades para se proteger das investidas, e a Rockstar não se pronunciou oficialmente sobre o assunto.
-É muito importante termos em mente que atores interpretam um papel e que Boobie Ike não é Mike Forbs. As opiniões, trejeitos e personalidade do personagem não são um indicativo sólido de que o astro compartilha desses pensamentos e age do mesmo modo na vida real.
-O problema não é só em Grand Theft Auto VI
-Ainda que Grand Theft Auto VI tenha sido um grande sucesso e “furado a bolha”, não foi o único caso de ofensas gratuitas de fãs que confundem as coisas. No mundo dos games, ocorreu o mesmo com Laura Bailey em The Last of Us Parte 2 (2020) e Lily Gao no remake de Resident Evil 4 (2023).
-Além de Mike Forbs, recentemente o ator Rahul Kohli, de Saros, afirmou que perdeu o interesse em trabalhar na indústria dos jogos eletrônicos por conta da hostilidade e por ter recebido diversas ameaças desde o lançamento da obra — principalmente por sua ascendência indiana.
-No Brasil, apesar de não ocorrer a mesma situação por causa de GTA 6, já foi visto um comportamento similar por interpretações em novelas. Artistas como Regiane Alves e Dan Stulbach (Mulheres Apaixonadas), Deborah Secco (Laços de Família) e Lázaro Ramos (Insensato Coração) já foram perseguidos.
-Vale separar os personagens dos atores, que apenas emprestaram seu rosto e voz para dar vida às principais obras do entretenimento — o que inclui jogos eletrônicos. Confira tudo sobre GTA 6 Online: quando o modo multiplayer vai estrear e o que sabemos.
-
-### canaltech.com.br (2026-12-23), selo sugerido relato
-Manchete: Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia
-Link: https://canaltech.com.br/games/ator-de-gta-6-revela-ameacas-de-morte-de-fas-por-causa-de-lucia/
-
-Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia
-O ator Mike Forbs, que interpreta o personagem Boobie Ike em GTA 6, afirmou recentemente que recebeu ameaças de morte de fãs. A reclamação do público é sobre a forma como a figura trata Lucia dentro da narrativa do jogo da Rockstar.
-Em entrevista para Young Deuces, ele revela que ficou surpreso com as reações da comunidade. Do seu ponto de vista, os jogadores veem a protagonista como seu par romântico e não aceitam a postura do empresário ao longo da história.
-Isso foi o suficiente para desencadear centenas de mensagens de ódio nas suas redes sociais, o que obrigou Forbs a mudar sua vida. Por conta dos ataques, o ator teve de se expor menos e até evitar revelar informações sobre sua família e pessoas próximas.
-Porém, a movimentação não ocorreu apenas online. Um fã de GTA 6 enviou uma carta cheia de ofensas ao artista — algo que ele nunca tinha recebido até o lançamento do game. Não foi revelado se ele acionou as autoridades para se proteger das investidas, e a Rockstar não se pronunciou oficialmente sobre o assunto.
-É muito importante termos em mente que atores interpretam um papel e que Boobie Ike não é Mike Forbs. As opiniões, trejeitos e personalidade do personagem não são um indicativo sólido de que o astro compartilha desses pensamentos e age do mesmo modo na vida real.
-O problema não é só em Grand Theft Auto VI
-Ainda que Grand Theft Auto VI tenha sido um grande sucesso e “furado a bolha”, não foi o único caso de ofensas gratuitas de fãs que confundem as coisas. No mundo dos games, ocorreu o mesmo com Laura Bailey em The Last of Us Parte 2 (2020) e Lily Gao no remake de Resident Evil 4 (2023).
-Além de Mike Forbs, recentemente o ator Rahul Kohli, de Saros, afirmou que perdeu o interesse em trabalhar na indústria dos jogos eletrônicos por conta da hostilidade e por ter recebido diversas ameaças desde o lançamento da obra — principalmente por sua ascendência indiana.
-No Brasil, apesar de não ocorrer a mesma situação por causa de GTA 6, já foi visto um comportamento similar por interpretações em novelas. Artistas como Regiane Alves e Dan Stulbach (Mulheres Apaixonadas), Deborah Secco (Laços de Família) e Lázaro Ramos (Insensato Coração) já foram perseguidos.
-Vale separar os personagens dos atores, que apenas emprestaram seu rosto e voz para dar vida às principais obras do entretenimento — o que inclui jogos eletrônicos. Confira tudo sobre GTA 6 Online: quando o modo multiplayer vai estrear e o que sabemos.
-
-Outras manchetes: Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia | GTA 6: ator de Boobie Ike recebeu ameaças de morte por causa de Lucia - IGN Portugal
-
-
-## Assunto 4
-
 ### IGN India (2026-12-23), selo sugerido relato
 Manchete: GTA 6: The Missing Link | Gameplay Walkthrough (4K) - IGN India
 Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0dKMkRNOTB3d3UyR1JxSkk5bktlQ0VkQXVMei1GbTFFVmZDNEllRC1KQ0dTRmhNYTJxUUZRZkJBU19ManVPbVFwYjVQaHdqeldHdjdDS2l1S3ZIT24xYzNnT0pEajRYNVJQRUwtRjFIVHN2aURhNFNlODRBSWtERFAwTG5MSzZVeFQzVWpaNkw0Rmk5R3RR?oc=5
@@ -179,7 +126,7 @@ Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10UGhFaGJIdkdzcGwtOXVZU
 Outras manchetes: GTA 6 The Missing Link walkthrough - Eurogamer.net | GTA 6 The Missing Link walkthrough - Eurogamer.net
 
 
-## Assunto 5
+## Assunto 4
 
 ### IGN India (2026-12-23), selo sugerido relato
 Manchete: GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) - IGN India
@@ -199,10 +146,10 @@ Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBsUFQ3a2NHTXJ5c2NIMFpBY
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) - IGN
+Outras manchetes: GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) - IGN | GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) - IGN
 
 
-## Assunto 6
+## Assunto 5
 
 ### IGN India (2026-12-23), selo sugerido relato
 Manchete: GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K) - IGN India
@@ -222,10 +169,10 @@ Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNb1BHVC1fTFdzOFVBMmVhW
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K) - IGN
+Outras manchetes: GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K) - IGN | GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K) - IGN
 
 
-## Assunto 7
+## Assunto 6
 
 ### IGN India (2026-12-22), selo sugerido relato
 Manchete: Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story - IGN India
@@ -239,11 +186,28 @@ Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2T
 
 (só a manchete: a matéria não abriu)
 
-### astig.ph (2026-12-22), selo sugerido rumor
-Manchete: Rockstar explains why GTA 6 has no story after the credits - astig.ph
-Link: https://news.google.com/rss/articles/CBMickFVX3lxTE40ZnNwRE05RE1Ub193RnhRSkp5OFN3amNqWVhDT1JWajA3RzBVWGZEelRrWmJtalcwdDhwc1ZfbTVHMHhaQjhYRUh0aS1EeklpcmY4VXRFa29EU0Z4Z1RmOGtFWHVzdS1UT1h1aDd0cWZTUQ?oc=5
+
+## Assunto 7
+
+### TweakTown (2026-12-24), selo sugerido rumor
+Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
 
 (só a manchete: a matéria não abriu)
+
+### TweakTown (2026-12-24), selo sugerido rumor
+Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### TweakTown (2026-12-24), selo sugerido rumor
+Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: ‘GTA 6’ Actor Gets Death Threats Over How His Character Treated Lucia - Forbes | ‘GTA 6’ Actor Gets Death Threats Over How His Character Treated Lucia - Forbes
 
 
 ## Assunto 8

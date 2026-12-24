@@ -1530,5 +1530,29 @@
     "situacao": "agendado",
     "message_id": 1404,
     "enviado": "2026-12-23T07:17:15.056143"
+  },
+  "e42b41bb01": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-24_gg_explica.json",
+    "video": "radar_2026-12-24_lanca_foguetes_reel",
+    "impressao": "3b756256887d",
+    "situacao": "agendado",
+    "message_id": 1446,
+    "enviado": "2026-12-24T07:25:58.937482"
+  },
+  "4161a3d202": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-24_gg_explica.json",
+    "video": "radar_2026-12-24_gta_online_natal_reel",
+    "impressao": "e80f3fe92a40",
+    "situacao": "agendado",
+    "message_id": 1447,
+    "enviado": "2026-12-24T07:27:55.989971"
+  },
+  "c4f598076f": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-24_gg_explica.json",
+    "video": "radar_2026-12-24_moto_gratis_reel",
+    "impressao": "1b55bef1ae2a",
+    "situacao": "agendado",
+    "message_id": 1448,
+    "enviado": "2026-12-24T07:30:47.339346"
   }
 }
