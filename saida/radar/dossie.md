@@ -128,74 +128,43 @@ Outras manchetes: Ator de GTA 6 relata ameaças de morte por personagem ligado a
 
 ## Assunto 4
 
+### IGN Southeast Asia (2026-12-23), selo sugerido relato
+Manchete: Metro 2039: The Fuhrer's Story - IGN Southeast Asia
+Link: https://news.google.com/rss/articles/CBMidEFVX3lxTFBFLW92NjJGbXJvejJUQnlTTG1obFlPWGxDSVFFZnRUa1Z6cElJVlRjb1o4SThLWWItVGJCOERXOTRqdzl2VEZTMVhMZU95c0hJV181aW1xUC11YVNURE9pX2dVTnhPbkZ3S0YzUU1kcklab0ti?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN Pakistan (2026-12-23), selo sugerido relato
+Manchete: Metro 2039: Official "The Fuhrer's Story" Trailer - IGN Pakistan
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDlUSV9VWjI4NHlZd1l6Y3piZWVNdnBDa2VlWWZaVUcyX05RQ2Z4aXRFVXVHLUg1MkpURS1EUDljWjBsNmtVdnpPNzVkYTk4TU9WNEVyTVJjWWMxQzMyUDh1M05NcjFrTWdBeXhvRGNZQkRyVFl6SWNCUUZ6aFNlQ2ptOU1VUl82M1E?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 5
+
 ### Destructoid (2026-12-23), selo sugerido rumor
 Manchete: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
 Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQME8tNW02dDdZZ09SR1ZlYmRlTURHOC1zdlh4ZWFCZzdwY1B1Q1E0QmNYT0N4VmEwbVlpVGt3WVVYYVZGWjNaQkRnbjI1Q0l6WHVtVkk0NzY4NnF5cVN5VUxkQW1Ub0o2ZG1vUmllS0FkcEFwVC1GYmw0SFlVMS1sbWdR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Eurogamer.net (2026-12-23), selo sugerido relato
-Manchete: Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has "no idea" why the logo appeared on a leaked Xbox trailer - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzgxeFREZUZBVTlxRnp0d2p4dUJrUUhQVV8wVVNlODdmTlpRVElhWHNONHZwcEFxZkkxX05hYjZNWnNmc3NmU0JxRUVPbkl1TUphRVlFbzQtYmdGUHRSMlVSNjJyVE9sLVNiWEpjV01UMHJLV3F1VTRhTzVoSG5lV3V5S0l5anF0ejFXNWhIaUJOYktZX1QzblVfUjc?oc=5
+### Destructoid (2026-12-23), selo sugerido rumor
+Manchete: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQME8tNW02dDdZZ09SR1ZlYmRlTURHOC1zdlh4ZWFCZzdwY1B1Q1E0QmNYT0N4VmEwbVlpVGt3WVVYYVZGWjNaQkRnbjI1Q0l6WHVtVkk0NzY4NnF5cVN5VUxkQW1Ub0o2ZG1vUmllS0FkcEFwVC1GYmw0SFlVMS1sbWdR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Eurogamer.net (2026-12-23), selo sugerido relato
-Manchete: Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has "no idea" why the logo appeared on a leaked Xbox trailer - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzgxeFREZUZBVTlxRnp0d2p4dUJrUUhQVV8wVVNlODdmTlpRVElhWHNONHZwcEFxZkkxX05hYjZNWnNmc3NmU0JxRUVPbkl1TUphRVlFbzQtYmdGUHRSMlVSNjJyVE9sLVNiWEpjV01UMHJLV3F1VTRhTzVoSG5lV3V5S0l5anF0ejFXNWhIaUJOYktZX1QzblVfUjc?oc=5
+### Destructoid (2026-12-23), selo sugerido rumor
+Manchete: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
+Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQME8tNW02dDdZZ09SR1ZlYmRlTURHOC1zdlh4ZWFCZzdwY1B1Q1E0QmNYT0N4VmEwbVlpVGt3WVVYYVZGWjNaQkRnbjI1Q0l6WHVtVkk0NzY4NnF5cVN5VUxkQW1Ub0o2ZG1vUmllS0FkcEFwVC1GYmw0SFlVMS1sbWdR?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has "no idea" why the logo appeared on a leaked Xbox trailer - Eurogamer.net | Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has "no idea" why the logo appeared on a leaked Xbox trailer - Eurogamer.net
-
-
-## Assunto 5
-
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WWXhYc21DSHFJeUhReUtFYmpzejhuOFpNbWREWWlnRWU2MV9TUWVIT0JoNjlPY2lsOGxpdGEzdWVJSnVIbnJHM3lwY0Jtc3REOGNYXw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WWXhYc21DSHFJeUhReUtFYmpzejhuOFpNbWREWWlnRWU2MV9TUWVIT0JoNjlPY2lsOGxpdGEzdWVJSnVIbnJHM3lwY0Jtc3REOGNYXw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WWXhYc21DSHFJeUhReUtFYmpzejhuOFpNbWREWWlnRWU2MV9TUWVIT0JoNjlPY2lsOGxpdGEzdWVJSnVIbnJHM3lwY0Jtc3REOGNYXw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com | 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
+Outras manchetes: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid | KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
 
 
 ## Assunto 6
-
-### IGN (2026-12-22), selo sugerido relato
-Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-22), selo sugerido relato
-Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-22), selo sugerido relato
-Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN | Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
-
-
-## Assunto 7
 
 ### Polygon.com (2026-12-24), selo sugerido relato
 Manchete: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
@@ -218,24 +187,47 @@ Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZmFtbk1lRzRkN21mdHhQM
 Outras manchetes: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com | Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
 
 
+## Assunto 7
+
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WWXhYc21DSHFJeUhReUtFYmpzejhuOFpNbWREWWlnRWU2MV9TUWVIT0JoNjlPY2lsOGxpdGEzdWVJSnVIbnJHM3lwY0Jtc3REOGNYXw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WWXhYc21DSHFJeUhReUtFYmpzejhuOFpNbWREWWlnRWU2MV9TUWVIT0JoNjlPY2lsOGxpdGEzdWVJSnVIbnJHM3lwY0Jtc3REOGNYXw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-22), selo sugerido relato
+Manchete: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WWXhYc21DSHFJeUhReUtFYmpzejhuOFpNbWREWWlnRWU2MV9TUWVIT0JoNjlPY2lsOGxpdGEzdWVJSnVIbnJHM3lwY0Jtc3REOGNYXw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com | 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later - Polygon.com
+
+
 ## Assunto 8
 
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+### IGN (2026-12-22), selo sugerido relato
+Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+### IGN (2026-12-22), selo sugerido relato
+Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-22), selo sugerido relato
-Manchete: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5
+### IGN (2026-12-22), selo sugerido relato
+Manchete: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOTBPcUtsX2xmcGRzS3A2THhGN0hNcDIxM1JmMzZUY3pJYnBleFNPVmdySFlLQnlTLUN6NFk3Z2d4Vmc2S2FVcWNOck1Vdi1UYlRtMGlteWxCVTRtQXRvemVOeXdhUW8zbUtBWEJQUUlDcGNXakM5YlNkVEI0N0NLSzdYRmVpeV82alhVXzA0ZE5YMkt0ZERmV0ZGMVhJZw?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com | Grand Theft Auto 6 Officially Expands With a Surprise New Release - Polygon.com
+Outras manchetes: Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN | Rockstar Reveals Why It Chose to Bring Back a Beloved Legacy Character in GTA 6's Story - IGN
