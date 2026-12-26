@@ -4333,22 +4333,55 @@
   },
   "2026-12-26|gratis_2026-12-26_deathloop_reel": {
     "data": "2026-12-26",
-    "horario": "08:00",
+    "horario": "07:09",
     "imagens": [
-      "saida/cache/jogos/trailer/ed53afb4dd5b9706_24.mp4@19.3",
-      "saida/cache/jogos/img/f9e767fffa00a4b2.jpg",
-      "saida/cache/jogos/img/df6ae6f3128fc710.jpg",
-      "saida/cache/jogos/img/940a242b412ead70.jpg",
-      "saida/cache/jogos/trailer/ed53afb4dd5b9706_24.mp4@22.5",
-      "saida/cache/jogos/trailer/ed53afb4dd5b9706_24.mp4@0.1",
-      "saida/cache/jogos/img/4e043aa44aaf08b5.jpg",
-      "saida/cache/jogos/trailer/ed53afb4dd5b9706_24.mp4@25.7",
-      "saida/cache/jogos/trailer/ed53afb4dd5b9706_24.mp4@9.7",
-      "saida/cache/jogos/trailer/ed53afb4dd5b9706_24.mp4@3.3",
       "saida/cache/jogos/img/a92c086154cd0775.jpg",
-      "saida/cache/jogos/trailer/ed53afb4dd5b9706_24.mp4@16.1"
+      "saida/cache/jogos/img/f9e767fffa00a4b2.jpg",
+      "saida/cache/jogos/img/940a242b412ead70.jpg",
+      "saida/cache/jogos/img/4e043aa44aaf08b5.jpg",
+      "saida/cache/jogos/img/df6ae6f3128fc710.jpg",
+      "saida/cache/jogos/img/78a7e906901cee3d.jpg",
+      "saida/cache/jogos/img/ef2228578636b016.jpg",
+      "saida/cache/jogos/img/dccf7afe5ffa47c8.jpg",
+      "saida/cache/jogos/img/a92c086154cd0775.jpg",
+      "saida/cache/jogos/img/4e043aa44aaf08b5.jpg"
     ],
     "estilo_capa": "base",
-    "registrado": "2026-12-26T01:18"
+    "registrado": "2026-12-26T07:15"
+  },
+  "2026-12-26|radar_2026-12-26_tesouro_no_mar_reel": {
+    "data": "2026-12-26",
+    "horario": "11:30",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1036.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1036.0",
+      "clipes/oficial/artes_e_wallpapers/Leonida_Keys_Postcard_ultrawide.jpg",
+      "clipes/oficial/artes_e_wallpapers/Leonida_Keys_Postcard_phone.jpg",
+      "clipes/oficial/screenshots/Leonida_Keys_03.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1042.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1042.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1562.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1400.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@572.8"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-26T07:17"
+  },
+  "2026-12-26|radar_2026-12-26_red_dead_promocao_reel": {
+    "data": "2026-12-26",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/26f246b25d5015ac.jpg",
+      "saida/cache/jogos/img/ba0034e9e8dd3660.jpg",
+      "saida/cache/jogos/img/2962550525a873ac.jpg",
+      "saida/cache/jogos/img/a8e3d8ed728d24ed.jpg",
+      "saida/cache/jogos/img/5c7a6c0ba83dbf86.jpg",
+      "saida/cache/jogos/img/26f246b25d5015ac.jpg",
+      "saida/cache/jogos/img/2962550525a873ac.jpg",
+      "saida/cache/jogos/img/2962550525a873ac.jpg",
+      "saida/cache/jogos/img/ba0034e9e8dd3660.jpg"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-26T07:19"
   }
 }

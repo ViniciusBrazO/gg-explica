@@ -1594,5 +1594,29 @@
     "situacao": "agendado",
     "message_id": 1469,
     "enviado": "2026-12-25T19:12:45.514314"
+  },
+  "32a48116f6": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/gratis_2026-12-26_gg_explica.json",
+    "video": "gratis_2026-12-26_deathloop_reel",
+    "impressao": "cfbcc7f9a4c0",
+    "situacao": "agendado",
+    "message_id": 1474,
+    "enviado": "2026-12-26T07:15:34.678563"
+  },
+  "cbec8c1689": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-26_gg_explica.json",
+    "video": "radar_2026-12-26_tesouro_no_mar_reel",
+    "impressao": "17c756c97f7d",
+    "situacao": "agendado",
+    "message_id": 1475,
+    "enviado": "2026-12-26T07:17:30.254058"
+  },
+  "59c29d332b": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-26_gg_explica.json",
+    "video": "radar_2026-12-26_red_dead_promocao_reel",
+    "impressao": "515add7cb42f",
+    "situacao": "agendado",
+    "message_id": 1476,
+    "enviado": "2026-12-26T07:19:36.016724"
   }
 }
