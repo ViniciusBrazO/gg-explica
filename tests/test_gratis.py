@@ -150,3 +150,11 @@ def test_radar_nao_repete_noticia_e_so_alerta_o_que_interessa(tmp_path, monkeypa
     quentes = radar.alertas([nota("Novo controle colorido à venda"), nota("GTA Online dá carro de graça")],
                             {"filtro": "gta|de graça"}, agora)
     assert [g[0].titulo for g in quentes] == ["GTA Online dá carro de graça"]
+
+
+def test_tira_tarja_de_cinema_sem_cortar_video_cheio():
+    from pipeline.jogos import tarja_de
+    assert tarja_de("crop=1920:816:0:132\ncrop=1920:818:0:130", 1920, 1080) == "1920:818:0:130"
+    assert tarja_de("crop=1920:1080:0:0", 1920, 1080) is None       # sem tarja
+    assert tarja_de("crop=600:1080:660:0", 1920, 1080) is None      # logo no escuro não vira corte
+    assert tarja_de("", 1920, 1080) is None

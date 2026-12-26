@@ -203,7 +203,7 @@ def baixar_trailer(url: str) -> Optional[Path]:
     em trailer curto demais para isso, pega a partir dos 4 s."""
     if not _permitido(url):
         return None
-    destino = PASTA / "trailer" / f"{hashlib.sha1(url.encode()).hexdigest()[:16]}_{PULAR_ABERTURA}.mp4"
+    destino = PASTA / "trailer" / f"{hashlib.sha1(url.encode()).hexdigest()[:16]}_{PULAR_ABERTURA}c.mp4"
     if destino.exists():
         return destino
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -215,12 +215,45 @@ def baixar_trailer(url: str) -> Optional[Path]:
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                             str(parcial)], check=True, timeout=240)
             if _duracao(parcial) >= 3 * SEGUNDOS_TRECHO:
+                _tirar_tarjas(parcial)
                 parcial.replace(destino)
                 return destino
         except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError, KeyError, ValueError) as e:
             print(f"  aviso: trailer não baixou a partir de {pular}s ({str(e)[:120]})")
         parcial.unlink(missing_ok=True)
     return None
+
+
+def tarja_de(saida_do_cropdetect: str, largura: int, altura: int) -> Optional[str]:
+    """"w:h:x:y" para tirar as tarjas pretas de cima e de baixo, ou None. O último valor do cropdetect é a
+    maior área vista no vídeo todo; só vale corte horizontal (largura inteira) e que sobre 65% ou mais."""
+    achados = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", saida_do_cropdetect)
+    if not achados:
+        return None
+    w, h, x, y = (int(v) for v in achados[-1])
+    if w < 0.97 * largura or not 0.65 * altura <= h <= 0.95 * altura:
+        return None
+    return f"{w}:{h}:{x}:{y}"
+
+
+def _tirar_tarjas(arquivo: Path) -> None:
+    """Trailer em formato de cinema vem com tarja preta: em pé, na tela do celular, sobra preto."""
+    from . import sonda
+    try:
+        dim = sonda.video(arquivo)
+        r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(arquivo), "-vf",
+                            "cropdetect=limit=24:round=2:reset=0", "-f", "null", "-"],
+                           capture_output=True, text=True, timeout=120)
+        corte = tarja_de(r.stderr, int(dim["width"]), int(dim["height"]))
+        if not corte:
+            return
+        novo = arquivo.with_name(arquivo.stem + "_semtarja.mp4")
+        subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y", "-i", str(arquivo),
+                        "-vf", f"crop={corte}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                        "-pix_fmt", "yuv420p", str(novo)], check=True, timeout=180)
+        novo.replace(arquivo)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError, RuntimeError, KeyError) as e:
+        print(f"  aviso: não deu para tirar as tarjas do trailer ({str(e)[:120]})")
 
 
 def _duracao(arquivo: Path) -> float:
@@ -231,7 +264,7 @@ def _duracao(arquivo: Path) -> float:
 def material_do_jogo(nome: str, sessao=None) -> Optional[dict]:
     """Baixa (uma vez) screenshots e trailer do jogo e devolve {imagens, trailer, editora}."""
     pasta = PASTA / (_simples(nome).replace(" ", "_")[:60] or "jogo")
-    manifesto = pasta / "material2.json"
+    manifesto = pasta / "material3.json"
     if manifesto.exists():
         m = json.loads(manifesto.read_text(encoding="utf-8"))
         if all((RAIZ / x).exists() for x in m["imagens"]) and (not m["trailer"] or (RAIZ / m["trailer"]).exists()):
