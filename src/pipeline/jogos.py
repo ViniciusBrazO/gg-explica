@@ -35,7 +35,7 @@ STEAM_DETALHES = "https://store.steampowered.com/api/appdetails"
 STEAM_AVALIACOES = "https://store.steampowered.com/appreviews/{}"
 CABECALHO = {"User-Agent": "paginas-nicho (+https://github.com/ViniciusBrazO/gg-explica)"}
 TAMANHO_MAXIMO = 20 * 1024 * 1024
-SEGUNDOS_TRAILER, PULAR_ABERTURA, SEGUNDOS_TRECHO = 40, 8, 3.2
+SEGUNDOS_TRAILER, PULAR_ABERTURA, SEGUNDOS_TRECHO = 34, 24, 3.2
 DIAS_DE_PROMOCAO = 16        # grátis por até duas semanas; mais que isso é jogo grátis de sempre
 
 
@@ -199,25 +199,28 @@ def baixar_imagem(url: str, sessao=None) -> Path:
 
 
 def baixar_trailer(url: str) -> Optional[Path]:
-    """Um pedaço do trailer oficial (sem som), pulando a abertura com logos e classificação."""
+    """Um pedaço do miolo do trailer oficial (sem som). O começo (logos e classificação) fica de fora;
+    em trailer curto demais para isso, pega a partir dos 4 s."""
     if not _permitido(url):
         return None
-    destino = PASTA / "trailer" / f"{hashlib.sha1(url.encode()).hexdigest()[:16]}.mp4"
+    destino = PASTA / "trailer" / f"{hashlib.sha1(url.encode()).hexdigest()[:16]}_{PULAR_ABERTURA}.mp4"
     if destino.exists():
         return destino
     destino.parent.mkdir(parents=True, exist_ok=True)
     parcial = destino.with_name(destino.stem + "_parcial.mp4")
-    try:
-        subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y", "-ss",
-                        str(PULAR_ABERTURA), "-i", url, "-t", str(SEGUNDOS_TRAILER), "-an", "-vf",
-                        "scale=-2:'min(1080,ih)'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
-                        "-pix_fmt", "yuv420p", str(parcial)], check=True, timeout=240)
-        parcial.replace(destino)
-    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError) as e:
-        print(f"  aviso: trailer não baixou ({str(e)[:120]}); vai só com as imagens")
+    for pular in (PULAR_ABERTURA, 4):
+        try:
+            subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(pular),
+                            "-i", url, "-t", str(SEGUNDOS_TRAILER), "-an", "-vf", "scale=-2:'min(1080,ih)'",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                            str(parcial)], check=True, timeout=240)
+            if _duracao(parcial) >= 3 * SEGUNDOS_TRECHO:
+                parcial.replace(destino)
+                return destino
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError, KeyError, ValueError) as e:
+            print(f"  aviso: trailer não baixou a partir de {pular}s ({str(e)[:120]})")
         parcial.unlink(missing_ok=True)
-        return None
-    return destino
+    return None
 
 
 def _duracao(arquivo: Path) -> float:
@@ -228,7 +231,7 @@ def _duracao(arquivo: Path) -> float:
 def material_do_jogo(nome: str, sessao=None) -> Optional[dict]:
     """Baixa (uma vez) screenshots e trailer do jogo e devolve {imagens, trailer, editora}."""
     pasta = PASTA / (_simples(nome).replace(" ", "_")[:60] or "jogo")
-    manifesto = pasta / "material.json"
+    manifesto = pasta / "material2.json"
     if manifesto.exists():
         m = json.loads(manifesto.read_text(encoding="utf-8"))
         if all((RAIZ / x).exists() for x in m["imagens"]) and (not m["trailer"] or (RAIZ / m["trailer"]).exists()):
@@ -293,6 +296,6 @@ def resolver(midia: str, evitar: Optional[set] = None, semente: str = "", prefer
             candidatos.append(Escolha(RAIZ / material["trailer"], round(ini, 1), round(ini + SEGUNDOS_TRECHO, 1),
                                       {"arquivo": material["trailer"]}))
             ini += SEGUNDOS_TRECHO
-    # trechos de trailer na frente das imagens paradas: movimento segura mais a atenção
-    candidatos.sort(key=lambda c: (chave_uso(c) in evitar, 0 if c.fim else 1, sorte(chave_uso(c))))
+    # mistura trechos do trailer e screenshots (limpos, sem cartela), sem repetir o que já saiu
+    candidatos.sort(key=lambda c: (chave_uso(c) in evitar, sorte(chave_uso(c))))
     return candidatos[0] if candidatos else None

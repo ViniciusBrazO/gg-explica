@@ -63,6 +63,14 @@ def _centavos(preco: str) -> int:
     return int(re.sub(r"\D", "", preco) or 0)
 
 
+def preco_falado(preco: str) -> str:
+    """'R$ 249,95' vira 'quase 250 reais': falado e na legenda do vídeo, o valor exato fica comprido."""
+    reais, centavos = divmod(_centavos(preco), 100)
+    if centavos >= 90:
+        return f"quase {reais + 1} reais"
+    return f"{reais} reais" if centavos == 0 else preco
+
+
 def prazo_falado(fim: datetime) -> str:
     local = fim.astimezone(FUSO)
     hora = f"{local.hour}h" if local.minute == 0 else f"{local.hour}h{local.minute:02d}"
@@ -112,7 +120,7 @@ def montar_video(oferta: jogos.Oferta, saida: datetime, steam: Optional[dict] = 
                 **extra}
 
     preco, onde = (oferta.preco, "Epic") if oferta.preco else ((steam or {}).get("preco_cheio", ""), "Steam")
-    custa = f", que custa {preco} na {onde}," if preco else ""
+    custa = f", que custa {preco_falado(preco)} na {onde}," if preco else ""
     cenas = [
         cena("gancho", f"*{nome}* de graça", f"{nome}{custa} está de graça no PC pela Epic.", estilo="manchete", **fato),
         cena("texto", "Prazo", f"Só até {prazo_falado(oferta.fim)}. Pegou, é seu para sempre.", **fato),

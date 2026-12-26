@@ -95,7 +95,7 @@ def test_cria_um_reel_por_jogo_e_nao_repete(pastas):
     assert video.serie == "gratis" and video.etiqueta.startswith("GRÁTIS ATÉ 27/12")
     assert video.horario.strftime("%H:%M") == "13:10" and video.cenas[0].midia == ""
     assert video.cenas[0].fundo_clipe == "jogo:Jogo X"
-    assert "R$ 199,90" in video.cenas[0].narracao and "82%" in " ".join(c.narracao for c in video.cenas)
+    assert "quase 200 reais" in video.cenas[0].narracao and "82%" in " ".join(c.narracao for c in video.cenas)
     assert all(c.credito == "Imagens: Editora X" for c in video.cenas)
     assert len(" ".join(c.narracao for c in video.cenas).split()) < 80        # Reel curto
 
@@ -135,5 +135,5 @@ def test_pauta_gerada_passa_na_checagem(pastas, monkeypatch):
 def test_jogo_surpresa_sem_preco_na_epic_usa_o_cheio_da_steam(pastas):
     gratis.processar(sessao=Lojas([_oferta_epic("Jogo X", preco=0)]), agora=AGORA)
     video = json.loads(next((pastas / "pautas").glob("*.json")).read_text(encoding="utf-8"))["videos"][0]
-    assert "que custa R$ 249,95 na Steam" in video["cenas"][0]["narracao"]
+    assert "que custa quase 250 reais na Steam" in video["cenas"][0]["narracao"]
     assert "Preço cheio na Steam: R$ 249,95" in video["legenda_post"]
