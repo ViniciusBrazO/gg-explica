@@ -4402,5 +4402,22 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-26T13:13"
+  },
+  "2026-12-27|radar_2026-12-27_saem_do_game_pass_reel": {
+    "data": "2026-12-27",
+    "horario": "09:00",
+    "imagens": [
+      "saida/cache/jogos/img/bc7307bc42220b64.jpg",
+      "saida/cache/jogos/img/062414907d033630.jpg",
+      "saida/cache/jogos/img/668cbdbc3a83aeb7.jpg",
+      "saida/cache/jogos/img/83ab008098ae7325.jpg",
+      "saida/cache/jogos/img/0f265b19a73d6783.jpg",
+      "saida/cache/jogos/img/e62f94dcd74fa449.jpg",
+      "saida/cache/jogos/img/6d69d202dce50096.jpg",
+      "saida/cache/jogos/img/8b62c4655c01167b.jpg",
+      "saida/cache/jogos/img/288e350bf9527786.jpg"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-26T17:14"
   }
 }

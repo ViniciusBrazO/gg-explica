@@ -43,6 +43,12 @@ Pre-orders for Echoes of Spencer and the Resident Evil Requiem Anniversary Editi
 With Resident Evil Requiem surpassing 8 million units sold worldwide, the Anniversary Edition celebrates the series’ 30th anniversary. It includes:
 · Deluxe Kit: Base 
 
+### stupidDOPE (2026-12-26), selo sugerido rumor
+Manchete: Resident Evil Requiem Echoes of Spencer Release Date, Pre-Orders and Anniversary Edition Explained - stupidDOPE
+Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlNKZkFBZVF1QkRpZGhSbmkxOHhWZEQwUW4taGp0R2VZbl9ELXc4YUhPbDlYc0s3OXhzbUFMQ2p0TWRXaXBsTTFxUHpNVFp6SHFLT2xQRk5WdVBCRklyUFpJZzRXOENNSkRBcTRFV3EtMnViU2cyaUJDQUQwa21HNFZ0RmNTb0dwR0pmMzdCdnVyTDJkb1VLQllRcnBqcmZWLTVDYUFFVUpwN0VJSHpnbGRWVnNaR1ZScDN5OUxxSkJZUmxtay1USXRXYm9oZmc?oc=5
+
+(só a manchete: a matéria não abriu)
+
 
 ## Assunto 2
 
@@ -133,9 +139,9 @@ So, which games from this selection spark your imagination the most? Do you have
 
 ## Assunto 4
 
-### Diário do Centro do Mundo (2026-12-24), selo sugerido rumor
-Manchete: Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo
-Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3Jva1FFRkNnUWxUTV9mUDBLd1B0ejZvdEk1NzVNMTlxalRxRW5nLXN3X3gza3JHZFB2aGtYUDFucHdQa1Q4dE5DdkctZkFoWjZ6ZWMwaFU4VG9qdU5SdEJxckVPQk5PNC11WUd1OEg1bzUxbkJJM2ZRalY3ekVVZWpWdW1PWjc5cnJhNGk0N1lDaU9FTlZnSg?oc=5
+### alfinetei.com.br (2026-12-25), selo sugerido rumor
+Manchete: Ator de GTA 6 revela ter recebido ameaças de morte por comportamento de personagem - alfinetei.com.br
+Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWhBYWgzTWtWckhYUkxvVXQ3ZlVhb3V1T2pfMC1IMmc4Tm4xZnA5RGZOY3E5eEdHeTI5Nmh0UG1xMmNuUGZacERWc2N1SWh4aEtXZzJBUUpYVFNaeFY4M3J4ZFdaTjJjN1l1TjBkb3gxWHAzUVh0aG8zMG1QLWNDczFJeV9xUm5SbWdodHJwWTk0c0ZWR1RSeHJqZHFQVTAxclgwNVZjY29iTndSWWg3QVlXdFVjZXh4Q1ByYTRRS1JSdw?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -185,6 +191,74 @@ Get some racing practice in for Forza Horizon 6: Racers Paradise, the all-new ex
 
 ## Assunto 6
 
+### Le Temps (2026-12-26), selo sugerido rumor
+Manchete: "GTA VI" or "Orbitals"?: our pick of the best video games of 2026 - Le Temps
+Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVJ4VGdBTmthLW1TdVY5YW1CSUMzNHNNc0VELWJYWndCMFNYekttOWx3UllsVk9TS2RsTUdGTTBrVm03RG5QMnNkNzdua0h2bkRnLW90a1JuUGZrMHVSMHB2Q1Ixbm5xUzE3bDVFOGlNRV83SFRCcnM2Y1BkUFFLUFhwb3AzcmxFTlYzZGlRUTBPMzdlNHFkLXRBS2huajBWdkpXX2NR?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-25), selo sugerido relato
+Manchete: 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com
+Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE1iMUNkUUhqSXVzOFBaMFJhMlhRVXp1QkFudXBhN21WNFpxR0tyLUlIazhrWkZ5dzhPVktIYVAwY2ViT3pnbTIyNjVVczlXOF90OW91ME1wY0QwMkhNSDEzdFVtamxxcDZQY1BCWHp0Y1U?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com | 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com | 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com
+
+
+## Assunto 7
+
+### Polygon.com (2026-12-26), selo sugerido relato
+Manchete: Steam Officially Slashes Price of 10/10 Sci-Fi RPG Sequel by 90% - Polygon.com
+Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5ULTR4TjhjUDZtSXBCSjgzYWVFZW5uWmxNQnExUnJiaEhQTHg1OTNmM0VKbTJ3bUJ4Z0tSZGYzWTduQ0Z0bVRtMFFMZXhNUS1NczZKci1UT3BsaFNUNWozVkpFNEV6UEU1YURhTHlYRWI0MGM?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Polygon.com (2026-12-24), selo sugerido relato
+Manchete: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
+Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZmFtbk1lRzRkN21mdHhQMHlVdkE4bkNYbWt6WVYxcm1nYVkxYUd2RjByTHZtMEhRYlQyNVB2MFkzWjA2Q210VjI1bk56akk3SUdmMjhfdEtMUWduejFYcS1lM1YtMi1sNzRTS2lTRUl1dnVl?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com | Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com | Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
+
+
+## Assunto 8
+
+### www.levelup.com (2026-12-26), selo sugerido rumor
+Manchete: GTA 6 Actor Reveals He Received Death Threats Over How His Character Treats Lucía: “They Felt Like She Was Their Girl” - www.levelup.com
+Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdXJoT1ItdlNyOUpxQ0NlYWpUYjhrV0ZIMnpDb20zWmR2TFRDYXlIVHpPN3pYUlJhbHMteU56R3oxVlI0ZW1DSllSeFhFbHl0d1J4R3VsUS1zdzc1RElHcE4zUmNrQnZqWFU2ME55aHczV2tCTVZyYWFhVDJkOF9JVzNabkdfVGdtNkhmSVB2Z3NnR2FzWS1wTzhkNzdrQTJ3NF9tUm15V1dOM1JKZW5JNGIxV3doVktEODF2bTEwejhCSEZXQzFoX2xSY3FzU0hUSk1xemxwSEpkMXhHU0VCLW1B?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### TweakTown (2026-12-24), selo sugerido rumor
+Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown | A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown | A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
+
+
+## Assunto 9
+
+### Eurogamer.net (2026-12-26), selo sugerido relato
+Manchete: Stand Out codes for December 2026 - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UQzFpamNjcUwyam9Sc0phaHRzRFlORnA5bVVQYmNLc3dfajFYdEpPMlMxQUh0Q0s5YXQxX2kzbjlqWTk5al81dEM2OXI4NTRLZVY0?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Eurogamer.net (2026-12-25), selo sugerido relato
+Manchete: Anime Pixel Legends codes December 2026 - Eurogamer.net
+Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IUXVJTkhvNmtGd0lWbHVBUUgwUWVRemh4VFdWM2hZcVAzSS1xMnpDcU1vUFpXRDN5SllOX2R5a0Eya05IdkdVUmpBT3NZRDlkUG5KeFd6TjFYd1lPUzRhQw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Anime Pixel Legends codes December 2026 - Eurogamer.net | Anime Pixel Legends codes December 2026 - Eurogamer.net | Ghost Driver Codes (December 2026) - Beebom
+
+
+## Assunto 10
+
 ### IGN Brasil (2026-12-25), selo sugerido relato
 Manchete: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
 Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5
@@ -200,41 +274,7 @@ Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza
 Outras manchetes: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil | Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil | Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
 
 
-## Assunto 7
-
-### Polygon.com (2026-12-24), selo sugerido relato
-Manchete: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
-Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZmFtbk1lRzRkN21mdHhQMHlVdkE4bkNYbWt6WVYxcm1nYVkxYUd2RjByTHZtMEhRYlQyNVB2MFkzWjA2Q210VjI1bk56akk3SUdmMjhfdEtMUWduejFYcS1lM1YtMi1sNzRTS2lTRUl1dnVl?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-24), selo sugerido relato
-Manchete: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
-Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZmFtbk1lRzRkN21mdHhQMHlVdkE4bkNYbWt6WVYxcm1nYVkxYUd2RjByTHZtMEhRYlQyNVB2MFkzWjA2Q210VjI1bk56akk3SUdmMjhfdEtMUWduejFYcS1lM1YtMi1sNzRTS2lTRUl1dnVl?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com | Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com | Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
-
-
-## Assunto 8
-
-### IGN (2026-12-23), selo sugerido relato
-Manchete: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
-Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT19feHRZZE9mTnV6RlpUcldaQkFSNVFpRzJEUXpxRkxEbEZZdnJaYmtESy1xMGRDYThnSXZSY1FzMTV6d0tRYmdZdExxaVNyT3NEanJPZnZXSkRXYjljeFdqMkhFWUViUkpEWU1xQmZmbzNlanhiSHJBYTZWNkhGRUJwWnZ2eERVUzctbWVtZTdoelBJRy1yZkJwZVZ2WDJnbHlRMkh3TVRhNFFnSERhSFU5YVF4bzEtTWJGZ1VyRjE4Nl9wM2d5blF0VUZySi1xY3Rn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-23), selo sugerido relato
-Manchete: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
-Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT19feHRZZE9mTnV6RlpUcldaQkFSNVFpRzJEUXpxRkxEbEZZdnJaYmtESy1xMGRDYThnSXZSY1FzMTV6d0tRYmdZdExxaVNyT3NEanJPZnZXSkRXYjljeFdqMkhFWUViUkpEWU1xQmZmbzNlanhiSHJBYTZWNkhGRUJwWnZ2eERVUzctbWVtZTdoelBJRy1yZkJwZVZ2WDJnbHlRMkh3TVRhNFFnSERhSFU5YVF4bzEtTWJGZ1VyRjE4Nl9wM2d5blF0VUZySi1xY3Rn?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
-
-
-## Assunto 9
+## Assunto 11
 
 ### Destructoid (2026-12-23), selo sugerido rumor
 Manchete: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
@@ -251,50 +291,18 @@ Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQME8tNW02dDdZZ09SR1ZlY
 Outras manchetes: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid | KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid | KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
 
 
-## Assunto 10
-
-### destroy all fanboys! (2026-12-25), selo sugerido rumor
-Manchete: Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development - destroy all fanboys!
-Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEFZSkY0UmVLLUpubjQ3R0Nnd2tPck51cFBJdnA2bmxSa0JiTlZvSDRnS3pDc2Z6LTdGZXRGTWV2SkdpSFJ3bUxXN2tUMURrUTRVdEVnQVRIYmJ1N3RVOEF3MzZGb0ZqNThKajJ4MWlscWdMc2xiZDZMdUlJZ1RQc2ZEcGg3eHM?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### destroy all fanboys! (2026-12-25), selo sugerido rumor
-Manchete: Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development - destroy all fanboys!
-Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEFZSkY0UmVLLUpubjQ3R0Nnd2tPck51cFBJdnA2bmxSa0JiTlZvSDRnS3pDc2Z6LTdGZXRGTWV2SkdpSFJ3bUxXN2tUMURrUTRVdEVnQVRIYmJ1N3RVOEF3MzZGb0ZqNThKajJ4MWlscWdMc2xiZDZMdUlJZ1RQc2ZEcGg3eHM?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development - destroy all fanboys! | Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development - destroy all fanboys! | Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development - destroy all fanboys!
-
-
-## Assunto 11
-
-### Polygon.com (2026-12-26), selo sugerido relato
-Manchete: 6 Upcoming Steam Games to Wishlist After Christmas - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ybEhIX19xSUhlRVNRcExhN19sT1VBb1V2cVRKOS1EdzFTRy13OFZpQk1GQWQ2Zl9WdEJ1cmtaMTZYc1c5X05oTDRkOWhTUDBraUVjRQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Polygon.com (2026-12-26), selo sugerido relato
-Manchete: 6 Upcoming Steam Games to Wishlist After Christmas - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ybEhIX19xSUhlRVNRcExhN19sT1VBb1V2cVRKOS1EdzFTRy13OFZpQk1GQWQ2Zl9WdEJ1cmtaMTZYc1c5X05oTDRkOWhTUDBraUVjRQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
 ## Assunto 12
 
-### ULTRA COMBO (2026-12-25), selo sugerido rumor
-Manchete: GTA 6 no PC: criador do VODKA encerra projeto após ofensiva da Take-Two - ULTRA COMBO
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBSMTZLSkxWaHZNX1RhcnFjTnVKa3hSUzBWZGRnUTVPSnFpNEhOeE1yTGdBSFMzNE9BYkpndTdwcUc4a1FKemNZa3UtdjJvVE1EMVMtNDN5dHpHN21wYk9hWGhJQm56emY3Z2pzX2ptLXM0YlViSFExOFhjSnQ1NlE?oc=5
+### IGN (2026-12-23), selo sugerido relato
+Manchete: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
+Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT19feHRZZE9mTnV6RlpUcldaQkFSNVFpRzJEUXpxRkxEbEZZdnJaYmtESy1xMGRDYThnSXZSY1FzMTV6d0tRYmdZdExxaVNyT3NEanJPZnZXSkRXYjljeFdqMkhFWUViUkpEWU1xQmZmbzNlanhiSHJBYTZWNkhGRUJwWnZ2eERVUzctbWVtZTdoelBJRy1yZkJwZVZ2WDJnbHlRMkh3TVRhNFFnSERhSFU5YVF4bzEtTWJGZ1VyRjE4Nl9wM2d5blF0VUZySi1xY3Rn?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### ULTRA COMBO (2026-12-25), selo sugerido rumor
-Manchete: GTA 6 no PC: criador do VODKA encerra projeto após ofensiva da Take-Two - ULTRA COMBO
-Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBSMTZLSkxWaHZNX1RhcnFjTnVKa3hSUzBWZGRnUTVPSnFpNEhOeE1yTGdBSFMzNE9BYkpndTdwcUc4a1FKemNZa3UtdjJvVE1EMVMtNDN5dHpHN21wYk9hWGhJQm56emY3Z2pzX2ptLXM0YlViSFExOFhjSnQ1NlE?oc=5
+### IGN (2026-12-23), selo sugerido relato
+Manchete: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
+Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT19feHRZZE9mTnV6RlpUcldaQkFSNVFpRzJEUXpxRkxEbEZZdnJaYmtESy1xMGRDYThnSXZSY1FzMTV6d0tRYmdZdExxaVNyT3NEanJPZnZXSkRXYjljeFdqMkhFWUViUkpEWU1xQmZmbzNlanhiSHJBYTZWNkhGRUJwWnZ2eERVUzctbWVtZTdoelBJRy1yZkJwZVZ2WDJnbHlRMkh3TVRhNFFnSERhSFU5YVF4bzEtTWJGZ1VyRjE4Nl9wM2d5blF0VUZySi1xY3Rn?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6 no PC: criador do VODKA encerra projeto após ofensiva da Take-Two - ULTRA COMBO | GTA 6 no PC: criador do VODKA encerra projeto após ofensiva da Take-Two - ULTRA COMBO | GTA 6 no PC: criador do VODKA encerra projeto após ofensiva da Take-Two - ULTRA COMBO
+Outras manchetes: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
