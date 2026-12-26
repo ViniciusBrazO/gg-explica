@@ -121,6 +121,12 @@ def rodar(publicar: bool = True) -> int:
                     from .nuvem import guardar_alerta
                     guardar_alerta(resumo)
 
+    def jogos_gratis():
+        """Jogo pago de graça na Epic vira Reel sozinho, sem gastar o Claude."""
+        from . import gratis
+        if gratis.ligado():
+            gratis.processar(mostrar=_log)
+
     def alertas_guardados():
         if not claude_cli.disponivel():
             return
@@ -185,6 +191,8 @@ def rodar(publicar: bool = True) -> int:
         etapa("biblioteca oficial", material_oficial)
         etapa("trechos de vídeo", trechos_de_video)
         etapa("gameplay", gameplay)
+        if os.environ.get("RODADA") != "leve":
+            etapa("jogo grátis", jogos_gratis)
         etapa("radar", noticias)
         etapa("notícias guardadas", alertas_guardados)
         etapa("respostas do Telegram", respostas)

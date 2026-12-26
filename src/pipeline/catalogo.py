@@ -365,7 +365,11 @@ def buscar_clipe(consulta: str, pasta: Path = PASTA_CLIPES, aceitar_spoiler: boo
 def resolver_midia(midia: str, inicio: float = 0.0, fim: Optional[float] = None,
                    evitar: Optional[set] = None, semente: str = "",
                    preferir_video: bool = False) -> Optional[Escolha]:
-    """"busca:<palavras>" procura no catálogo; qualquer outro texto é um caminho de arquivo."""
+    """"busca:<palavras>" procura no catálogo de GTA; "jogo:<nome>" e "url:<links>" trazem o material
+    oficial das lojas (jogos.py); qualquer outro texto é um caminho de arquivo."""
+    if midia.startswith(("jogo:", "url:")):
+        from .jogos import resolver
+        return resolver(midia, evitar=evitar, semente=semente, preferir_video=preferir_video)
     if midia.startswith("busca:"):
         return buscar_clipe(midia.split(":", 1)[1], evitar=evitar, semente=semente, preferir_video=preferir_video)
     p = Path(midia)

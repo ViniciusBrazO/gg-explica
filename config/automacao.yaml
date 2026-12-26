@@ -112,6 +112,13 @@ publicacao:
 conteudo:
   so_carrossel: auto      # auto: só carrossel enquanto não houver AZURE_SPEECH_KEY (ou ELEVENLABS_API_KEY)
 
+# ---------------------------------------------------------------- jogo grátis automático (25/12)
+# A cada rodada o kit pergunta à Epic Games Store (API pública da própria loja) o que está de graça.
+# Jogo novo vira um Reel sozinho (pautas/gratis_*.json), sem gastar o Claude. Material: trailer e
+# screenshots oficiais da página do jogo na Steam (ou a arte da Epic), com crédito.
+gratis:
+  ativo: true
+
 # ---------------------------------------------------------------- página em espanhol
 # Ligue depois de umas 3 semanas da página em português (Plano, seção Escala). Com `ativa: true`, a
 # tarefa `paginas claude traducao` (todo dia às 08:10) adapta as pautas novas para a GG Explica ES.

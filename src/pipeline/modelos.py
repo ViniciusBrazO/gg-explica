@@ -148,6 +148,10 @@ class Video(BaseModel):
     notas_revisao: str = ""
     # Motivo concreto para seguir, mostrado nos últimos 3 s do Reel (ex.: "Amanhã: parte 2, o mapa dos cofres")
     chamada_seguir: str = ""
+    # Etiqueta da oferta na manchete e na capa, no lugar do selo (ex.: "GRÁTIS ATÉ 26/12 ÀS 13H")
+    etiqueta: str = ""
+    # Imagem da capa do Reel, quando não é a da primeira cena ("url:..." com a arte oficial em pé)
+    capa_midia: str = ""
 
     @field_validator("id")
     @classmethod

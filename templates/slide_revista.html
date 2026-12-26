@@ -85,6 +85,9 @@ mark { background: none; color: var(--destaque); }
   border-radius: 8px; }
 .p-capa.capa-grade .bloco { bottom: 330px; left: 50px; right: 50px; max-height: 760px; }
 .p-capa.capa-grade .etiqueta { margin-bottom: 20px; font-size: 26px; border-radius: 6px; }
+/* oferta ("GRÁTIS ATÉ 26/12 ÀS 13H"): precisa ser lida ainda na grade */
+.p-capa .etiqueta.oferta, .p-capa.capa-grade .etiqueta.oferta { background: var(--destaque); color: #0B0D12;
+  font-size: 42px; padding: 12px 24px; }
 .p-capa.capa-grade h1 { font-size: calc(122px * var(--escala)); line-height: .97;
   -webkit-text-stroke: 3px #000; paint-order: stroke fill; }
 .p-capa.capa-grade .sub { font-size: calc(34px * var(--escala)); margin-top: 14px; }
@@ -150,7 +153,7 @@ mark { background: none; color: var(--destaque); }
 {% macro etiqueta() -%}
   {%- if cena.selo and selos.get(cena.selo) %}{% set s = selos[cena.selo] -%}
   <p class="etiqueta selo" style="background: {{ s.cor }}; color: {{ s.texto }}">{{ s.rotulo }}</p>
-  {%- elif cena.kicker and papel in ('capa', 'fato') %}<p class="etiqueta">{{ cena.kicker }}</p>{% endif -%}
+  {%- elif cena.kicker and papel in ('capa', 'fato') %}<p class="etiqueta{{ ' oferta' if cena.oferta }}">{{ cena.kicker }}</p>{% endif -%}
 {%- endmacro %}
 
 <main class="bloco">

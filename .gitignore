@@ -7,6 +7,8 @@ __pycache__/
 # saida/: só o estado vai para o repositório (no modo nuvem); vídeos e slides ficam no cache
 saida/*
 !saida/fila.json
+!saida/gratis.json
+!saida/seguidores.csv
 !saida/metricas.csv
 !saida/biblioteca.json
 !saida/biblioteca_ultimo.txt

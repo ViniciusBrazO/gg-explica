@@ -96,6 +96,8 @@ def montar_slide(marca: Marca, video: Video, i: int, foto: Path | None, *, verti
     for campo in ("titulo", "texto", "kicker", "fonte", "rodape"):
         cena[campo] = preencher_variaveis(cena[campo], video.data)
     cena["itens"] = [preencher_variaveis(x, video.data) for x in cena["itens"]]
+    if i == 0 and video.etiqueta:      # oferta: a capa mostra "GRÁTIS ATÉ ..." no lugar do selo
+        cena["kicker"], cena["selo"], cena["oferta"] = preencher_variaveis(video.etiqueta, video.data), None, True
     idioma = marca.dados.get("idioma", "pt")
     papel = "capa" if vertical else papel_do_slide(video, i)
     modelo = modelo_da_marca(marca)

@@ -380,6 +380,17 @@ def cmd_nuvem(args) -> int:
     return plano()
 
 
+def cmd_gratis(args) -> int:
+    from . import gratis, jogos
+    if args.simular:
+        for o in jogos.ofertas_epic():
+            print(f"{o.nome} · {o.preco or 'sem preço'} · até {gratis.prazo_falado(o.fim)} · {o.link}")
+        return 0
+    criados = gratis.processar()
+    print(f"{len(criados)} Reel(s) de jogo grátis criado(s)")
+    return 0
+
+
 def cmd_meta(args) -> int:
     from .meta import ErroMeta, conferir
     try:
@@ -1015,6 +1026,10 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("nuvem", help="modo GitHub Actions: decide se a rodada é leve ou pesada")
     p.add_argument("acao", choices=["plano"])
     p.set_defaults(func=cmd_nuvem)
+
+    p = sub.add_parser("gratis", help="jogo grátis na Epic vira pauta de Reel (--simular só mostra)")
+    p.add_argument("--simular", action="store_true")
+    p.set_defaults(func=cmd_gratis)
 
     p = sub.add_parser("meta", help="confere o token da Meta (Instagram e Página) sem publicar")
     p.add_argument("acao", choices=["conferir"])

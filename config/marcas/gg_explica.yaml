@@ -1,4 +1,5 @@
-# Identidade da página GG Explica (games: notícia, história e teorias).
+# Identidade da página GG Explica (games em geral, com o bolso do jogador em primeiro lugar).
+# Desde 25/12: jogo grátis, promoção, GTA (a âncora) e notícia/curiosidade de qualquer jogo.
 # Página sem jogar: notícia, história e teorias com a biblioteca oficial da Rockstar (trailers,
 # screenshots, artes) e visual de revista. O "Pão-Duro" é o quadro de ofertas (série pao_duro):
 # desde o primeiro dia, no máximo 1 a cada 6 posts, sempre com arte da página e foto do produto.
@@ -10,7 +11,7 @@ arroba: "@gg.explica"
 # Capa dos Reels (19/11): moldura e etiqueta da marca fixas, tudo dentro do recorte 3:4 da grade do perfil
 capa_reel:
   modelo: grade
-nicho: games (GTA 6 primeiro)
+nicho: games (jogo grátis, promoção e GTA)
 
 personagem: >
   O amigo que leu tudo e te conta em 40 segundos. Começa pelo fato, diz de onde veio a
@@ -90,9 +91,21 @@ post:
   aviso_publi: "#publi Link de afiliado: posso ganhar comissão."
   aviso_ia: "Narração com voz de IA."
   hashtags_base: ["#games"]         # no máximo 3 hashtags no total
-  cta_padrao: "Segue a GG Explica pra entender antes de todo mundo."
+  cta_padrao: "Segue a GG Explica: todo dia tem jogo grátis e promoção aqui."
 
 series:
+  gratis:
+    nome: GRÁTIS
+    descricao: Jogo pago que está de graça (loja oficial), com o prazo, o preço normal e como pegar.
+    leva_link: false
+  promocao:
+    nome: PROMOÇÃO
+    descricao: Jogo bom por preço baixo em liquidação oficial, com o preço de hoje, a loja e até quando.
+    leva_link: false
+  games:
+    nome: GAMES
+    descricao: Notícia e curiosidade de qualquer jogo que o brasileiro joga, com selo e fonte.
+    leva_link: false
   gameplay:
     nome: GAMEPLAY
     descricao: Os melhores momentos da gameplay da página (gravação própria no PS5), narrados com graça.

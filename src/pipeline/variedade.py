@@ -46,7 +46,7 @@ def _caminhos_diretos(video: Video) -> list[str]:
     caminhos = []
     for c in video.cenas:
         for m in (c.midia, c.fundo_clipe):
-            if m and not m.startswith("busca:"):
+            if m and not m.startswith(("busca:", "jogo:", "url:")):     # das lojas: variam sozinhas
                 caminhos.append(Path(m).as_posix())
     return caminhos
 

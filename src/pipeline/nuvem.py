@@ -85,6 +85,13 @@ def motivos_para_pesado(hoje: date | None = None, telegram=None, agora: datetime
         except Exception as e:                     # Telegram fora do ar não trava a publicação
             print(f"aviso: Telegram não respondeu ({e})")
 
+    from . import gratis
+    if gratis.ligado():
+        try:
+            motivos += [f"jogo grátis novo: {o.nome}" for o in gratis.pendentes()]
+        except Exception as e:                     # loja fora do ar não trava o resto
+            print(f"aviso: a Epic não respondeu ({str(e)[:120]})")
+
     if ALERTAS_PENDENTES.exists():
         motivos.append("notícia quente para o Claude")
 

@@ -62,8 +62,9 @@ def _quebrar(palavras: list[tuple[str, bool]], fonte, largura: int) -> list[list
 
 
 def desenhar_manchete(marca: Marca, titulo: str, selo: str | None, fonte_txt: str, credito: str,
-                      destino: Path) -> Path:
-    """PNG 1080x1920 transparente com sombra suave atrás, selo, manchete, fonte e crédito."""
+                      destino: Path, etiqueta: str = "") -> Path:
+    """PNG 1080x1920 transparente com sombra suave atrás, selo (ou etiqueta da oferta), manchete,
+    fonte e crédito."""
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
     # escurece de leve o terço de baixo, para a letra ler bem em qualquer imagem
     sombra = Image.new("L", (1, 1920), 0)
@@ -86,7 +87,15 @@ def desenhar_manchete(marca: Marca, titulo: str, selo: str | None, fonte_txt: st
     altura_linha = int(tamanho * 1.08)
     y = TOPO_MANCHETE
 
-    if selo and selo in marca.dados.get("selos", {}):
+    if etiqueta.strip():       # oferta: "GRÁTIS ATÉ 26/12 ÀS 13H" bem grande, na cor da marca
+        fe = _fonte(marca.fontes.get("titulo", "Anton"), 52)
+        while fe.getlength(etiqueta) > 900 and fe.size > 30:
+            fe = _fonte(marca.fontes.get("titulo", "Anton"), fe.size - 3)
+        w = int(fe.getlength(etiqueta)) + 52
+        x0 = (1080 - w) // 2
+        d.rounded_rectangle((x0, y - 96, x0 + w, y - 14), radius=12, fill=marca.cores["destaque"])
+        d.text((540, y - 55), etiqueta, font=fe, fill="#0B0D12", anchor="mm")
+    elif selo and selo in marca.dados.get("selos", {}):
         s = marca.dados["selos"][selo]
         fs = _fonte(marca.fontes.get("corpo", "Barlow"), 34)
         rotulo = s["rotulo"] + (" · NÃO CONFIRMADO" if selo in ("rumor", "teoria") else "")

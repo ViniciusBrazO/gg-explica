@@ -502,7 +502,7 @@ def _tomadas_da_cena(cena: Cena, duracao: float, evitar: set, usadas: list[str],
     tomadas: list[MidiaCena] = []
     for k in range(estilo_noticia.tomadas_por_cena(duracao)):
         titulo = re.sub(r"[*_]", "", cena.titulo or "")
-        alvo = consulta if (k == 0 or consulta.startswith("busca:")) else (
+        alvo = consulta if (k == 0 or consulta.startswith(("busca:", "jogo:", "url:"))) else (
             cena.fundo_clipe or f"busca:{titulo} vice city")
         falsa = cena.model_copy(update={"midia": alvo, "tipo": "tela_cheia", "midia_recorte": None,
                                         "midia_animacao": "nenhuma", "midia_destaque": None,
@@ -709,8 +709,11 @@ def renderizar_video(marca: Marca, video: Video, pasta_saida: Path, voz_forcada:
         selo = next((c.selo for c in video.cenas if c.selo), None)
         fonte_txt = next((c.fonte for c in video.cenas if c.fonte), "")
         credito = next((c.credito for c in video.cenas if c.credito), "") or "Imagens: Rockstar Games"
+        if video.etiqueta:
+            selo = None      # a etiqueta da oferta (GRÁTIS, prazo) fica no lugar do selo
         manchete = estilo_noticia.desenhar_manchete(marca, preencher_variaveis(primeira.titulo, hoje), selo,
-                                                    fonte_txt, credito, trabalho / "manchete.png")
+                                                    fonte_txt, credito, trabalho / "manchete.png",
+                                                    etiqueta=preencher_variaveis(video.etiqueta, hoje))
         seguir = estilo_noticia.desenhar_seguir(marca, video.chamada_seguir, trabalho / "seguir.png")
 
     # final: legenda queimada, áudio normalizado, pronto para celular

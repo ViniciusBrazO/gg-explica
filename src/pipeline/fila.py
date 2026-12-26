@@ -132,7 +132,7 @@ def abrir_vaga(marca: str, video_id: str, dia: str, limite: int | None = None) -
               and i.id != video_id and i.status in ("pendente", "publicado", "manual")]
     if len({i.id for i in do_dia}) < limite:
         return True, ""
-    prioritarios = ("radar_", "gameplay_")      # notícia do dia e gameplay própria valem mais que pauta antiga
+    prioritarios = ("gratis_", "radar_", "gameplay_")   # oferta com prazo, notícia e gameplay antes de pauta antiga
     if video_id.startswith(prioritarios):
         trocaveis = sorted((i for i in do_dia if not i.id.startswith(prioritarios) and i.status == "pendente"),
                            key=lambda i: i.quando)

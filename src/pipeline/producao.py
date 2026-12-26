@@ -108,6 +108,16 @@ def pasta_videos(marca: Marca) -> Path:
     return RAIZ / "saida" / "videos" / marca.id
 
 
+def midia_da_capa(video: Video, padrao):
+    """A arte escolhida para a capa (`capa_midia`); se não vier, a primeira imagem do vídeo."""
+    if video.capa_midia:
+        from .catalogo import resolver_midia
+        escolha = resolver_midia(video.capa_midia)
+        if escolha is not None and escolha.caminho.exists():
+            return str(escolha.caminho), escolha.inicio
+    return padrao
+
+
 def produzir(marca: Marca, video: Video, previa: bool = False, voz: Optional[str] = None) -> Resultado:
     """Renderiza um vídeo. Fora da prévia, coloca na fila do Instagram e no lote do TikTok
     e marca o vídeo como renderizado (quem chama salva a pauta)."""
@@ -135,7 +145,8 @@ def produzir(marca: Marca, video: Video, previa: bool = False, voz: Optional[str
     capa = pasta / info["capa"]
     try:                       # capa de verdade do Reel (vai como cover_url), não um quadro do vídeo
         from .carrossel import capa_do_reel
-        capa = capa_do_reel(marca, video, info.get("midia_capa"), arquivo.with_name(arquivo.stem + "_capa.jpg"),
+        capa = capa_do_reel(marca, video, midia_da_capa(video, info.get("midia_capa")),
+                            arquivo.with_name(arquivo.stem + "_capa.jpg"),
                             info.get("estilo_capa", "base"))
     except Exception as e:
         problemas = list(problemas) + [f"capa do Reel não saiu ({e}); vai um quadro do vídeo"]
