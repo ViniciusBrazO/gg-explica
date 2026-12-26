@@ -20,6 +20,14 @@ from pipeline.qualidade import checar_pauta
 saida = RAIZ / "saida" / "amostras_voz"
 saida.mkdir(parents=True, exist_ok=True)
 marca = carregar_marca("gg_explica")
+bruto = jogos._json(jogos.EPIC_GRATIS, {"locale": "pt-BR", "country": "BR", "allowCountries": "BR"})
+for e in bruto["data"]["Catalog"]["searchStore"]["elements"]:
+    total = (e.get("price") or {}).get("totalPrice") or {}
+    promos = e.get("promotions") or {}
+    print("epic:", e.get("title"), "|", e.get("offerType"), "|", total.get("originalPrice"), total.get("discountPrice"),
+          "|", [(p.get("startDate"), p.get("endDate"), (p.get("discountSetting") or {}).get("discountPercentage"))
+                for chave in ("promotionalOffers", "upcomingPromotionalOffers") for b in promos.get(chave) or []
+                for p in b.get("promotionalOffers", [])])
 ofertas = jogos.ofertas_epic()
 print(json.dumps([{"nome": o.nome, "preco": o.preco, "fim": o.fim.isoformat(), "link": o.link,
                    "editora": o.editora, "imagens": len(o.imagens), "capa": bool(o.arte_vertical)}

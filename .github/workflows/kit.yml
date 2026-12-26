@@ -198,7 +198,7 @@ jobs:
       - name: Amostras de voz (ramo amostras-voz, para ouvir pelo Claude)
         if: always() && (steps.t.outputs.tarefa == 'vozes-naturais' || steps.t.outputs.tarefa == 'reel-voz' || steps.t.outputs.tarefa == 'diag-voz' || steps.t.outputs.tarefa == 'previa-gratis')
         run: |
-          mkdir -p /tmp/am; cp saida/amostras_voz/*.mp* saida/amostras_voz/*.jpg /tmp/am/ 2>/dev/null; cp saida/amostras_voz/diag*.wav /tmp/am/ 2>/dev/null; ls /tmp/am/* >/dev/null 2>&1 || exit 0
+          mkdir -p /tmp/am; cp saida/amostras_voz/*.mp* /tmp/am/ 2>/dev/null || true; cp saida/amostras_voz/*.jpg /tmp/am/ 2>/dev/null || true; cp saida/amostras_voz/diag*.wav /tmp/am/ 2>/dev/null || true; ls /tmp/am/* >/dev/null 2>&1 || exit 0
           cd /tmp/am && git init -q -b amostras-voz && git add . && git -c user.name=gg-explica-bot -c user.email=actions@users.noreply.github.com commit -qm "amostras de voz"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" amostras-voz
 
