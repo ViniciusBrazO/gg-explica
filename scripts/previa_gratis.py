@@ -28,6 +28,17 @@ for e in bruto["data"]["Catalog"]["searchStore"]["elements"]:
           "|", [(p.get("startDate"), p.get("endDate"), (p.get("discountSetting") or {}).get("discountPercentage"))
                 for chave in ("promotionalOffers", "upcomingPromotionalOffers") for b in promos.get(chave) or []
                 for p in b.get("promotionalOffers", [])])
+for e in bruto["data"]["Catalog"]["searchStore"]["elements"]:
+    print("detalhe:", json.dumps({k: e.get(k) for k in ("title", "id", "description", "seller", "productSlug",
+          "urlSlug", "offerMappings", "catalogNs", "keyImages", "price")}, ensure_ascii=False)[:1800])
+try:
+    s = jogos.dados_da_steam("DEATHLOOP")
+    print("steam:", json.dumps(s, ensure_ascii=False)[:1500])
+    d = jogos._json(jogos.STEAM_DETALHES, {"appids": s["appid"], "cc": "br", "l": "portuguese"})[str(s["appid"])]["data"]
+    print("steam preco:", json.dumps(d.get("price_overview"), ensure_ascii=False))
+    print("steam filmes:", json.dumps((d.get("movies") or [])[:1], ensure_ascii=False)[:900])
+except Exception as e:  # noqa: BLE001
+    print("steam erro:", repr(e))
 ofertas = jogos.ofertas_epic()
 print(json.dumps([{"nome": o.nome, "preco": o.preco, "fim": o.fim.isoformat(), "link": o.link,
                    "editora": o.editora, "imagens": len(o.imagens), "capa": bool(o.arte_vertical)}
