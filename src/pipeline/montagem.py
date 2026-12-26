@@ -493,12 +493,13 @@ def _tomada_gameplay(cena: Cena, duracao: float, andamento: dict[str, float]) ->
     return MidiaCena.da_cena(falsa)
 
 
-def _tomadas_da_cena(cena: Cena, duracao: float, evitar: set, usadas: list[str], semente: str) -> list[MidiaCena]:
+def _tomadas_da_cena(cena: Cena, duracao: float, evitar: set, usadas: list[str], semente: str,
+                     reserva: str = "busca:vice city cidade") -> list[MidiaCena]:
     """Estilo notícia: 1 tomada a cada ~2,6 s, cada uma de uma imagem ou trecho diferente.
     Usa a busca/arquivo da cena (midia ou fundo_clipe); a primeira respeita o arquivo escolhido."""
     from . import estilo_noticia
     from .catalogo import chave_uso
-    consulta = cena.midia or cena.fundo_clipe or "busca:vice city cidade"
+    consulta = cena.midia or cena.fundo_clipe or reserva
     tomadas: list[MidiaCena] = []
     for k in range(estilo_noticia.tomadas_por_cena(duracao)):
         titulo = re.sub(r"[*_]", "", cena.titulo or "")
@@ -607,7 +608,9 @@ def renderizar_video(marca: Marca, video: Video, pasta_saida: Path, voz_forcada:
                 arq = arquivo_gameplay(cena)
                 andamento_gameplay[arq] = andamento_gameplay.get(arq, 0.0) + duracao
             elif noticia:
-                tomadas = _tomadas_da_cena(cena, duracao, evitar_aqui, usadas, f"{video.id}|{i}")
+                reserva = next((c.midia or c.fundo_clipe for c in video.cenas if c.midia or c.fundo_clipe),
+                               "busca:vice city cidade")
+                tomadas = _tomadas_da_cena(cena, duracao, evitar_aqui, usadas, f"{video.id}|{i}", reserva)
                 if midia_capa is None and tomadas:
                     midia_capa = (str(tomadas[0].caminho), tomadas[0].inicio or 0.0)
                 trechos.append(Trecho([], estilo_noticia.moldura_vazia(trabalho / "moldura_vazia.png"),

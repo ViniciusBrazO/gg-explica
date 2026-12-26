@@ -15,7 +15,7 @@ import re
 import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Optional
@@ -120,7 +120,11 @@ def alertas(noticias: list[Noticia], cfg_alerta: dict, agora: Optional[datetime]
         else:
             grupos.append([n])
     quentes = []
+    interessa = re.compile(cfg_alerta["filtro"], re.IGNORECASE) if cfg_alerta.get("filtro") else None
     for g in grupos:
+        # games em geral trazem notícia demais: só vira alerta o que é da página (GTA, jogo grátis, adiamento)
+        if interessa and not any(interessa.search(n.titulo) for n in g):
+            continue
         oficiais = any(n.selo_sugerido == "confirmado" for n in g)
         serias = {n.dominio for n in g if n.selo_sugerido in ("confirmado", "relato")}
         palavras = [p.lower() for p in cfg_alerta.get("palavras_quentes", [])]
@@ -130,14 +134,27 @@ def alertas(noticias: list[Noticia], cfg_alerta: dict, agora: Optional[datetime]
     return quentes
 
 
-def _vistos() -> set[str]:
+MAXIMO_VISTOS = 30000          # alguns dias de notícias; a lista fica na ordem de chegada
+DIAS_DE_ARQUIVO = 14           # os arquivos do dia mais velhos que isso saem do repositório
+
+
+def _vistos() -> list[str]:
     arq = PASTA_RADAR / "vistos.json"
-    return set(json.loads(arq.read_text(encoding="utf-8"))) if arq.exists() else set()
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
 
 
-def _salvar_vistos(vistos: set[str]) -> None:
+def _salvar_vistos(vistos: list[str]) -> None:
+    """Descarta os mais antigos. (Até 25/12 a lista era ordenada pelo código e o corte jogava fora
+    notícias recentes, que voltavam como "novas" a cada rodada.)"""
     PASTA_RADAR.mkdir(parents=True, exist_ok=True)
-    (PASTA_RADAR / "vistos.json").write_text(json.dumps(sorted(vistos)[-5000:]), encoding="utf-8")
+    (PASTA_RADAR / "vistos.json").write_text(json.dumps(vistos[-MAXIMO_VISTOS:]), encoding="utf-8")
+
+
+def _limpar_antigos(hoje: date) -> None:
+    limite = (hoje - timedelta(days=DIAS_DE_ARQUIVO)).isoformat()
+    for arq in PASTA_RADAR.glob("????-??-??.jsonl"):
+        if arq.stem < limite:
+            arq.unlink()
 
 
 def rodar(sessao=None, agora: Optional[datetime] = None) -> tuple[list[Noticia], list[list[Noticia]]]:
@@ -164,14 +181,16 @@ def rodar(sessao=None, agora: Optional[datetime] = None) -> tuple[list[Noticia],
         except (requests.RequestException, ET.ParseError):
             continue
     vistos = _vistos()
-    novas = [n for n in {n.id: n for n in todas}.values() if n.id not in vistos]
+    ja = set(vistos)
+    novas = [n for n in {n.id: n for n in todas}.values() if n.id not in ja]
     if novas:
         PASTA_RADAR.mkdir(parents=True, exist_ok=True)
-        dia = (agora or datetime.now()).date().isoformat()
-        with open(PASTA_RADAR / f"{dia}.jsonl", "a", encoding="utf-8") as f:
+        dia = (agora or datetime.now()).date()
+        with open(PASTA_RADAR / f"{dia.isoformat()}.jsonl", "a", encoding="utf-8") as f:
             for n in novas:
                 f.write(json.dumps(asdict(n), ensure_ascii=False) + "\n")
-        _salvar_vistos(vistos | {n.id for n in novas})
+        _salvar_vistos(vistos + [n.id for n in novas])
+        _limpar_antigos(dia)
     return novas, alertas(novas, cfg.get("alerta", {}), agora)
 
 

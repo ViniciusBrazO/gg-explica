@@ -9,6 +9,7 @@ saida/*
 !saida/fila.json
 !saida/gratis.json
 !saida/seguidores.csv
+!saida/metricas_resumo.md
 !saida/metricas.csv
 !saida/biblioteca.json
 !saida/biblioteca_ultimo.txt

@@ -13,7 +13,7 @@ from .marca import RAIZ
 ARQUIVO = RAIZ / "saida" / "radar" / "dossie.md"
 
 
-def montar(hoje: date | None = None, maximo: int = 8, por_assunto: int = 3) -> tuple[int, int]:
+def montar(hoje: date | None = None, maximo: int = 12, por_assunto: int = 2) -> tuple[int, int]:
     """Grava saida/radar/dossie.md; devolve (assuntos, matérias com texto)."""
     from .redator import com_textos, noticias_pendentes
     hoje = hoje or date.today()

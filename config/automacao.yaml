@@ -14,7 +14,14 @@ radar:
     - {q: "GTA Online", idioma: pt}
     - {q: "GTA Online bonuses this week", idioma: en}
     - {q: "GTA Online free car", idioma: en}
-  # Feeds dos próprios sites (o link abre a matéria; o redator lê o texto). Só entra o que fala de GTA 6.
+    # Games em geral (25/12): o que está de graça ou barato e o que o brasileiro joga
+    - {q: "jogo de graça PC OR PS5 OR Xbox OR celular", idioma: pt}
+    - {q: "PS Plus OR Game Pass novos jogos", idioma: pt}
+    - {q: "promoção Steam OR PS Store jogos", idioma: pt}
+    - {q: "free game to keep Steam OR Epic", idioma: en}
+    - {q: "Fortnite OR Minecraft OR \"Free Fire\" novidade", idioma: pt}
+    - {q: "novo jogo anunciado data de lançamento", idioma: pt}
+  # Feeds dos próprios sites (o link abre a matéria; o redator lê o texto). Só entra o que o filtro pega.
   feeds_diretos:
     - https://blog.playstation.com/feed/
     - https://news.xbox.com/en-us/feed/
@@ -29,7 +36,7 @@ radar:
     - https://www.gamesradar.com/feeds/all/
     - https://www.pushsquare.com/feeds/latest
     - https://www.pcgamer.com/rss/
-  filtro_diretos: 'gta\s*(6|vi)\b|grand theft auto vi|rockstar games|gta\s*online'
+  filtro_diretos: 'gta\s*(6|vi)\b|grand theft auto|rockstar games|gta\s*online|free (games?|to keep)|de graça|gr[aá]tis|ps plus|game pass|steam sale|promo[çc][ãa]o|fortnite|minecraft|free fire|ea sports fc|call of duty|resident evil|elden ring|nintendo switch 2|release date|data de lan[çc]amento|delay|adiad'
   # Domínio da fonte -> selo sugerido. O Claude confere antes de usar.
   fontes:
     confirmado: [rockstargames.com, take2games.com, blog.playstation.com, playstation.com, news.xbox.com,
@@ -39,6 +46,8 @@ radar:
              tecmundo.com.br, omelete.com.br, theenemy.com.br, uol.com.br, g1.globo.com]
   # Alerta quente: fonte oficial, ou o mesmo assunto em várias fontes sérias em pouco tempo.
   alerta:
+    # só estes assuntos viram alerta na hora (o resto entra no radar das 07h e das 17h)
+    filtro: 'gta|grand theft|rockstar|jogos? (de gra[çc]a|gr[aá]tis)|de gra[çc]a|free (games?|to keep)|adiad'
     fontes_diferentes: 3
     janela_horas: 3
     # Assunto muito relevante: uma fonte séria basta, e o post sai na hora (ignora os horários base).

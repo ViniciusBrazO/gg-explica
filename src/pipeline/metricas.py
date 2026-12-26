@@ -50,6 +50,24 @@ def coletar() -> int:
 
 
 RESUMO = RAIZ / "saida" / "metricas_resumo.md"
+SEGUIDORES = RAIZ / "saida" / "seguidores.csv"
+
+
+def registrar_seguidores(marca_id: str = "gg_explica", sessao=None) -> int:
+    """Seguidores de hoje em saida/seguidores.csv: é o número que diz se a página está crescendo."""
+    s = sessao or requests.Session()
+    cred = Credenciais.da_marca(marca_id)
+    r = s.get(f"{GRAPH}/{cred.versao}/{cred.ig_user_id}",
+              params={"fields": "followers_count", "access_token": cred.token}, timeout=30)
+    r.raise_for_status()
+    total = int(r.json()["followers_count"])
+    novo = not SEGUIDORES.exists()
+    SEGUIDORES.parent.mkdir(parents=True, exist_ok=True)
+    with open(SEGUIDORES, "a", newline="", encoding="utf-8") as f:
+        if novo:
+            f.write("coletado_em,marca,seguidores\n")
+        f.write(f"{datetime.now(FUSO).isoformat(timespec='minutes')},{marca_id},{total}\n")
+    return total
 
 
 def coletar_conta(marca_id: str = "gg_explica", limite: int = 40, sessao=None) -> list[dict]:

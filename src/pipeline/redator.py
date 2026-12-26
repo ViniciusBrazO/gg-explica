@@ -134,7 +134,18 @@ def noticias_pendentes(hoje: date, maximo: int = 6) -> list[dict]:
         quente = any(p in n["titulo"].lower() for n in g for p in quentes)
         return (oficial, quente, serias, len(g))
     grupos.sort(key=forca, reverse=True)
-    return [{"ids": [n["id"] for n in g], "manchetes": g[:5]} for g in grupos[:maximo]]
+    return [{"ids": [n["id"] for n in g], "manchetes": g[:5]} for g in intercalar(grupos)[:maximo]]
+
+
+def intercalar(grupos: list[list[dict]]) -> list[list[dict]]:
+    """Alterna GTA e outros jogos: sem isso o volume de GTA esconde o resto (linha editorial de 25/12)."""
+    e_gta = lambda g: bool(re.search(r"gta|grand theft|rockstar", g[0]["titulo"], re.IGNORECASE))
+    gta = [g for g in grupos if e_gta(g)]
+    outros = [g for g in grupos if not e_gta(g)]
+    saida = []
+    for i in range(max(len(gta), len(outros))):
+        saida += outros[i:i + 1] + gta[i:i + 1]
+    return saida
 
 
 def com_textos(assuntos: list[dict], por_assunto: int = 2) -> list[dict]:

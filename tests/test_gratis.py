@@ -137,3 +137,16 @@ def test_jogo_surpresa_sem_preco_na_epic_usa_o_cheio_da_steam(pastas):
     video = json.loads(next((pastas / "pautas").glob("*.json")).read_text(encoding="utf-8"))["videos"][0]
     assert "que custa quase 250 reais na Steam" in video["cenas"][0]["narracao"]
     assert "Preço cheio na Steam: R$ 249,95" in video["legenda_post"]
+
+
+def test_radar_nao_repete_noticia_e_so_alerta_o_que_interessa(tmp_path, monkeypatch):
+    from pipeline import radar
+    monkeypatch.setattr(radar, "PASTA_RADAR", tmp_path)
+    monkeypatch.setattr(radar, "MAXIMO_VISTOS", 3)
+    radar._salvar_vistos(["f", "e", "d", "a"])
+    assert radar._vistos() == ["e", "d", "a"]        # sai o mais antigo, não o de código menor
+    agora = datetime(2026, 12, 26, 15, tzinfo=timezone.utc)
+    nota = lambda t: radar.Noticia(t, "https://x", "Xbox Wire", "news.xbox.com", agora.isoformat(), "confirmado")
+    quentes = radar.alertas([nota("Novo controle colorido à venda"), nota("GTA Online dá carro de graça")],
+                            {"filtro": "gta|de graça"}, agora)
+    assert [g[0].titulo for g in quentes] == ["GTA Online dá carro de graça"]
