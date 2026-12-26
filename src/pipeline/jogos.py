@@ -16,7 +16,7 @@ import re
 import subprocess
 import unicodedata
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Optional
 from urllib.parse import urlparse
@@ -36,6 +36,7 @@ STEAM_AVALIACOES = "https://store.steampowered.com/appreviews/{}"
 CABECALHO = {"User-Agent": "paginas-nicho (+https://github.com/ViniciusBrazO/gg-explica)"}
 TAMANHO_MAXIMO = 20 * 1024 * 1024
 SEGUNDOS_TRAILER, PULAR_ABERTURA, SEGUNDOS_TRECHO = 40, 8, 3.2
+DIAS_DE_PROMOCAO = 16        # grátis por até duas semanas; mais que isso é jogo grátis de sempre
 
 
 @dataclass
@@ -75,7 +76,7 @@ def _link_epic(e: dict) -> str:
         if lista:
             slug = lista[0].get("pageSlug", "")
             break
-    slug = slug or (e.get("productSlug") or e.get("urlSlug") or "").removesuffix("/home")
+    slug = slug or (e.get("productSlug") or "").removesuffix("/home").strip("[]")
     if not slug:
         return "https://store.epicgames.com/pt-BR/free-games"
     tipo = "bundles" if e.get("offerType") == "BUNDLE" else "p"
@@ -97,18 +98,23 @@ def ofertas_epic(sessao=None, agora: Optional[datetime] = None) -> list[Oferta]:
         nome = (e.get("title") or "").strip()
         if not janelas or not nome or re.search(r"mystery|misterio", _simples(nome)) or e.get("offerType") == "ADD_ON":
             continue
-        if not total.get("originalPrice"):
-            continue      # jogo que sempre foi grátis não é notícia
-        preco = (total.get("fmtPrice") or {}).get("originalPrice", "").replace("\xa0", " ").strip()
+        inicio, fim = janelas[0]
+        if fim - inicio > timedelta(days=DIAS_DE_PROMOCAO):
+            continue      # "grátis" sem prazo curto não é notícia
+        # nos jogos surpresa de fim de ano a Epic informa preço 0: o preço cheio vem da Steam
+        preco = (total.get("fmtPrice") or {}).get("originalPrice", "").replace("\xa0", " ").strip() \
+            if total.get("originalPrice") else ""
+        editora = (e.get("seller") or {}).get("name", "")
+        descricao = (e.get("description") or "").strip()
         ordem = ["OfferImageWide", "DieselStoreFrontWide", "featuredMedia", "OfferImageTall",
                  "DieselStoreFrontTall", "Thumbnail"]
         imagens = [k["url"] for k in sorted((k for k in e.get("keyImages", []) if k.get("type") in ordem),
                                              key=lambda k: ordem.index(k["type"])) if k.get("url")]
-        inicio, fim = janelas[0]
         saida.append(Oferta(id=f"{e.get('id', nome)}|{inicio:%Y%m%d%H}", nome=nome,
-                            descricao=(e.get("description") or "").strip(), preco=preco,
+                            descricao="" if _simples(descricao) == _simples(nome) else descricao, preco=preco,
                             inicio=inicio, fim=fim, link=_link_epic(e),
-                            editora=(e.get("seller") or {}).get("name", ""), imagens=list(dict.fromkeys(imagens)),
+                            editora="" if "test account" in editora.lower() else editora,
+                            imagens=list(dict.fromkeys(imagens)),
                             arte_vertical=next((k["url"] for k in e.get("keyImages", [])
                                                 if k.get("type") in ("OfferImageTall", "DieselStoreFrontTall")), "")))
     return saida
@@ -146,7 +152,10 @@ def dados_da_steam(nome: str, sessao=None) -> Optional[dict]:
         trailer = mp4.get("max") or mp4.get("480") or m.get("hls_h264") or ""
         if trailer:
             break
-    info = {"appid": appid, "nome": d.get("name", nome),
+    preco = d.get("price_overview") or {}
+    info = {"appid": appid, "nome": d.get("name", nome), "descricao": d.get("short_description", ""),
+            "preco_cheio": (preco.get("initial_formatted") or preco.get("final_formatted") or "")
+            if preco.get("currency") == "BRL" else "",
             "editora": (d.get("publishers") or d.get("developers") or [""])[0],
             "screenshots": [s["path_full"] for s in d.get("screenshots") or [] if s.get("path_full")][:10],
             "trailer": trailer, "avaliacao": None, "total_avaliacoes": 0,

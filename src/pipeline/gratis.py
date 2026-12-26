@@ -74,17 +74,18 @@ def prazo_curto(fim: datetime) -> str:
     return f"ATÉ {local:%d/%m} ÀS {local.hour}H"
 
 
-def o_que_e(oferta: jogos.Oferta) -> str:
+def o_que_e(oferta: jogos.Oferta, steam: Optional[dict] = None) -> str:
     """Uma frase sobre o jogo, escrita pelo Gemini só com a descrição da loja. Sem chave, fica sem."""
     from .gemini import disponivel, gerar_json
-    if not disponivel() or not oferta.descricao:
+    descricao = (steam or {}).get("descricao") or oferta.descricao
+    if not disponivel() or not descricao:
         return ""
     try:
         r = gerar_json(
             "Você escreve uma única frase falada, em português do Brasil, de no máximo 16 palavras, dizendo que "
             "tipo de jogo é este, para um Reel. Use só o que está na descrição. Sem adjetivo de propaganda, sem "
             "preço, sem 'grátis', sem travessão. Responda JSON: {\"frase\": \"...\"}",
-            f"Jogo: {oferta.nome}\nDescrição da loja: {oferta.descricao[:800]}", temperatura=0.4)
+            f"Jogo: {oferta.nome}\nDescrição da loja: {descricao[:800]}", temperatura=0.4)
         frase = str(r.get("frase", "")).strip()
     except Exception as e:  # noqa: BLE001  (sem a frase o Reel sai igual)
         print(f"  aviso: sem a frase sobre o jogo ({str(e)[:100]})")
@@ -110,9 +111,10 @@ def montar_video(oferta: jogos.Oferta, saida: datetime, steam: Optional[dict] = 
         return {"tipo": tipo, "titulo": titulo, "narracao": narracao, "fundo_clipe": midia, "credito": credito,
                 **extra}
 
-    custa = f", um jogo de {oferta.preco}," if oferta.preco else ""
+    preco, onde = (oferta.preco, "Epic") if oferta.preco else ((steam or {}).get("preco_cheio", ""), "Steam")
+    custa = f", que custa {preco} na {onde}," if preco else ""
     cenas = [
-        cena("gancho", f"*{nome}* de graça", f"{nome}{custa} está de graça no PC.", estilo="manchete", **fato),
+        cena("gancho", f"*{nome}* de graça", f"{nome}{custa} está de graça no PC pela Epic.", estilo="manchete", **fato),
         cena("texto", "Prazo", f"Só até {prazo_falado(oferta.fim)}. Pegou, é seu para sempre.", **fato),
     ]
     if frase:
@@ -128,7 +130,7 @@ def montar_video(oferta: jogos.Oferta, saida: datetime, steam: Optional[dict] = 
 
     legenda = (f"{nome.upper()} DE GRAÇA NO PC! 🎮\n\n"
                f"Jogo grátis na Epic Games Store até {oferta.fim.astimezone(FUSO):%d/%m às %Hh} (Brasília)."
-               f"{f' Preço normal: {oferta.preco}.' if oferta.preco else ''}\n"
+               f"{f' Preço cheio na {onde}: {preco} (em {saida:%d/%m}).' if preco else ''}\n"
                "Como pegar: abra a Epic Games Store (site ou app), entre na sua conta, ache o jogo e toque em "
                "obter. Depois é seu para sempre.\n\n"
                "Manda pro parceiro que joga no PC. Você já pegou?\n\n"
@@ -156,7 +158,7 @@ def processar(marca_id: str = "gg_explica", sessao=None, agora: Optional[datetim
             steam = None
         if steam and not jogos.material_do_jogo(steam["nome"], sessao):
             steam = None
-        video = montar_video(oferta, saida, steam, o_que_e(oferta))
+        video = montar_video(oferta, saida, steam, o_que_e(oferta, steam))
         arq = PASTA_PAUTAS / f"gratis_{saida:%Y-%m-%d}_{marca_id}.json"
         dados = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {
             "marca": marca_id, "semana": f"{saida:%Y}-W{saida.isocalendar()[1]:02d}", "videos": []}

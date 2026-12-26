@@ -58,6 +58,7 @@ class Lojas:
         if "appdetails" in url:
             return Resposta({"10": {"success": True, "data": {
                 "name": "Jogo X", "publishers": ["Editora X"],
+                "price_overview": {"currency": "BRL", "initial_formatted": "R$ 249,95", "final_formatted": "R$ 49,99"},
                 "screenshots": [{"path_full": f"https://cdn.akamai.steamstatic.com/s{i}.jpg"} for i in range(6)]}}})
         if "appreviews" in url:
             return Resposta({"query_summary": {"total_reviews": 2000, "total_positive": 1640}})
@@ -77,7 +78,7 @@ def pastas(tmp_path, monkeypatch):
 
 def test_so_entra_jogo_pago_e_100_por_cento_gratis(pastas):
     ofertas = [_oferta_epic("Jogo X"), _oferta_epic("Pela Metade", desconto=50), _oferta_epic("Jogo Misterioso"),
-               _oferta_epic("Sempre Grátis", preco=0), _oferta_epic("Pacote", tipo="ADD_ON"),
+               _oferta_epic("Sempre Grátis", preco=0, horas=24 * 60), _oferta_epic("Pacote", tipo="ADD_ON"),
                _oferta_epic("Já Acabou", horas=-2)]
     achadas = jogos.ofertas_epic(Lojas(ofertas), AGORA.astimezone(timezone.utc))
     assert [o.nome for o in achadas] == ["Jogo X"]
@@ -129,3 +130,10 @@ def test_pauta_gerada_passa_na_checagem(pastas, monkeypatch):
                         lambda m, **k: jogos.resolver(m, sessao=lojas))
     bloqueios, _ = checar_pauta(carregar_marca("gg_explica"), video)
     assert bloqueios == []
+
+
+def test_jogo_surpresa_sem_preco_na_epic_usa_o_cheio_da_steam(pastas):
+    gratis.processar(sessao=Lojas([_oferta_epic("Jogo X", preco=0)]), agora=AGORA)
+    video = json.loads(next((pastas / "pautas").glob("*.json")).read_text(encoding="utf-8"))["videos"][0]
+    assert "que custa R$ 249,95 na Steam" in video["cenas"][0]["narracao"]
+    assert "Preço cheio na Steam: R$ 249,95" in video["legenda_post"]
