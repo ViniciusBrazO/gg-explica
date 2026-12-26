@@ -159,6 +159,11 @@ def checar_arquivo(marca: Marca, arquivo: Path) -> list[str]:
     if not any(s["codec_type"] == "audio" for s in info["streams"]):
         problemas.append("sem faixa de áudio")
     dur = float(info["format"]["duration"])
+    if video:
+        from .sonda import duracao_da_imagem
+        imagem = duracao_da_imagem(arquivo)
+        if imagem < dur - 0.6:
+            problemas.append(f"vídeo cortado: a imagem para aos {imagem:.1f}s e o som vai até {dur:.1f}s")
     if not marca.video["duracao_min_s"] <= dur <= marca.video["duracao_max_s"]:
         problemas.append(f"duração de {dur:.1f}s fora do intervalo da marca")
     return problemas

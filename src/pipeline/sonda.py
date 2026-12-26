@@ -58,3 +58,15 @@ def video(arquivo: Path | str) -> dict:
 
 def duracao(arquivo: Path | str) -> float:
     return float(sondar(arquivo)["format"]["duration"])
+
+
+def duracao_da_imagem(arquivo: Path | str) -> float:
+    """Segundos da faixa de vídeo (sem o áudio). É o que denuncia vídeo cortado: a imagem congela e a
+    narração continua."""
+    r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(arquivo), "-map", "0:v:0", "-c", "copy",
+                        "-f", "null", "-"], capture_output=True, text=True)
+    tempos = re.findall(r"time=(\d+):(\d+):(\d+(?:\.\d+)?)", r.stderr)
+    if not tempos:
+        raise RuntimeError(f"não deu para medir o vídeo de {arquivo}: {r.stderr[-300:]}")
+    h, m, s = tempos[-1]
+    return int(h) * 3600 + int(m) * 60 + float(s)

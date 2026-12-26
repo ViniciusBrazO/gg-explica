@@ -23,6 +23,7 @@ from .cartoes import CAIXA_MIDIA, desenhar_fundo, desenhista, montar_html
 from .catalogo import Escolha, registrar_uso, resolver_midia
 from .legendas import gerar_ass
 from .marca import RAIZ, Marca
+from .sonda import duracao_da_imagem
 from .midia import buscar_broll, imagem_produto
 from .modelos import TIPOS_COM_MIDIA, Cena, Video
 from .voz import Fala, Palavra, criar_voz, falar_continuo, texto_para_fala
@@ -39,6 +40,8 @@ ZOOM_IMAGEM = 0.10       # imagem parada ganha uma aproximação lenta de 10% du
 SUPER = 4                # zoom/deriva calculados em 4x e reduzidos: passo de 1/4 de pixel, sem tremer
 SUPER_FUNDO = 3          # o fundo dos cartões é grande; 3x já tira o "degrau" da deriva
 TRANSICAO = 0.35         # segundos de transição entre cenas (o trecho anterior dura isso a mais)
+FORMATO_UNICO = ("scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,"
+                 "setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709")
 PASSO_PALAVRA = 0.11     # o título entra palavra por palavra, uma a cada 0,11 s
 MAX_PASSOS_TITULO = 9    # título longo: as últimas palavras entram juntas
 BARRA_ALTURA = 9         # barra de progresso no topo do Reel
@@ -221,7 +224,9 @@ def _filtros_cartoes(t: Trecho, primeiro_indice: int) -> tuple[list[str], list[s
             # cartão seguinte é o mesmo com mais um item visível; troca no tempo certo
             partes.append(f"[{idx}:v]format=rgba[c{k}]")
             partes.append(f"[s{k-1}][c{k}]overlay=x=0:y=0:enable='gte(t,{inicio:.3f})':shortest=0[s{k}]")
-    partes.append(f"[s{len(t.cartoes)}]format=yuv420p[v]")
+    # todo trecho sai com o mesmo formato de cor: o ffmpeg 7 (reserva da nuvem) cortava o vídeo
+    # quando um trecho de trailer (bt709) se juntava a um de imagem (cor sem marcação)
+    partes.append(f"[s{len(t.cartoes)}]{FORMATO_UNICO}[v]")
     return entradas, partes
 
 
@@ -746,6 +751,9 @@ def renderizar_video(marca: Marca, video: Video, pasta_saida: Path, voz_forcada:
               f"{filtro_barra(deslocamento, marca.cores['destaque'])};{audio}")
     _ff([*entradas, "-filter_complex", filtro, "-map", "[v]", "-map", "[a]", *parametros_instagram(),
          "-t", f"{deslocamento:.3f}", str(final)], cwd=trabalho)
+    imagem = duracao_da_imagem(final)
+    if imagem < deslocamento - 0.6:          # nunca entrega vídeo com a imagem congelada
+        raise RuntimeError(f"vídeo cortado em {video.id}: imagem {imagem:.1f}s de {deslocamento:.1f}s")
 
     variedade.registrar(video, usadas, estilo_capa)
     # capa: quadro do primeiro cartão, já com o fundo
