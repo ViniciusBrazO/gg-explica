@@ -618,6 +618,10 @@ def renderizar_video(marca: Marca, video: Video, pasta_saida: Path, voz_forcada:
                 tomadas = _tomadas_da_cena(cena, duracao, evitar_aqui, usadas, f"{video.id}|{i}", reserva)
                 if midia_capa is None and tomadas:
                     midia_capa = (str(tomadas[0].caminho), tomadas[0].inicio or 0.0)
+                if not tomadas and i == 0 and cena.midia and cena.midia.startswith(("jogo:", "url:")):
+                    raise FileNotFoundError(f"sem material oficial para '{cena.midia}': o Reel não sai sem imagem")
+                if not tomadas and i == 0 and (cena.fundo_clipe or "").startswith(("jogo:", "url:")):
+                    raise FileNotFoundError(f"sem material oficial para '{cena.fundo_clipe}': o Reel não sai sem imagem")
                 trechos.append(Trecho([], estilo_noticia.moldura_vazia(trabalho / "moldura_vazia.png"),
                                       fundo_marca, False, fala, duracao, sum(x.duracao for x in trechos),
                                       tomadas[0] if tomadas else None, marca.cores["destaque"],

@@ -1,11 +1,11 @@
 # Páginas de nicho: GG Explica e Seul no Bolso
 
 Pipeline que produz posts sem rosto e **sem jogar**: reels verticais (manchete ou cartões +
-narração de IA + legenda karaokê + cenas da biblioteca oficial da Rockstar com crédito) e carrosséis
+narração de IA + legenda karaokê + material oficial com crédito) e carrosséis
 4:5. Publica no Instagram, no Facebook e no YouTube Shorts pelas APIs oficiais e prepara lotes para
 TikTok e Kwai. A página de games é a **GG Explica** (`gg_explica`, e `gg_explica_es` para a América
-Latina): engajamento primeiro (notícia, GTA no Brasil, história, teorias com selo) e ofertas com
-arte própria desde o início, no máximo 1 a cada 6 posts.
+Latina). **Linha editorial desde 26/12: games em geral** (jogo grátis, promoção, GTA e grandes notícias),
+em `prompts/linha_editorial.md`; ofertas com arte própria, no máximo 1 a cada 6 posts.
 `gamer_pao_duro` é a identidade antiga, mantida só como referência.
 Dono do projeto: Vinicius. Idioma do código, dos comentários e das mensagens: português do Brasil.
 
@@ -21,7 +21,8 @@ Estas regras protegem as contas e o dono do projeto. Nenhuma tarefa justifica qu
 2. **Conteúdo original, trecho de terceiros só como citação.** Nunca baixe ou reaproveite vídeo de
    outro criador, fancam, foto de ídolo ou trecho de filme/série. Fundo em vídeo: Pexels, gravação
    própria ou material oficial salvo em `clipes/`. Trecho de jogo (cenas `midia`, `tela_cheia` e
-   `fundo_clipe`) só da biblioteca oficial (`paginas biblioteca`, pacotes da página de mídia da
+   `fundo_clipe`) de outros jogos só da página oficial da loja (Steam ou Epic), baixado pelo kit
+   (`jogo:<nome>`, `url:`), em corte curto e com crédito da editora; de GTA, só da biblioteca oficial (`paginas biblioteca`, pacotes da página de mídia da
    Rockstar) ou de material oficial salvo com `paginas oficial`, em corte curto, com análise por cima
    e `credito`. Imagem que só existe num veículo de imprensa não entra. Nunca: vazamento ou material de
    antes do lançamento, cena de cinema isolada, o final do jogo, TV/rádio do jogo como atração,
@@ -66,6 +67,15 @@ manda o original para a lixeira do Drive, o Gemini assiste uma cópia leve e mar
 o kit corta em `saida/cache/gameplay/` e registra em `saida/gameplay/momentos.json`; a tarefa `gameplay` do
 Claude (`prompts/gameplay.md`) escreve o roteiro curto (só texto) e o kit monta com o trecho contínuo
 (`montagem.e_gameplay`). Gameplay e radar têm preferência sobre pauta antiga no teto diário.
+
+**Jogo grátis automático (26/12):** `src/pipeline/gratis.py` lê as ofertas de 100% da Epic nas rodadas
+pesadas, escreve `pautas/gratis_<data>_gg_explica.json` sem o Claude (preço cheio conferido na Steam, material
+da loja por `src/pipeline/jogos.py`) e guarda o que já saiu em `saida/gratis.json`. Teste sem publicar: tarefa
+`previa-gratis`.
+
+**ffmpeg na nuvem:** se o apt falhar, entra o ffmpeg 7 do pip. Todo trecho sai com a mesma cor
+(`montagem.FORMATO_UNICO`); sem isso o 7 cortava a imagem no meio (22 de 40 Reels até 25/12). O render e
+`checar_arquivo` bloqueiam vídeo com imagem mais curta que o som; `tarefa=amostra` confere o cache.
 
 ## Como o projeto funciona
 
