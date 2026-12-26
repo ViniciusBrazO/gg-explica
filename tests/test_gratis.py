@@ -71,7 +71,7 @@ def pastas(tmp_path, monkeypatch):
     monkeypatch.setattr(jogos, "RAIZ", tmp_path)
     monkeypatch.setattr(gratis, "ARQUIVO", tmp_path / "gratis.json")
     monkeypatch.setattr(gratis, "PASTA_PAUTAS", tmp_path / "pautas")
-    monkeypatch.setattr(gratis, "o_que_e", lambda oferta: "")
+    monkeypatch.setattr(gratis, "o_que_e", lambda oferta, steam=None: "")
     monkeypatch.setattr(variedade, "RAIZ", tmp_path)
     return tmp_path
 
