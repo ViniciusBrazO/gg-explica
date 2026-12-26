@@ -4330,5 +4330,24 @@
     ],
     "estilo_capa": "impacto",
     "registrado": "2026-12-25T19:12"
+  },
+  "2026-12-26|gratis_2026-12-26_deathloop_reel": {
+    "data": "2026-12-26",
+    "horario": "08:00",
+    "imagens": [
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@32.1",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@12.9",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@35.3",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@0.1",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@9.7",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@22.5",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@16.1",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@19.3",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@6.5",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@28.9",
+      "saida/cache/jogos/trailer/ed53afb4dd5b9706.mp4@25.7"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-26T00:12"
   }
 }
