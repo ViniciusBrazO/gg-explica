@@ -4383,5 +4383,24 @@
     ],
     "estilo_capa": "faixa",
     "registrado": "2026-12-26T07:19"
+  },
+  "2026-12-26|gratis_2026-12-26_unbeatable_reel": {
+    "data": "2026-12-26",
+    "horario": "13:08",
+    "imagens": [
+      "saida/cache/jogos/img/a597896376da7420.jpg",
+      "saida/cache/jogos/img/c21f870c7e9b880c.jpg",
+      "saida/cache/jogos/img/a824bf7d53999469.jpg",
+      "saida/cache/jogos/img/06a8683f60f004eb.jpg",
+      "saida/cache/jogos/img/32f990b49e0097f8.jpg",
+      "saida/cache/jogos/img/dc41cac412ff0117.jpg",
+      "saida/cache/jogos/img/5b1968161be5a943.jpg",
+      "saida/cache/jogos/img/557470aab1da211b.jpg",
+      "saida/cache/jogos/img/5b1968161be5a943.jpg",
+      "saida/cache/jogos/img/5b1968161be5a943.jpg",
+      "saida/cache/jogos/img/557470aab1da211b.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-26T13:13"
   }
 }

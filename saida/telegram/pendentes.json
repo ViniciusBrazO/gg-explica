@@ -1618,5 +1618,13 @@
     "situacao": "agendado",
     "message_id": 1476,
     "enviado": "2026-12-26T07:19:36.016724"
+  },
+  "e1d4c5dcfb": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/gratis_2026-12-26_gg_explica.json",
+    "video": "gratis_2026-12-26_unbeatable_reel",
+    "impressao": "c8be80c38ecd",
+    "situacao": "agendado",
+    "message_id": 1480,
+    "enviado": "2026-12-26T13:14:03.983023"
   }
 }
