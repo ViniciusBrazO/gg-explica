@@ -4419,5 +4419,36 @@
     ],
     "estilo_capa": "impacto",
     "registrado": "2026-12-26T17:14"
+  },
+  "2026-12-27|radar_2026-12-27_sixm_roleplay_reel": {
+    "data": "2026-12-27",
+    "horario": "11:30",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1292.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@634.9",
+      "clipes/oficial/screenshots/Vice_City_27.jpg",
+      "clipes/oficial/ultimate_edition/ULTIMATE_EDITION_VICE_CITY_STYLE_05.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@912.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@522.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1371.7"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-27T07:12"
+  },
+  "2026-12-27|radar_2026-12-27_hogwarts_promocao_reel": {
+    "data": "2026-12-27",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/632da255aff106d9.jpg",
+      "saida/cache/jogos/img/a1138d20a4d9b68d.jpg",
+      "saida/cache/jogos/img/89d51a1e978633e1.jpg",
+      "saida/cache/jogos/img/530c01cec75eac1f.jpg",
+      "saida/cache/jogos/img/7355f5d275aeffdb.jpg",
+      "saida/cache/jogos/img/530c01cec75eac1f.jpg",
+      "saida/cache/jogos/img/632da255aff106d9.jpg",
+      "saida/cache/jogos/img/89d51a1e978633e1.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-27T07:15"
   }
 }

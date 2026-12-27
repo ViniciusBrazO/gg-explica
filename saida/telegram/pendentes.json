@@ -1634,5 +1634,21 @@
     "situacao": "agendado",
     "message_id": 1482,
     "enviado": "2026-12-26T17:14:46.045943"
+  },
+  "28fe6796f7": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-27_gg_explica.json",
+    "video": "radar_2026-12-27_sixm_roleplay_reel",
+    "impressao": "c49f1823c0e8",
+    "situacao": "agendado",
+    "message_id": 1486,
+    "enviado": "2026-12-27T07:13:08.783999"
+  },
+  "f0d39c9ac5": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-27_gg_explica.json",
+    "video": "radar_2026-12-27_hogwarts_promocao_reel",
+    "impressao": "f45d86c32075",
+    "situacao": "agendado",
+    "message_id": 1487,
+    "enviado": "2026-12-27T07:15:34.454635"
   }
 }

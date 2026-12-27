@@ -1,4 +1,4 @@
-# Dossiê do radar (26/12/2026)
+# Dossiê do radar (27/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
@@ -49,6 +49,8 @@ Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlNKZkFBZVF1QkRpZGhSb
 
 (só a manchete: a matéria não abriu)
 
+Outras manchetes: Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today
+
 
 ## Assunto 2
 
@@ -75,32 +77,6 @@ Mykyta Horodyvskyi Brand Manager, GSC Game World
 Soraya Turner Social Media/ Marketing Manager, Gameplay Group International
 Phil Hornshaw PlayStation Blog Contributor
 Takashi Kimura Social Media and Community Manager, Aniplex
-
-### blog.playstation.com (2026-12-18), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
-
-Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-BelieveInFate shared Jason and Lucia taking in a Leonida sunset
-NicoIsHereDude shared Jason and Lucia dancing in the club
-PhotoModeColin shared Lucia and Jason masks up in front of their pink car
-screengrape shared Lucia and Jason hugging in front of a burning plane
-_szilard77 shares Jason and Lucia with long hair under club lights
-fz_vp23 shares Jason driving while Lucia leans out the window
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
-The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-David Poole Social Media Specialist, Capcom
-Matt Beckett Product Marketing Manager, Secret Mode
-John Vega Head of Independent Partner Relations, SIE
-Mykyta Horodyvskyi Brand Manager, GSC Game World
-Soraya Turner Social Media/ Marketing Manager, Gameplay Group International
-Phil Hornshaw PlayStation Blog Contributor
-Takashi Kimura Social Media and Community Manager, Aniplex
-
-Outras manchetes: Share of the Week: Grand Theft Auto VI – Jason and Lucia | Share of the Week: Grand Theft Auto VI – Jason and Lucia | Share of the Week: Grand Theft Auto VI – Jason and Lucia
 
 
 ## Assunto 3
@@ -139,19 +115,11 @@ So, which games from this selection spark your imagination the most? Do you have
 
 ## Assunto 4
 
-### alfinetei.com.br (2026-12-25), selo sugerido rumor
-Manchete: Ator de GTA 6 revela ter recebido ameaças de morte por comportamento de personagem - alfinetei.com.br
-Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWhBYWgzTWtWckhYUkxvVXQ3ZlVhb3V1T2pfMC1IMmc4Tm4xZnA5RGZOY3E5eEdHeTI5Nmh0UG1xMmNuUGZacERWc2N1SWh4aEtXZzJBUUpYVFNaeFY4M3J4ZFdaTjJjN1l1TjBkb3gxWHAzUVh0aG8zMG1QLWNDczFJeV9xUm5SbWdodHJwWTk0c0ZWR1RSeHJqZHFQVTAxclgwNVZjY29iTndSWWg3QVlXdFVjZXh4Q1ByYTRRS1JSdw?oc=5
+### IGN Brasil (2026-12-25), selo sugerido relato
+Manchete: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5
 
 (só a manchete: a matéria não abriu)
-
-### Diário do Centro do Mundo (2026-12-24), selo sugerido rumor
-Manchete: Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo
-Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3Jva1FFRkNnUWxUTV9mUDBLd1B0ejZvdEk1NzVNMTlxalRxRW5nLXN3X3gza3JHZFB2aGtYUDFucHdQa1Q4dE5DdkctZkFoWjZ6ZWMwaFU4VG9qdU5SdEJxckVPQk5PNC11WUd1OEg1bzUxbkJJM2ZRalY3ekVVZWpWdW1PWjc5cnJhNGk0N1lDaU9FTlZnSg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo | Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo | Ator de GTA 6 relata ameaças de morte por personagem ligado a Lucia - Diário do Centro do Mundo
 
 
 ## Assunto 5
@@ -163,6 +131,7 @@ Link: https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-hol
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
 Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
+Awaken Your Ultimate Ninja Abilities in Black Desert Content Update
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday
 As the holidays draw near and our calendars clear up for the year, there’s no better time to start thinking about the games we’re going to play over the festive break. From new adventures still sitting on our backlogs to familiar worlds we’re longing to revisit – there’s something for everyone to enjoy across XBOX.
@@ -186,27 +155,95 @@ The second season of Prime Video’s “Fallout” reflects back to Obsidian’s
 You play as a courier delivering a mysterious poker chip and left for dead in the Mojave Desert. Following the man that did you dirty weaves you through both sides of a war between Caesar’s Legion and the New California Republic over the Hoover Dam, with the enigmatic Mr. House pulling strings in the middle. Ultimately, your choices will shape the balance of power in the whole region. With Obsidian early in development on a new Fallout game, take some time to go back and see what has fans so excited.
 Fallout: New Vegas is available on XBOX One, XBOX Series X|S and XBOX on PC, and with Game Pass.
 Few games capture the pure joy of getting behind the wheel like Forza Horizon 6, which takes players on a tour around a stunning recreation of Japan. Explore the region’s spectacular roads and breathtaking scenery, and race up the ranks of the Horizon Festival in your pursuit to become a racing legend. Forza Horizon 6 is perfect to pick up for a quick race, but difficult to put down, and its rotating in-game seasons will see a thick blanket of snow land just as the holidays begin, for an extra wintry experience.
-Get some racing practice in for Forza Horizon 6: Racers Paradise, the all-new expansi
+Get some racing p
 
 
 ## Assunto 6
 
-### Le Temps (2026-12-26), selo sugerido rumor
-Manchete: "GTA VI" or "Orbitals"?: our pick of the best video games of 2026 - Le Temps
-Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVJ4VGdBTmthLW1TdVY5YW1CSUMzNHNNc0VELWJYWndCMFNYekttOWx3UllsVk9TS2RsTUdGTTBrVm03RG5QMnNkNzdua0h2bkRnLW90a1JuUGZrMHVSMHB2Q1Ixbm5xUzE3bDVFOGlNRV83SFRCcnM2Y1BkUFFLUFhwb3AzcmxFTlYzZGlRUTBPMzdlNHFkLXRBS2huajBWdkpXX2NR?oc=5
+### mmorpgbr (2026-12-27), selo sugerido rumor
+Manchete: Take-Two registra a marca "SixM" e indica possível ferramenta oficial de RP para GTA VI - mmorpgbr
+Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzc0Y01nQTVPTEU4dkFiSnRTMmRndTJ4ZjNSMzY0RDVXUHdPRE91QjBWWDJVOXNNLThUUXZSbFZvaVpCMW5uaWhaOFZPRHROQU1wZ1h3dTUwLW5Ud2Q2SFlDcmR3Tjg0c1ktMTlYOWpYMnBsV3BhcHptZHFNY1J5TVNrZXFxbU9lcUZaYjZzdW1NUTZOU1l4alhta2w0a3I3U0lHNkt3TU1QVnNRX0ZF?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-25), selo sugerido relato
-Manchete: 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com
-Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE1iMUNkUUhqSXVzOFBaMFJhMlhRVXp1QkFudXBhN21WNFpxR0tyLUlIazhrWkZ5dzhPVktIYVAwY2ViT3pnbTIyNjVVczlXOF90OW91ME1wY0QwMkhNSDEzdFVtamxxcDZQY1BCWHp0Y1U?oc=5
+### Critical Hits (2026-12-26), selo sugerido rumor
+Manchete: Take-Two registra marca SixM ligada a possíveis servidores de GTA 6 Online - Critical Hits
+Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3pNeGczOFNnWW1ZRjNuU0E0bml3UXlRVERMVmJKTWhIam9PN3MyZ2lPbnFnaFdqTXdHbDVlM20wbHBINTRNS1c2elV6OXp1XzI1RmtFOGlya3cxMS1vc3VhVF94Z0IyeTlrNmt6bjJZdFI4QUdVRGwtV1FzU25tVm9qT1F4M3c4QTJfNXUzMUlUbmRacjJWeU1pbnYwREJzUXBNUGJ2eTFONEdVU3c?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com | 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com | 13 Best Video Game Remakes and Remasters of 2026 - Polygon.com
+Outras manchetes: GTA 6: Take-Two regista a marca SixM, possível sucessor do FiveM - Future Behind | Take-Two registra oficialmente a marca "SixM" — possivelmente GTA 6 Online - EGW.News | GTA 6 | Take-Two registra "SixM" e indica possível sucessor oficial do FiveM - Portal Viciados
 
 
 ## Assunto 7
+
+### polygon.com (2026-12-26), selo sugerido relato
+Manchete: Fortnite Officially Announces Lord of the Rings Crossover with Epic Trailer
+Link: https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/
+
+Fortnite officially announces Lord of the Rings crossover with epic trailer
+Recent leaks pointed to The Lord of the Rings as the next major crossover in Fortnite. Reports from various dataminers suggested that the collaboration would include a massive New Year's event, character skins, fun emotes, and even dangerous boss fights.
+Epic Games has officially confirmed that a collaboration is happening soon — perhaps sooner than initially expected. Although the previously leaked details remain uncertain, the announcement trailer gives players a glimpse of The Lord of the Rings crossover event in Fortnite.
+The Lord of the Rings will soon take over Fortnite
+The reveal trailer shows the forces of Sauron attacking the Battle Royale island and the power of the Ring overtaking those who wear it, such as Peely (of course!). This is consistent with the leaks that revealed that Sauron will roam the island as a powerful boss and that his eye will watch over whoever has the ring. Just like in the books and movie adaptations, being invisible will be an undeniable advantage, but players must avoid Sauron's gaze and use the ring's invisibility sparingly in Fortnite.
+The trailer also confirms the Lord of the Rings characters coming to Fortnite: Gandalf, Aragorn, Sauron, Legolas, and Gollum. With these characters and mechanics, there is a lot of potential for special events and LTMs (limited-time modes). It's a teaser that has surely left fans aching for more.
+The Lord of the Rings cosmetics and items were shown in the trailer and promotional art, but if you want to see more, you'll have to keep your eyes peeled for Dec. 26 at 9 a.m. ET, because, according to iFireMonkey, that is when all items will be fully decrypted. The items are then expected to drop when the Item Shop rotates on Dec. 27 at 7 p.m. ET.
+
+### IGN India (2026-12-26), selo sugerido relato
+Manchete: Fortnite x Lord of the Rings - Official Trailer - IGN India
+Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQd1FnT25VMFZ2U1NWb2RWc2ZXRlF1eFVGbU5uVlo5QThzdElKdWdIelU0U2JxMVVuOHRoUzJ5YlJEYnFwbEx6T0RGZmZjV1pGYUNVM1FGRDRNNzgwRVBlZ3VhcnhfOHB6RUtCcXJDVGVQUC1leEZnUlZWUWVwdFkwVWwxTGVpLUE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 8
+
+### IOL (2026-12-27), selo sugerido rumor
+Manchete: GTA 6 PC port VODKA shuts down, leaving PC and Steam gamers still waiting - IOL
+Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGltYVN2T2RDdk9nMnJhTWNhdVUxZTFBZ3Y0NGUxbFZMWWhHazFDa0tlS3QzRE1KYVVfY1JJaDE3Vkt3eWFQRW9ueGlFV1lXR3F5YTdGUVFBbnMxUGJseWU1VDh5dGdJQUI5bkZVTWpQSEZrNkQ4ZVpodGR2ZkFHWVdKaGd0Q25zNnlFekRHLTJoWXNoQ25FVFBsWEdGYWtad1NiM0ZJYlBWeEdHaENGMklBSQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Mezha (2026-12-24), selo sugerido rumor
+Manchete: Take-Two Shuts Down VODKA, a GTA 6 PC Port - Mezha
+Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdU11Z0dEelRhb3RzZzBEbzBiUUtIV01QeF9lc2UwLWtPbU5FQmt4SjdHTEh4TzN3MDRlQ3lLNDBSWVVxc21RbDRQam1iV2p6cXNhMUJwVnM1UHFBc1ZMdzRrUXhLa2Z1b1cwN09pS0NXVDhRek9TdTNCSUjSAYIBQVVfeXFMT29mRGN5Y0YtVHBCcmF0eFpMd0t0azh6bG9IdE9JTXRGMTgyTW5SU1ItdjBadExmZWZOZjJhb0dvZ1ZDYWFUQVVkTU1NMWFhWGUwVENNa3h4Z205dHNJUWlDaEhBWVlsVmI2SkQyZFlRWDBUVUtwUExaZGYwdE4taHFBZw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 9
+
+### GamingTrend (2026-12-26), selo sugerido rumor
+Manchete: 2026 Game of the Year Awards - GamingTrend
+Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE84NXN1a0RUTHhNclpOMG5JbF9RNUJmeDlPVGZvYnZhbkZIbkxQZ2E5MUM2YjJMX01PNFNpUzAybXRwYk9fTk1oNk9HUGx0U3ZwUFN5NUhDVDk4MXo2cndtdUkxNzRlaVBq?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### DualShockers (2026-12-26), selo sugerido rumor
+Manchete: DualShockers' 2026 Game of the Year Awards: Best Indie Games - DualShockers
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBZZm5YVXJKOS11Z1ZWT1FoYmxXZ0x3X01BMFVrOXdaUThTemllbno0TmVkXzE3MVB3S3pUTnpIV0FBWkwwb1FlZVFiU01YVVFMTlVvbE00YnVfQ2pZYVd2bVFhV1J5YVU5d0N6NHQyQzZPa2cyTWNZOQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: NFL 2026: Our awards, predictions and play of the year - DAZN | GTA 6 wins Game of the Year at Game Awards - IOL | The Game Awards 2026: Every Game Revealed - eTeknix
+
+
+## Assunto 10
+
+### GameGPU (2026-12-27), selo sugerido rumor
+Manchete: CNF's unofficial GTA VI port delivers 64 FPS in native 4K with DLAA on a GeForce RTX 5090. - GameGPU
+Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEhsNHRfRWlGdTlQMDVQX2h6dWQxZ2hNdERHOVkwVTNPTUdFbWE2N2x6RTAwT2pQNkVuVGR1elZnUkhRYzBidUxRN3Z4bkFTNEFZNzJ4T1FGZDFxMTR1ZVNkeDNQMmQwWmxVeVJMcmlXVC1IdWlsZnY0dHZZbllybU5Bd2xFUmVtR1pWYVdtVG5iVHUzRmlubUF3S25CYzBqQU9xSlVrSWhMeHQ3VTBacGJtUTViS3AxWm04?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### GameGPU (2026-12-26), selo sugerido rumor
+Manchete: An unofficial port of GTA VI from developer CNF delivers 90 FPS on a GeForce RTX 5090 without frame drops. - GameGPU
+Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVNuUy0xZjJXTTZLWDNFVUZRWDdiSzUyTUFmdjQ5VncxNTJzQ3JQZXhqYkUxbm9VN2dMLTF0THdUREpTQWdTMzJyaE9UczB2TFlRQmY0TVROQnZLdTlkSnR1dnczUk91Ql83V1llZUk4ckJoRzJ0YXlNYkNSc2dxZUJIdG13NklWeEJWbmdRQVhFeTREMUE3R2c4dEEtNHZtdGJwSDVaaVpNUXM0Q0N2ZW90NFFSRW00aDRlTW9FX2JVREtwR3hIajkxUG9FdmR5SVE?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 11
 
 ### Polygon.com (2026-12-26), selo sugerido relato
 Manchete: Steam Officially Slashes Price of 10/10 Sci-Fi RPG Sequel by 90% - Polygon.com
@@ -214,95 +251,17 @@ Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5ULTR4TjhjUDZtSXBCSjgzY
 
 (só a manchete: a matéria não abriu)
 
-### Polygon.com (2026-12-24), selo sugerido relato
-Manchete: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
-Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZmFtbk1lRzRkN21mdHhQMHlVdkE4bkNYbWt6WVYxcm1nYVkxYUd2RjByTHZtMEhRYlQyNVB2MFkzWjA2Q210VjI1bk56akk3SUdmMjhfdEtMUWduejFYcS1lM1YtMi1sNzRTS2lTRUl1dnVl?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com | Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com | Steam Officially Makes 10/10 RPG 90% Off For A Limited Time - Polygon.com
-
-
-## Assunto 8
-
-### www.levelup.com (2026-12-26), selo sugerido rumor
-Manchete: GTA 6 Actor Reveals He Received Death Threats Over How His Character Treats Lucía: “They Felt Like She Was Their Girl” - www.levelup.com
-Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdXJoT1ItdlNyOUpxQ0NlYWpUYjhrV0ZIMnpDb20zWmR2TFRDYXlIVHpPN3pYUlJhbHMteU56R3oxVlI0ZW1DSllSeFhFbHl0d1J4R3VsUS1zdzc1RElHcE4zUmNrQnZqWFU2ME55aHczV2tCTVZyYWFhVDJkOF9JVzNabkdfVGdtNkhmSVB2Z3NnR2FzWS1wTzhkNzdrQTJ3NF9tUm15V1dOM1JKZW5JNGIxV3doVktEODF2bTEwejhCSEZXQzFoX2xSY3FzU0hUSk1xemxwSEpkMXhHU0VCLW1B?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### TweakTown (2026-12-24), selo sugerido rumor
-Manchete: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
-Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown | A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown | A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game - TweakTown
-
-
-## Assunto 9
-
-### Eurogamer.net (2026-12-26), selo sugerido relato
-Manchete: Stand Out codes for December 2026 - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UQzFpamNjcUwyam9Sc0phaHRzRFlORnA5bVVQYmNLc3dfajFYdEpPMlMxQUh0Q0s5YXQxX2kzbjlqWTk5al81dEM2OXI4NTRLZVY0?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Eurogamer.net (2026-12-25), selo sugerido relato
-Manchete: Anime Pixel Legends codes December 2026 - Eurogamer.net
-Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IUXVJTkhvNmtGd0lWbHVBUUgwUWVRemh4VFdWM2hZcVAzSS1xMnpDcU1vUFpXRDN5SllOX2R5a0Eya05IdkdVUmpBT3NZRDlkUG5KeFd6TjFYd1lPUzRhQw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Anime Pixel Legends codes December 2026 - Eurogamer.net | Anime Pixel Legends codes December 2026 - Eurogamer.net | Ghost Driver Codes (December 2026) - Beebom
-
-
-## Assunto 10
-
-### IGN Brasil (2026-12-25), selo sugerido relato
-Manchete: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN Brasil (2026-12-25), selo sugerido relato
-Manchete: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil | Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil | Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
-
-
-## Assunto 11
-
-### Destructoid (2026-12-23), selo sugerido rumor
-Manchete: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQME8tNW02dDdZZ09SR1ZlYmRlTURHOC1zdlh4ZWFCZzdwY1B1Q1E0QmNYT0N4VmEwbVlpVGt3WVVYYVZGWjNaQkRnbjI1Q0l6WHVtVkk0NzY4NnF5cVN5VUxkQW1Ub0o2ZG1vUmllS0FkcEFwVC1GYmw0SFlVMS1sbWdR?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Destructoid (2026-12-23), selo sugerido rumor
-Manchete: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQME8tNW02dDdZZ09SR1ZlYmRlTURHOC1zdlh4ZWFCZzdwY1B1Q1E0QmNYT0N4VmEwbVlpVGt3WVVYYVZGWjNaQkRnbjI1Q0l6WHVtVkk0NzY4NnF5cVN5VUxkQW1Ub0o2ZG1vUmllS0FkcEFwVC1GYmw0SFlVMS1sbWdR?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid | KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid | KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one - Destructoid
-
 
 ## Assunto 12
 
-### IGN (2026-12-23), selo sugerido relato
-Manchete: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
-Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT19feHRZZE9mTnV6RlpUcldaQkFSNVFpRzJEUXpxRkxEbEZZdnJaYmtESy1xMGRDYThnSXZSY1FzMTV6d0tRYmdZdExxaVNyT3NEanJPZnZXSkRXYjljeFdqMkhFWUViUkpEWU1xQmZmbzNlanhiSHJBYTZWNkhGRUJwWnZ2eERVUzctbWVtZTdoelBJRy1yZkJwZVZ2WDJnbHlRMkh3TVRhNFFnSERhSFU5YVF4bzEtTWJGZ1VyRjE4Nl9wM2d5blF0VUZySi1xY3Rn?oc=5
+### ANMTV – Anime, Mangá e TV (2026-12-26), selo sugerido rumor
+Manchete: GTA 6: ator do jogo diz ter recebido ameaças - ANMTV – Anime, Mangá e TV
+Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE55cktiV3VnYUxNMmt3b1dkRkRkbG81cHhjM0xFenpxcnlFMGMtUmVKSlY2R1JuQ2FmX2xBNWNadUF1dW9mMUdnUEhLSUJwcWxweURmMnpHbmplTXdHeVBQN2YzSnVnNGxBQ2p0UDdsVm4wZFk?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-23), selo sugerido relato
-Manchete: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
-Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0wcTRteHZITG82QTlMT19feHRZZE9mTnV6RlpUcldaQkFSNVFpRzJEUXpxRkxEbEZZdnJaYmtESy1xMGRDYThnSXZSY1FzMTV6d0tRYmdZdExxaVNyT3NEanJPZnZXSkRXYjljeFdqMkhFWUViUkpEWU1xQmZmbzNlanhiSHJBYTZWNkhGRUJwWnZ2eERVUzctbWVtZTdoelBJRy1yZkJwZVZ2WDJnbHlRMkh3TVRhNFFnSERhSFU5YVF4bzEtTWJGZ1VyRjE4Nl9wM2d5blF0VUZySi1xY3Rn?oc=5
+### alfinetei.com.br (2026-12-25), selo sugerido rumor
+Manchete: Ator de GTA 6 revela ter recebido ameaças de morte por comportamento de personagem - alfinetei.com.br
+Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWhBYWgzTWtWckhYUkxvVXQ3ZlVhb3V1T2pfMC1IMmc4Tm4xZnA5RGZOY3E5eEdHeTI5Nmh0UG1xMmNuUGZacERWc2N1SWh4aEtXZzJBUUpYVFNaeFY4M3J4ZFdaTjJjN1l1TjBkb3gxWHAzUVh0aG8zMG1QLWNDczFJeV9xUm5SbWdodHJwWTk0c0ZWR1RSeHJqZHFQVTAxclgwNVZjY29iTndSWWg3QVlXdFVjZXh4Q1ByYTRRS1JSdw?oc=5
 
 (só a manchete: a matéria não abriu)
-
-Outras manchetes: Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN
