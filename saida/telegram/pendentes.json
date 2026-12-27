@@ -1650,5 +1650,13 @@
     "situacao": "agendado",
     "message_id": 1487,
     "enviado": "2026-12-27T07:15:34.454635"
+  },
+  "81e629cd3e": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/gratis_2026-12-27_gg_explica.json",
+    "video": "gratis_2026-12-27_monument_valley_3_reel",
+    "impressao": "b121af7a9263",
+    "situacao": "agendado",
+    "message_id": 1491,
+    "enviado": "2026-12-27T13:17:39.415460"
   }
 }
