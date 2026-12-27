@@ -4469,5 +4469,21 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-27T13:17"
+  },
+  "2026-12-28|radar_2026-12-28_ps_plus_prazo_reel": {
+    "data": "2026-12-28",
+    "horario": "09:00",
+    "imagens": [
+      "saida/cache/jogos/img/bd018161bceab44d.jpg",
+      "saida/cache/jogos/img/c0dcf98851ee085f.jpg",
+      "saida/cache/jogos/img/2606690ff33d4fbd.jpg",
+      "saida/cache/jogos/img/9b26d4a2e28f1cdb.jpg",
+      "saida/cache/jogos/img/8573ff9690798d27.jpg",
+      "saida/cache/jogos/img/4fad1da7f5cdd54c.jpg",
+      "saida/cache/jogos/img/0c337b8f87c19e65.jpg",
+      "saida/cache/jogos/img/3c1a5f23b943497a.jpg"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-27T17:14"
   }
 }

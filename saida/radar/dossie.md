@@ -54,29 +54,11 @@ Outras manchetes: Inside Echoes of Spencer with Resident Evil Requiem’s produc
 
 ## Assunto 2
 
-### blog.playstation.com (2026-12-18), selo sugerido confirmado
-Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
+### Rockstar Games (2026-12-26), selo sugerido confirmado
+Manchete: Grand Theft Auto VI - Launch Trailer - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOU191LTJMYW5uRTBadFAxcDY4bzhqVElpRHZBazJKR3FNWkhtRXczeW9LMTljY19nc1NMVEw3YV9VSkxVbjI4Zm16VG9tVElBa09ZdWxKS2JBMVByVzBVb3RIVGR3UkpYQTFDaGhYclNicDQ5YmF6MnZlZ0lycEtEWXNpOFljV2pKNTBMNHdKUU13bzhoTmRjMmEtaGFwSUE?oc=5
 
-Share of the Week: Grand Theft Auto VI – Jason and Lucia
-Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
-BelieveInFate shared Jason and Lucia taking in a Leonida sunset
-NicoIsHereDude shared Jason and Lucia dancing in the club
-PhotoModeColin shared Lucia and Jason masks up in front of their pink car
-screengrape shared Lucia and Jason hugging in front of a burning plane
-_szilard77 shares Jason and Lucia with long hair under club lights
-fz_vp23 shares Jason driving while Lucia leans out the window
-Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
-THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
-The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
-Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
-David Poole Social Media Specialist, Capcom
-Matt Beckett Product Marketing Manager, Secret Mode
-John Vega Head of Independent Partner Relations, SIE
-Mykyta Horodyvskyi Brand Manager, GSC Game World
-Soraya Turner Social Media/ Marketing Manager, Gameplay Group International
-Phil Hornshaw PlayStation Blog Contributor
-Takashi Kimura Social Media and Community Manager, Aniplex
+(só a manchete: a matéria não abriu)
 
 
 ## Assunto 3
@@ -115,11 +97,29 @@ So, which games from this selection spark your imagination the most? Do you have
 
 ## Assunto 4
 
-### IGN Brasil (2026-12-25), selo sugerido relato
-Manchete: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5
+### blog.playstation.com (2026-12-18), selo sugerido confirmado
+Manchete: Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Link: https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/
 
-(só a manchete: a matéria não abriu)
+Share of the Week: Grand Theft Auto VI – Jason and Lucia
+Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:
+BelieveInFate shared Jason and Lucia taking in a Leonida sunset
+NicoIsHereDude shared Jason and Lucia dancing in the club
+PhotoModeColin shared Lucia and Jason masks up in front of their pink car
+screengrape shared Lucia and Jason hugging in front of a burning plane
+_szilard77 shares Jason and Lucia with long hair under club lights
+fz_vp23 shares Jason driving while Lucia leans out the window
+Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode. Want to be featured in the next Share of the Week?
+THEME: Share of the YearSUBMIT BY: 11:59 PM PT on January 6, 2027
+The year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.
+Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com
+David Poole Social Media Specialist, Capcom
+Matt Beckett Product Marketing Manager, Secret Mode
+John Vega Head of Independent Partner Relations, SIE
+Mykyta Horodyvskyi Brand Manager, GSC Game World
+Soraya Turner Social Media/ Marketing Manager, Gameplay Group International
+Phil Hornshaw PlayStation Blog Contributor
+Takashi Kimura Social Media and Community Manager, Aniplex
 
 
 ## Assunto 5
@@ -131,7 +131,6 @@ Link: https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-hol
 Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19
 Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required
 Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More
-Awaken Your Ultimate Ninja Abilities in Black Desert Content Update
 How to Play Grand Theft Auto VI in the Cloud and with Remote Play
 Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday
 As the holidays draw near and our calendars clear up for the year, there’s no better time to start thinking about the games we’re going to play over the festive break. From new adventures still sitting on our backlogs to familiar worlds we’re longing to revisit – there’s something for everyone to enjoy across XBOX.
@@ -155,24 +154,16 @@ The second season of Prime Video’s “Fallout” reflects back to Obsidian’s
 You play as a courier delivering a mysterious poker chip and left for dead in the Mojave Desert. Following the man that did you dirty weaves you through both sides of a war between Caesar’s Legion and the New California Republic over the Hoover Dam, with the enigmatic Mr. House pulling strings in the middle. Ultimately, your choices will shape the balance of power in the whole region. With Obsidian early in development on a new Fallout game, take some time to go back and see what has fans so excited.
 Fallout: New Vegas is available on XBOX One, XBOX Series X|S and XBOX on PC, and with Game Pass.
 Few games capture the pure joy of getting behind the wheel like Forza Horizon 6, which takes players on a tour around a stunning recreation of Japan. Explore the region’s spectacular roads and breathtaking scenery, and race up the ranks of the Horizon Festival in your pursuit to become a racing legend. Forza Horizon 6 is perfect to pick up for a quick race, but difficult to put down, and its rotating in-game seasons will see a thick blanket of snow land just as the holidays begin, for an extra wintry experience.
-Get some racing p
+Get some racing practice in for Forza Horizon 6: Racers Paradise, the all-new expansi
 
 
 ## Assunto 6
 
-### mmorpgbr (2026-12-27), selo sugerido rumor
-Manchete: Take-Two registra a marca "SixM" e indica possível ferramenta oficial de RP para GTA VI - mmorpgbr
-Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzc0Y01nQTVPTEU4dkFiSnRTMmRndTJ4ZjNSMzY0RDVXUHdPRE91QjBWWDJVOXNNLThUUXZSbFZvaVpCMW5uaWhaOFZPRHROQU1wZ1h3dTUwLW5Ud2Q2SFlDcmR3Tjg0c1ktMTlYOWpYMnBsV3BhcHptZHFNY1J5TVNrZXFxbU9lcUZaYjZzdW1NUTZOU1l4alhta2w0a3I3U0lHNkt3TU1QVnNRX0ZF?oc=5
+### IGN Brasil (2026-12-25), selo sugerido relato
+Manchete: Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou - IGN Brasil
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5
 
 (só a manchete: a matéria não abriu)
-
-### Critical Hits (2026-12-26), selo sugerido rumor
-Manchete: Take-Two registra marca SixM ligada a possíveis servidores de GTA 6 Online - Critical Hits
-Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3pNeGczOFNnWW1ZRjNuU0E0bml3UXlRVERMVmJKTWhIam9PN3MyZ2lPbnFnaFdqTXdHbDVlM20wbHBINTRNS1c2elV6OXp1XzI1RmtFOGlya3cxMS1vc3VhVF94Z0IyeTlrNmt6bjJZdFI4QUdVRGwtV1FzU25tVm9qT1F4M3c4QTJfNXUzMUlUbmRacjJWeU1pbnYwREJzUXBNUGJ2eTFONEdVU3c?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: GTA 6: Take-Two regista a marca SixM, possível sucessor do FiveM - Future Behind | Take-Two registra oficialmente a marca "SixM" — possivelmente GTA 6 Online - EGW.News | GTA 6 | Take-Two registra "SixM" e indica possível sucessor oficial do FiveM - Portal Viciados
 
 
 ## Assunto 7
@@ -198,52 +189,22 @@ Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQd1FnT25VMFZ2U1NWb2RWc
 
 ## Assunto 8
 
-### IOL (2026-12-27), selo sugerido rumor
-Manchete: GTA 6 PC port VODKA shuts down, leaving PC and Steam gamers still waiting - IOL
-Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGltYVN2T2RDdk9nMnJhTWNhdVUxZTFBZ3Y0NGUxbFZMWWhHazFDa0tlS3QzRE1KYVVfY1JJaDE3Vkt3eWFQRW9ueGlFV1lXR3F5YTdGUVFBbnMxUGJseWU1VDh5dGdJQUI5bkZVTWpQSEZrNkQ4ZVpodGR2ZkFHWVdKaGd0Q25zNnlFekRHLTJoWXNoQ25FVFBsWEdGYWtad1NiM0ZJYlBWeEdHaENGMklBSQ?oc=5
+### GTA BOOM (2026-12-27), selo sugerido rumor
+Manchete: FiveM's Owner Just Filed a Trademark for SixM - GTA BOOM
+Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXZBUEJuandYYzlOMHp4RU1VRTBKOGF2OFBzaWFfeTAtSjNFeEtsZFk0VFlFMWNaV3lLVmdZZU42X2FNTlVQYW9vRFZVTjgxUDdNVHN5Y0pCNHVfTXgtLWhKVGFrcm1uYWJNZWUyNGx5NnJjQ0M0LVpmNHRsTjZfZ2NsR0ZOSGVqdHl4SnpxSFRXSkJyYTQwR2VLOVVzVHl4dlE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Mezha (2026-12-24), selo sugerido rumor
-Manchete: Take-Two Shuts Down VODKA, a GTA 6 PC Port - Mezha
-Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdU11Z0dEelRhb3RzZzBEbzBiUUtIV01QeF9lc2UwLWtPbU5FQmt4SjdHTEh4TzN3MDRlQ3lLNDBSWVVxc21RbDRQam1iV2p6cXNhMUJwVnM1UHFBc1ZMdzRrUXhLa2Z1b1cwN09pS0NXVDhRek9TdTNCSUjSAYIBQVVfeXFMT29mRGN5Y0YtVHBCcmF0eFpMd0t0azh6bG9IdE9JTXRGMTgyTW5SU1ItdjBadExmZWZOZjJhb0dvZ1ZDYWFUQVVkTU1NMWFhWGUwVENNa3h4Z205dHNJUWlDaEhBWVlsVmI2SkQyZFlRWDBUVUtwUExaZGYwdE4taHFBZw?oc=5
+### KeenGamer (2026-12-26), selo sugerido rumor
+Manchete: Take-Two Files Trademarks for SixM in the US and UK - KeenGamer
+Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPelpURXBVTENVSjFrdXY0T3FkNWU0czNjZUQ5Q3N5ZnozRGdWdGYtNWZEN3NFWkNwTlJIU3V5bzJqX2FvbzFFc19NbWp0N1lYY01taXNLSDF6Y2h0MDBSNHBCSVhBSUh4ZXFRWTRhUm9IMFdSRTJRa1l5M0Eyd3luQUVkUmdxR29XU2pwY2s4ZEN2Y0JXazg4?oc=5
 
 (só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6 roleplay: Take-Two files for the SixM trademark - Xboxygen | SixM Trademark Filed: What It Means for GTA 6 on PC - destroy all fanboys!
 
 
 ## Assunto 9
-
-### GamingTrend (2026-12-26), selo sugerido rumor
-Manchete: 2026 Game of the Year Awards - GamingTrend
-Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE84NXN1a0RUTHhNclpOMG5JbF9RNUJmeDlPVGZvYnZhbkZIbkxQZ2E5MUM2YjJMX01PNFNpUzAybXRwYk9fTk1oNk9HUGx0U3ZwUFN5NUhDVDk4MXo2cndtdUkxNzRlaVBq?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### DualShockers (2026-12-26), selo sugerido rumor
-Manchete: DualShockers' 2026 Game of the Year Awards: Best Indie Games - DualShockers
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBZZm5YVXJKOS11Z1ZWT1FoYmxXZ0x3X01BMFVrOXdaUThTemllbno0TmVkXzE3MVB3S3pUTnpIV0FBWkwwb1FlZVFiU01YVVFMTlVvbE00YnVfQ2pZYVd2bVFhV1J5YVU5d0N6NHQyQzZPa2cyTWNZOQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: NFL 2026: Our awards, predictions and play of the year - DAZN | GTA 6 wins Game of the Year at Game Awards - IOL | The Game Awards 2026: Every Game Revealed - eTeknix
-
-
-## Assunto 10
-
-### GameGPU (2026-12-27), selo sugerido rumor
-Manchete: CNF's unofficial GTA VI port delivers 64 FPS in native 4K with DLAA on a GeForce RTX 5090. - GameGPU
-Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEhsNHRfRWlGdTlQMDVQX2h6dWQxZ2hNdERHOVkwVTNPTUdFbWE2N2x6RTAwT2pQNkVuVGR1elZnUkhRYzBidUxRN3Z4bkFTNEFZNzJ4T1FGZDFxMTR1ZVNkeDNQMmQwWmxVeVJMcmlXVC1IdWlsZnY0dHZZbllybU5Bd2xFUmVtR1pWYVdtVG5iVHUzRmlubUF3S25CYzBqQU9xSlVrSWhMeHQ3VTBacGJtUTViS3AxWm04?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### GameGPU (2026-12-26), selo sugerido rumor
-Manchete: An unofficial port of GTA VI from developer CNF delivers 90 FPS on a GeForce RTX 5090 without frame drops. - GameGPU
-Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVNuUy0xZjJXTTZLWDNFVUZRWDdiSzUyTUFmdjQ5VncxNTJzQ3JQZXhqYkUxbm9VN2dMLTF0THdUREpTQWdTMzJyaE9UczB2TFlRQmY0TVROQnZLdTlkSnR1dnczUk91Ql83V1llZUk4ckJoRzJ0YXlNYkNSc2dxZUJIdG13NklWeEJWbmdRQVhFeTREMUE3R2c4dEEtNHZtdGJwSDVaaVpNUXM0Q0N2ZW90NFFSRW00aDRlTW9FX2JVREtwR3hIajkxUG9FdmR5SVE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 11
 
 ### Polygon.com (2026-12-26), selo sugerido relato
 Manchete: Steam Officially Slashes Price of 10/10 Sci-Fi RPG Sequel by 90% - Polygon.com
@@ -252,16 +213,57 @@ Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5ULTR4TjhjUDZtSXBCSjgzY
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 12
+## Assunto 10
 
-### ANMTV – Anime, Mangá e TV (2026-12-26), selo sugerido rumor
-Manchete: GTA 6: ator do jogo diz ter recebido ameaças - ANMTV – Anime, Mangá e TV
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE55cktiV3VnYUxNMmt3b1dkRkRkbG81cHhjM0xFenpxcnlFMGMtUmVKSlY2R1JuQ2FmX2xBNWNadUF1dW9mMUdnUEhLSUJwcWxweURmMnpHbmplTXdHeVBQN2YzSnVnNGxBQ2p0UDdsVm4wZFk?oc=5
+### 게임메카 (2026-12-27), selo sugerido rumor
+Manchete: Take-Two files SixM trademark, fueling speculation over GTA 6 online platform - 게임메카
+Link: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbmttYXZPaXdyY05CTG5PQmlSUlA5bmRsSjFPcFFLa3p1UnJ1bUwxdmdrWU5Ma21XVHFSTHBYR1FyN0pOREZSdlpRQ2lmSzBrWlBqQ1V1U2FjR0JF?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### alfinetei.com.br (2026-12-25), selo sugerido rumor
-Manchete: Ator de GTA 6 revela ter recebido ameaças de morte por comportamento de personagem - alfinetei.com.br
-Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWhBYWgzTWtWckhYUkxvVXQ3ZlVhb3V1T2pfMC1IMmc4Tm4xZnA5RGZOY3E5eEdHeTI5Nmh0UG1xMmNuUGZacERWc2N1SWh4aEtXZzJBUUpYVFNaeFY4M3J4ZFdaTjJjN1l1TjBkb3gxWHAzUVh0aG8zMG1QLWNDczFJeV9xUm5SbWdodHJwWTk0c0ZWR1RSeHJqZHFQVTAxclgwNVZjY29iTndSWWg3QVlXdFVjZXh4Q1ByYTRRS1JSdw?oc=5
+### Nacionale (2026-12-26), selo sugerido rumor
+Manchete: What is SixM? Take-Two's new trademark fuels GTA 6 Online talk, but nothing is confirmed - Nacionale
+Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUZXVTBVdm5JdmZVNE5KdzhpZVZtb24zUmtzVThpWFNMYkFZR21mczdlcUMzMklCU2dlYTVKX1lCcTZ1VXZJSXhXUGc1UFZsbTdIU2tsWFFoSG53UlVlTVRqcnBSendGUjBTVVNidW52Z1JsNS1CbnM1WU1Fb2RodUNWT1VjbVBsWmhyUmN0T0RwcjZYOVJKTmlSVTU5b28?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: SixM trademark filed as Rockstar prepares GTA 6 Online and PC port - TweakTown
+
+
+## Assunto 11
+
+### videogameschronicle.com (2026-12-26), selo sugerido relato
+Manchete: After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?
+Link: https://www.videogameschronicle.com/features/fable-2027/
+
+After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?
+2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February
+If youâve been keeping track of our end-of-year previews designed to look forward to the year ahead, this is the third time weâve included Fable.
+Back in our 2025 preview, we said: âVague â2025â release dates always have us raising our eyebrows, and a game of this scope could yet be delayed (case in point, Avowed), but if Playground and Eidos Montreal can deliver in time, we could be looking at one of 2025âs very best.â
+Ahem. Such fears were less present in our 2026 preview, where we were more concerned about getting a ânarrower release windowâ instead of worrying whether it would even make it out that year at all. Little did we know that another delay was on the horizon.
+Not to worry, however. Now weâve not only got a release window, weâve got a definitive, categorical release date, meaning Fable will absolutely, definitely be released on February 23, 2027. Probably.
+Assuming we are indeed going to be booting the game for the first time on singer CMATâs 30th birthday, what awaits us? By far the most frequently asked question ever since the game was announced has been: âCan Playground Games recreate the same magic that Lionhead Games could?â
+Itâs not an unfair thing to ask. Lionhead was synonymous with Fable, and even though we all had to deal with Peter Molyneuxâs endearingly nonsensical promises of mechanics that didnât sound feasible and ultimately werenât, that was all part of the charm of a series that simultaneously took itself seriously and didnât take itself seriously in the slightest.
+Reality has to be accepted, however â Lionheadâs been gone for an entire decade now. If we want a new Fable someone else has to do it, and of all the studios remaining at Xbox, Playground Games has been the one thatâs delivered the most consistent results. Granted, itâs been with racing games, but still.
+For years much of the new Fableâs discourse has been a matter of guesswork, since so little was known about it. The Forza Horizon team certainly knows how to make a pretty open-world with loads of fields and forests, but can they fit an action RPG into an environment like that? Theyâre experts with hatchbacks, but how about horseback?
+Luckily, a few months back we finally got the footage we needed to reassure us that things were looking positive. During Gamescom, Xbox released an 18-minute video showing actual gameplay, and demonstrating one of the most important elements of Fable â the way the player interacts with NPCs in villages.
+It turns out there are 400 NPCs living in the capital of Bowerstone, each with their own homes, jobs, hobbies, traits and personalities, and all of them are fully voiced. Players will be able to talk to and interact with all of them, and your actions in the village will please some of them and annoy others depending on their personal tastes.
+Admittedly, when I first watched this demo, as impressed as I was, I was also suspicious that so much care could be spent on so many NPCs, and that it would work as well as Playground and Xbox claim it would. The recent release of another much-delayed open world game, however, has shown exactly what can be done with NPCs these days, making Fableâs claim suddenly feel a lot more believable (and therefore exciting).
+The humour â something wildly crucial to a Fable game â was also something people had their doubts about, but the casting should hopefully have put those doubts to rest already.
+Itâs shaping up to look like a solid offering of cult British comedy, from Richard Ayoade (the IT Crowd) to Natasia Demetriou (What We Do in the Shadows) to Matt King (Super Hans from Peep Show). Given that there are 400 NPCs in there, Iâd be stunned if there werenât one or two surprises lurking in that cast who we donât know about yet.
+Assuming the release date doesnât get shifted again, the lengthy wait will finally be over in just a couple of months. Itâs been six and a half years since Fable was first officially announced back in July 2020, and given the hullabaloo going on at Xbox itâs fair to say that â like a large man sitting on a horse â thereâs a lot riding on it.
+
+
+## Assunto 12
+
+### Capital Política (2026-12-27), selo sugerido rumor
+Manchete: GTA 6 vai ter RP oficial? Take-Two registra nova marca misteriosa! - Capital Política
+Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE9ybVllbHhfWUNrOTdoOGo3cnE0VHRucGlLaXV3Q09sQ0hBR3hzakFWRFRXd0J1UXZhOS1oTXc3UENmZ2sxQTV2ZUlQQXNMaGlWMzZfaEJHZHJFSk5tTkZweXMzYTBSdzZwN2tBag?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### mmorpgbr (2026-12-27), selo sugerido rumor
+Manchete: Take-Two registra a marca "SixM" e indica possível ferramenta oficial de RP para GTA VI - mmorpgbr
+Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzc0Y01nQTVPTEU4dkFiSnRTMmRndTJ4ZjNSMzY0RDVXUHdPRE91QjBWWDJVOXNNLThUUXZSbFZvaVpCMW5uaWhaOFZPRHROQU1wZ1h3dTUwLW5Ud2Q2SFlDcmR3Tjg0c1ktMTlYOWpYMnBsV3BhcHptZHFNY1J5TVNrZXFxbU9lcUZaYjZzdW1NUTZOU1l4alhta2w0a3I3U0lHNkt3TU1QVnNRX0ZF?oc=5
 
 (só a manchete: a matéria não abriu)
