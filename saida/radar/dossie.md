@@ -5,11 +5,19 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 
 ## Assunto 1
 
-### Polygon.com (2026-12-28), selo sugerido relato
-Manchete: The Legend of Zelda: Echoes of Hyrule officially out now - Polygon.com
-Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBhQW11Ni1fdVFQazhITnptcFNiYnFsRzItVllLbmt5bVN2eTl4T25KZTZyZTRBc3k4amtfUXBIcXl4MjZJVzZKR3c5anc0R253bXZ6eC1fUmFKdFlfamJoTFoybFctTmE2STNTd1V6WVJQTU1OYU5sWA?oc=5
+### games.gg (2026-12-28), selo sugerido rumor
+Manchete: Fortnite terá skins de Final Fantasy 7 Remake, diz rumor - games.gg
+Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0YtcTZXMGoxekpTVXZkWDJ3T3VlUDh3ZXpER2Q5QUt5YmI0aFgxU2thVVpkRTdnamNnclZ6SjVrTms5djQ0MUpFNVV5cmJlLXZrcWpEZVJ6TXlwX1Z6bFRXbEUtcDFYSUxPRldoQ3FGMW5tU29Xb2pzcl9hUnI4UkRxQlhoRzRFTDZYNGVRUGJSLUk?oc=5
 
 (só a manchete: a matéria não abriu)
+
+### Universo Nintendo (2026-12-28), selo sugerido rumor
+Manchete: Rumor: Fortnite pode receber seis personagens de Final Fantasy VII Remake - Universo Nintendo
+Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1d4U0d6RmV4RFkwaTZzcGU5cnFBUHR4Z1FKVTFZVndQR1k4T3k5aTUtaWVNbF9pXzlUbkI1ZG44S0VoZUw2cUFwaEVxeDVXakUzWWRDQmlURGhnanpfOWY5MV96V3ozQmMxSHVTMmFVMjJrcE9PYkRpd3E4b05tbllPMUJjRTJkQmZyYUtsWmhSQ09oM3dJenphT3N0QUhjZnRQdw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Fortnite x Final Fantasy 7: Vazamento revela skins do crossover - Última Ficha | Final Fantasy 7 Fortnite Skins Leak: 6 Names, 0 Confirmed - shattered.io | Fortnite pode ganhar skins de seis personagens de Final Fantasy 7 - Critical Hits
 
 
 ## Assunto 2
@@ -23,22 +31,40 @@ Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOU191LTJMYW5uRTBadFAxc
 
 ## Assunto 3
 
-### GameBlast (2026-12-27), selo sugerido rumor
-Manchete: Fortnite: colaboração com O Senhor dos Anéis recebe trailer; confira - GameBlast
-Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2VtVTBya3V5cGI1X0k0UHpPdlVDUjh0bmFvekJVNTIzU0JoMm1mRC1CYWhfRnZFVnVGV2VvLXVSNnlOVzZvbng4RFlxSXkyYmNOd2U4c3drallnWnRqU0wyT3lSTU52UE4tR3hZVk5RQ2UzVEJBcG5iSFE4Mk1MYThoZ2hldw?oc=5
+### canaltech.com.br (2026-12-28), selo sugerido relato
+Manchete: Nintendo Switch 2 desbloqueado ganha cliente Steam e roda jogos de PC a 30 FPS
+Link: https://canaltech.com.br/games/nintendo-switch-2-desbloqueado-ganha-cliente-steam-e-roda-jogos-de-pc-a-30-fps/
 
-(só a manchete: a matéria não abriu)
-
-### Universo Nintendo (2026-12-27), selo sugerido rumor
-Manchete: Fortnite receberá colaboração com O Senhor dos Anéis; Sauron chega em 31 de dezembro - Universo Nintendo
-Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmpJMDFkeFc3V19kLUpvTUExNmNLVE0zSFdpUGdWTGI0cEhpTUd4akNLWmpXZjJzbXRmRzc2SzhBdjBQc1FMbXhld2F4bkFEci12NzBERVNoaVVGel9JUVIyaFRJaktXZ09GQ1JCMnowZmlTN3pxSkZVM2RiVFhIT0VSWmN6aUJQbXA3cEtCemlqenVISjcwRTlPV205SlhVTnpTdDFRYWZkemE1TEpwMnotTQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Fortnite anuncia crossover com O Senhor dos Anéis - culpadolag.com.br | O Senhor dos Anéis no Fortnite: o que já é oficial - www.zigg.com.br
+Nintendo Switch 2 desbloqueado ganha cliente Steam e roda jogos de PC a 30 FPS
+Por Raphael Giannotti | 28/12/2026 às 14:07
+Consoles desbloqueados estão rodando muito mais do que cópias pirateadas da própria plataforma. Já vimos o PS5 rodando jogos de PC, e agora é a vez do Nintendo Switch 2 rodar o Steam e seus jogos. Isso acontece com uma criação do modder Marcus André (conhecido no GitHub como marcussacana), disponível para qualquer dono de um Switch 2 desbloqueado.
+Batizada de Steamgrator e liberada em 26 de dezembro de 2026, a ferramenta permite login via código QR, acesso à biblioteca, download de jogos e sincronização de conquistas e saves na nuvem. Diferente de soluções baseadas em streaming, o projeto roda os títulos de PC localmente no hardware do console.
+Para funcionar, o aplicativo principal atua em conjunto com uma versão modificada do Wine da Valve portada para o Switch 2. Sem o módulo do Wine no cartão SD, o app apenas acessa a conta e baixa os arquivos, sem iniciar executáveis de Windows.
+O pacote inclui o Steamgrator Proxy, um utilitário opcional para Windows que conecta o Switch 2 à internet via PC e oferece dois recursos na rede local: o Copy from PC, para transferir jogos já instalados no computador direto para o cartão SD sem novo download, e o Play from PC, que roda o jogo no Switch 2 lendo os arquivos direto do HD do PC (gravando apenas os saves localmente). Por não exigir senha, o desenvolvedor alerta para não usar o proxy em redes públicas.
+Como se trata de um homebrew em fase inicial, o criador recomenda que usuários menos experientes aguardem tutoriais de configuração. Uma instalação incorreta pode marcar o console nos servidores da Nintendo, o que pode gerar riscos de perda de garantia e banimento online.
+No X, o criador do projeto relatou ter rodado Dark Souls 3 a 30 FPS no console, mas ressaltou que jogos mais exigentes de CPU devem enfrentar problemas de desempenho por conta da limitação do hardware do console da Nintendo. Há ainda um bug inicial que exige novo login a cada reinicialização, algo que será corrigido no futuro.
+E falando em desempenho, alguns jogos de Switch 2 apontam para um nível de qualidade similar ao que vemos no PlayStation 5 e Xbox Series X. Confira a nossa lista.
 
 
 ## Assunto 4
+
+### Rockstar Games (2026-12-28), selo sugerido confirmado
+Manchete: Video - Rockstar Games
+Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTTdoN0tzbXM1aG1zWHpNWjVfYWxjTzBIVXBUWHhPLVFjQUJLMDU0bkNkc3owMW5vU2w4RXpJUW9iTzNlb2lrTDlxMnZFbkNQdGxtWldJUVJNb0I2SV92WGpLVWhnUWN2Z0JoTkdIek02bFVKenlyZmQ0Y3hZN0JOZmVPQmltZUZRd1FWeHlteWlkbGI5ZjZHT0g2UXROaEdrWE9nZE1ucG8xWXFEZXJBdFhSb2VjdUJpcTZwVmJTQVo1TjdOcndnNjRIenhCMFRySkxnY2RZWGM?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 5
+
+### Polygon.com (2026-12-28), selo sugerido relato
+Manchete: Cult of the Lamb Publisher Reveals Why It’s Taking Back Control of Its Future - Polygon.com
+Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE9aVk5nYUJ2S1ZCUnhVWkttd0cyaVVrYXJPMld4WkFuRzUyeThkM0tmVmZPOXd2X3VHNTVpem5CQzg0VTU4NDQyT3ZjaWpMWXdqRTVtUllVaE9DVXRYZy00MXpOM2hwRFNwbzdQOHVR?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 6
 
 ### IGN (2026-12-28), selo sugerido relato
 Manchete: GTA 6: Child's Play | Gameplay Walkthrough (4K) - IGN
@@ -55,51 +81,11 @@ Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFA1UjRLeEx0a0g5OFlfSy1xM
 Outras manchetes: GTA 6: Watch It | Gameplay Walkthrough (4K) - IGN | GTA 6: Headliners | Gameplay Walkthrough (4K) - IGN India
 
 
-## Assunto 5
-
-### games.gg (2026-12-27), selo sugerido rumor
-Manchete: Unbeatable é o jogo grátis de 26/12 na Epic Games Store - games.gg
-Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNa196VW0tbzdYYU1HR0FoM29MeGFPWDZEandpV1FpRmlHYjFnQXRhaG5PUnFyeXhvMlRCMl9KbHBJYk9MbUVpSlBERE9KSFB2cGU2azVFcUM1Nmo0MGhkZGRtV2I2ZFhEOTBRTkZlVl9lQmRPRDBPdFNvcW1iLUJweC05S2hJWS1ZQ1pzb3VsNjdPSWdTQlF1MzJicnFoMjZ5Yjg0Nk9n?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### games.gg (2026-12-27), selo sugerido rumor
-Manchete: Epic Games Store's December 26 free game is Unbeatable - games.gg
-Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE5rVmhtYnRCc0tfbmRiYzh0TjFwcmtlU1FQQXJVOERFTG9LNFdhaVktUDFRNWlmR05RcUVzVGo2NW1ERmw3OFZOdDhVUk80ck1FOHZuek42QlZMNUMzWkVjQk5lREliQWg2T0Z3c2wyU2p4dVVVX3BkS3RJTQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: UNBEATABLE grátis na Epic Games Store só até 27/12 às 13h no PC - Portal do Gamer
-
-
-## Assunto 6
-
-### shattered.io (2026-12-28), selo sugerido rumor
-Manchete: Best Video Games of 2026: GTA VI Wins 7 Awards - shattered.io
-Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### ScreenRant (2026-12-28), selo sugerido rumor
-Manchete: 10 Best Video Games Of 2026 - ScreenRant
-Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZZ095czYtYlpYWTFDZFJzOWJ6NGlSLUJIREVzMkxLcG1CNGhnSHhvY0VURDZsS0pKZ2lzUkVkWU9TYWRKRll2RmIzSGw4d2owYnZaQll1MW5DNGFMZlFhYWZR?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: This $70 wireless gaming headset wins our award for the best of 2026 - PC Gamer | The Best Video Game Music of 2026, Ranked - Polygon.com
-
-
 ## Assunto 7
 
-### Critical Hits (2026-12-28), selo sugerido rumor
-Manchete: 007 First Light reformulou cenas sociais antes do lançamento - Critical Hits
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOdi1CQ01vWXdpOFJnUkpQM1JsUzRoR3NtQjBZcmZndHNfZVVMSGhWMVd1NjVBNkNIYjdKd2hlME1xU3g1ZXdrSmFpVzhoM2paaU5QV29ILUlmTllPWFgyM3hnVHpWMWh0Uk1vbUxXUzRvS0JULTZydWIwUk9SaFhYZ2QwbXBrU0pKd3VvOVBYYVZNMk9lN3hrdHZmVQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### GameLuster (2026-12-27), selo sugerido rumor
-Manchete: 007 First Light social gameplay rework explained - GameLuster
-Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxPb054ZjlmWGZ0cTZFeFVDaXBSb1RmVVVNdklGdkdmVlZPbHJVVFhwcS1MbDFZY21FeDNwdHhpeDdUZlZXRkczaUZSZk02c2pPQ0NlUi1yRFo4TGJGVU9HWmNxdzdGbV9hOGw4QXRqRVloNUItdVpjWUdxbHY4QmJUMQ?oc=5
+### Canaltech (2026-12-28), selo sugerido relato
+Manchete: Port gratuito de Super Mario Galaxy leva 8K e ray tracing ao PC e Android - Canaltech
+Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHE5OFAyNDJqdFVUYnVXWmtXZ1JuMlBLN09WN201Z0FCaVM2bEp4RjhzVFJZWUJhVXBiWmVRSjkzSHB4S0hybnJuN3p1TFdpMmFWeFcxQ3ptQUlmYlNmWE5WOEJ5SXRqQUQ5U3lNak1YbUhTQVJRV0poeDBnYnRFVmVDdURHS2RvRmM0SDA1ajdaRGtPbkpnRzk2WDFkaG0zTjZteFZtVDk?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -115,17 +101,22 @@ Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFFRWlBZeXJYZE5EVnZUb
 
 ## Assunto 9
 
-### Critical Hits (2026-12-28), selo sugerido rumor
-Manchete: Resident Evil 4: data de lançamento, plataformas, review e notícias - Critical Hits
-Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE42aGltM3RadXU4ZW15dGZTZDU2UzFvWWwyamhEb1R3TUxkSk1xOEUzdnpHYmdEZzI4R1Fvcnk5eWdrcGxocVY5NnF1a1FFcDdGNkw0djQ1bU04SmllUThTRFZoU2hUZw?oc=5
+### canaltech.com.br (2026-12-28), selo sugerido relato
+Manchete: Novo rumor aponta data de lançamento do iPhone 18; veja
+Link: https://canaltech.com.br/smartphone/novo-rumor-aponta-data-de-lancamento-do-iphone-18-veja/
 
-(só a manchete: a matéria não abriu)
-
-### Critical Hits (2026-12-26), selo sugerido rumor
-Manchete: Mortal Kombat 1: data de lançamento, plataformas, review e notícias - Critical Hits
-Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EdVByT0ozMVMxd1ZQT0pfT3FPUk9udXhfNzBmYUtWRUZFeGRpRS1NSXN0dEhhWmhFSDFCWnRaZTg1VjNlTUlRaHBzQnVtT0tyejJyNDNxVkU1YTV2RkowYXdwUzVEQQ?oc=5
-
-(só a manchete: a matéria não abriu)
+Novo rumor aponta data de lançamento do iPhone 18; veja
+A Apple pode apresentar o iPhone 18 em 10 de março de 2027, segundo um rumor publicado no X no último sábado (26). A data também pode marcar a chegada de outros dois celulares da marca: o iPhone 18e e o iPhone Air 2.
+A Apple decidiu separar os lançamentos da linha iPhone 18. Em setembro, a empresa apresentou o iPhone 18 Pro, o iPhone 18 Pro Max e seu primeiro celular dobrável, o iPhone Duo. O modelo convencional ficou de fora da apresentação.
+📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas
+A conta @earlyappleleaks, que fez a publicação, não explicou se a data corresponde ao anúncio oficial ou ao início das vendas.
+A data de 10 de março de 2027 está dentro do período esperado para a próxima leva de celulares mais acessíveis da Apple. O jornalista Mark Gurman, da Bloomberg, já havia apontado que o iPhone 18 e o iPhone 18e devem aparecer entre fevereiro e março de 2027.
+O iPhone 17e foi anunciado em 2 de março de 2026, por meio de um comunicado oficial, e começou a ser vendido em 11 de março. Caso a Apple repita um calendário parecido, o iPhone 18 pode ser apresentado alguns dias antes de chegar às lojas.
+O possível lançamento de março pode incluir outros dois aparelhos. Relatos anteriores apontam que a Apple prepara o iPhone 18e, versão mais acessível da família, e o iPhone Air 2, sucessor do modelo mais fino da marca.
+A publicação no X, porém, menciona diretamente apenas o iPhone 18. A presença dos outros dois aparelhos na mesma data é uma possibilidade levantada por informações anteriores.
+Segundo Mark Gurman, a Apple trabalha com duas etapas de lançamentos no início de 2027. Esse planejamento abre espaço para que o iPhone Air 2 chegue um pouco depois dos outros modelos, mas ainda durante o primeiro semestre.
+Mas vale lembrar que nos últimos anos, a Apple anunciou os iPhones 16e e 17e por comunicados à imprensa, sem organizar um evento exclusivo para revelar esses celulares.
+Por enquanto, a data de 10 de março continua sendo apenas um rumor. Resta esperar por novas informações. O iPhone 18 sofre novo atraso na produção e pode chegar com estoque limitado.
 
 
 ## Assunto 10
@@ -139,15 +130,9 @@ Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5ab2NvM0tOamxQRUdJaWx6R
 
 ## Assunto 11
 
-### MeuPlayStation (2026-12-28), selo sugerido rumor
-Manchete: Popular anime de 2026, "Even the Student Council Has Its Holes!" tem jogo anunciado - MeuPlayStation
-Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVV3TVFSanE5Tldkc1E1OEsxWXhvcXBzWlhHQVpfbElKS0o0ckJFSUdBM2pIR2o4WURjci1vTWtFV25vN3hWNEdwZ2hOQjdxbGJPZEk5V1F6YnlYUVk0UkNIbW9KMUl0bV94eXJUVFJCUXJwSmNXQ1YwQWF3MVBMNjhXWklHTXlFemdxMg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Critical Hits (2026-12-27), selo sugerido rumor
-Manchete: Even the Student Council Has Its Holes! ganha jogo para consoles - Critical Hits
-Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGloWmRmRXAzb3prenBpVXhYT2VTT3lvMTU5Vm9Qei1jNEVCVGVzLTdkU0lvbDhCRExlUk4xREpWdWc3dUViUlVxVjZsdnM1YmZJbjlhbTRoUFMxSnNBVXhwbkREQWhPRjlwZVpSTGxnY3JfekNReW56QWVib2V4bWE3U19adUVSUkthLWd4R0NmczU1TnliNm1hTkQ4WWM?oc=5
+### Polygon.com (2026-12-28), selo sugerido relato
+Manchete: The Legend of Zelda: Echoes of Hyrule officially out now - Polygon.com
+Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBhQW11Ni1fdVFQazhITnptcFNiYnFsRzItVllLbmt5bVN2eTl4T25KZTZyZTRBc3k4amtfUXBIcXl4MjZJVzZKR3c5anc0R253bXZ6eC1fUmFKdFlfamJoTFoybFctTmE2STNTd1V6WVJQTU1OYU5sWA?oc=5
 
 (só a manchete: a matéria não abriu)
 

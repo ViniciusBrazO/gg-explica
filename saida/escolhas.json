@@ -4540,5 +4540,19 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-28T13:17"
+  },
+  "2026-12-29|radar_2026-12-29_ps_plus_extra_saidas_reel": {
+    "data": "2026-12-29",
+    "horario": "09:00",
+    "imagens": [
+      "saida/cache/jogos/img/50985915bd7dc254.jpg",
+      "saida/cache/jogos/img/32040f6b9af192c7.jpg",
+      "saida/cache/jogos/img/6b0bbf1fbb6bdd03.jpg",
+      "saida/cache/jogos/img/4b15f2bf46c7af4a.jpg",
+      "saida/cache/jogos/img/9ab296a01ad0af02.jpg",
+      "saida/cache/jogos/img/2526b76312e5b2fd.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-28T17:13"
   }
 }
