@@ -1666,5 +1666,13 @@
     "situacao": "agendado",
     "message_id": 1494,
     "enviado": "2026-12-27T17:14:50.424500"
+  },
+  "12450bf143": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-28_gg_explica.json",
+    "video": "radar_2026-12-28_cyberpunk_promocao_reel",
+    "impressao": "22df95533414",
+    "situacao": "agendado",
+    "message_id": 1512,
+    "enviado": "2026-12-28T07:14:22.433810"
   }
 }

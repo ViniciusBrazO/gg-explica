@@ -4485,5 +4485,22 @@
     ],
     "estilo_capa": "faixa",
     "registrado": "2026-12-27T17:14"
+  },
+  "2026-12-28|radar_2026-12-28_cyberpunk_promocao_reel": {
+    "data": "2026-12-28",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/87e663dee46d6cf7.jpg",
+      "saida/cache/jogos/img/10369d5171eb910b.jpg",
+      "saida/cache/jogos/img/be9e5274a2c15f33.jpg",
+      "saida/cache/jogos/img/c22be74877627176.jpg",
+      "saida/cache/jogos/img/75af6b196e226f65.jpg",
+      "saida/cache/jogos/img/87cf6cd2ee9d4052.jpg",
+      "saida/cache/jogos/img/1ac8dedc24d5a4ad.jpg",
+      "saida/cache/jogos/img/e0ea156c02afb286.jpg",
+      "saida/cache/jogos/img/c22be74877627176.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-28T07:14"
   }
 }
