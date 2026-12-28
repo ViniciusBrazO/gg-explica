@@ -1674,5 +1674,13 @@
     "situacao": "agendado",
     "message_id": 1512,
     "enviado": "2026-12-28T07:14:22.433810"
+  },
+  "46edbbf8b0": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-28_gg_explica.json",
+    "video": "radar_2026-12-28_pizza_online_reel",
+    "impressao": "cc773d1a4b5b",
+    "situacao": "agendado",
+    "message_id": 1513,
+    "enviado": "2026-12-28T09:16:12.217803"
   }
 }
