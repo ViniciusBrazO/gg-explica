@@ -1682,5 +1682,13 @@
     "situacao": "agendado",
     "message_id": 1513,
     "enviado": "2026-12-28T09:16:12.217803"
+  },
+  "0ae5879f35": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/gratis_2026-12-28_gg_explica.json",
+    "video": "gratis_2026-12-28_alien_isolation_reel",
+    "impressao": "9d9810605717",
+    "situacao": "agendado",
+    "message_id": 1518,
+    "enviado": "2026-12-28T13:17:33.091622"
   }
 }

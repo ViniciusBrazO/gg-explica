@@ -4520,5 +4520,25 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-28T09:12"
+  },
+  "2026-12-28|gratis_2026-12-28_alien_isolation_reel": {
+    "data": "2026-12-28",
+    "horario": "13:09",
+    "imagens": [
+      "saida/cache/jogos/img/96cf576b65684f87.jpg",
+      "saida/cache/jogos/img/e3d45f27f0165b17.jpg",
+      "saida/cache/jogos/img/925ed1dfab97d45e.jpg",
+      "saida/cache/jogos/img/4614809eddafa581.jpg",
+      "saida/cache/jogos/img/185ab2ac22d950d8.jpg",
+      "saida/cache/jogos/img/57d6d3db13ad1e53.jpg",
+      "saida/cache/jogos/img/6df925833ad4896c.jpg",
+      "saida/cache/jogos/img/fbf16fdb3bc475ff.jpg",
+      "saida/cache/jogos/img/e3d45f27f0165b17.jpg",
+      "saida/cache/jogos/img/6df925833ad4896c.jpg",
+      "saida/cache/jogos/img/4614809eddafa581.jpg",
+      "saida/cache/jogos/img/57d6d3db13ad1e53.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-28T13:17"
   }
 }
