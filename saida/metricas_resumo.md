@@ -2,21 +2,20 @@
 
 views | retenção média (s) | curtidas | coment. | envios | salvos | manchete
 --- | --- | --- | --- | --- | --- | ---
-2033 | 5.9 | 16 | 0 | 17 | 4 | DEATHLOOP DE GRAÇA NO PC! 🎮
+2041 | 5.9 | 16 | 0 | 17 | 4 | DEATHLOOP DE GRAÇA NO PC! 🎮
 1383 | 18.6 | 21 | 0 | 3 | 8 | JÁ LIBEROU: MONSTROCITI DE GRAÇA NO GTA ONLINE!
-1352 | 7.6 | 24 | 0 | 2 | 5 | GANHOU GTA 6 NO NATAL? LEIA ANTES DE JOGAR!
+1353 | 7.6 | 24 | 0 | 2 | 5 | GANHOU GTA 6 NO NATAL? LEIA ANTES DE JOGAR!
 1332 | 8.6 | 25 | 0 | 5 | 8 | TEM THE LAST OF US ESCONDIDO NO GTA 6!
-1035 | 5.8 | 29 | 0 | 1 | 10 | CARRO ESPORTIVO DE GRAÇA: CÓDIGO 92665!
+1037 | 5.8 | 29 | 0 | 1 | 10 | CARRO ESPORTIVO DE GRAÇA: CÓDIGO 92665!
 499 | 7.2 | 5 | 0 | 2 | 2 | A NEVE CHEGOU NO GTA ONLINE!
 445 | 10.5 | 9 | 0 | 2 | 7 | 3 DETALHES DO GTA 6 QUE QUASE NINGUÉM PERCEBE!
 281 | 6.7 | 2 | 0 | 0 | 3 | PERDEU SEU CARRO NO GTA 6? DÁ PRA RECUPERAR!
-227 | 5.4 | 3 | 2 | 0 | 0 | UNBEATABLE DE GRAÇA NO PC! 🎮
+267 | 5.8 | 5 | 2 | 0 | 0 | UNBEATABLE DE GRAÇA NO PC! 🎮
 194 | 5.8 | 1 | 0 | 0 | 1 | PRESENTE DE NATAL DE GRAÇA NO GTA ONLINE!
-169 | 6.2 | 0 | 0 | 0 | 0 | ENCALHOU NO GTA 6? TEM JEITO DE VOLTAR!
 165 | 9.4 | 2 | 0 | 1 | 2 | ONDE GASTAR A GRANA NO GTA 6 SEM SE ARREPENDER!
-154 | 10.9 | 9 | 0 | 0 | 0 | DOIS TRUQUES COM O PARCEIRO NO GTA 6!
 148 | 7.3 | 2 | 0 | 2 | 3 | PRÉDIO AZUL-ESCURO NO MAPA DO GTA 6: DÁ PRA ENTRAR!
 145 | 7.1 | 2 | 0 | 0 | 1 | ANIMAL NO GTA 6 QUE PAGA ATÉ US$ 28 MIL!
+144 | 3.3 | 1 | 1 | 2 | 0 | MONUMENT VALLEY 3 DE GRAÇA NO PC! 🎮
 142 | 4.7 | 0 | 0 | 0 | 1 | MORRE FÁCIL NO GTA 6? DÁ PRA AUMENTAR A VIDA PRA SEMPRE!
 139 | 8.5 | 1 | 0 | 0 | 0 | NÃO PERCA SEU DINHEIRO NO COMEÇO DO GTA 6!
 138 | 6.2 | 2 | 0 | 1 | 1 | SUA FOTO DE GTA 6 PODE SAIR NO PLAYSTATION BLOG!
@@ -26,23 +25,24 @@ views | retenção média (s) | curtidas | coment. | envios | salvos | manchete
 130 | 8.1 | 1 | 0 | 2 | 1 | TEM OVNI ESCONDIDO NO GTA 6!
 129 | 9.4 | 0 | 0 | 0 | 0 | PESCAR NO GTA 6 SEM PERDER O PEIXE!
 128 | 7.1 | 0 | 0 | 0 | 0 | SEU PARCEIRO DIRIGE POR VOCÊ NO GTA 6!
-128 | 8.0 | 0 | 0 | 2 | 1 | TEM QR CODE ESCONDIDO NO GTA 6!
 126 | 4.5 | 1 | 0 | 0 | 1 | TESOURO NO FUNDO DO MAR DO GTA 6!
 126 | 8.7 | 5 | 0 | 0 | 1 | 17 CARROS ESCONDIDOS EM CONTÊINERES NO GTA 6!
 125 | 10.3 | 3 | 0 | 0 | 2 | COMO FUGIR DA POLÍCIA NO GTA 6 SEM SOFRER!
 124 | 4.6 | 5 | 0 | 0 | 3 | TEM UMA CASA DE NATAL ESCONDIDA NO GTA 6!
+123 | 6.3 | 1 | 0 | 0 | 0 | GTA 6 COM ROLEPLAY OFICIAL?
 123 | 7.8 | 1 | 0 | 0 | 1 | COMO GANHAR MAIS CORRIDAS NO GTA 6!
-122 | 9.0 | 1 | 0 | 0 | 1 | 4 DETALHES DE DIREÇÃO QUE O GTA 6 NÃO EXPLICA!
 121 | 7.7 | 2 | 0 | 2 | 2 | BARCO DOURADO ESCONDIDO NO GTA 6!
+121 | 8.2 | 1 | 0 | 1 | 2 | TEM JATINHO DE GRAÇA NO GTA 6!
 121 | 7.8 | 1 | 0 | 0 | 0 | QUER MAIS FOCO NO GTA 6?
 120 | 5.2 | 1 | 0 | 1 | 1 | LANÇA-FOGUETES DE GRAÇA NO GTA 6!
-120 | 8.2 | 1 | 0 | 1 | 2 | TEM JATINHO DE GRAÇA NO GTA 6!
 118 | 5.2 | 3 | 0 | 0 | 0 | MOTO RÁPIDA DE GRAÇA NO GTA 6!
 118 | 7.8 | 1 | 0 | 0 | 0 | HELICÓPTERO DE GRAÇA LOGO NO COMEÇO DO GTA 6!
+117 | 4.2 | 0 | 0 | 0 | 0 | 8 JOGOS SAEM DO GAME PASS DIA 31!
 116 | 4.1 | 4 | 0 | 0 | 2 | O CHAPÉU DO ARTHUR MORGAN ESTÁ NO GTA 6!
-110 | 3.9 | 1 | 0 | 0 | 0 | RED DEAD REDEMPTION 2 COM 75% DE DESCONTO!
+112 | 4.9 | 0 | 0 | 0 | 0 | HOGWARTS LEGACY COM 90% DE DESCONTO!
+111 | 3.9 | 1 | 0 | 0 | 0 | RED DEAD REDEMPTION 2 COM 75% DE DESCONTO!
 44 | 6.5 | 0 | 0 | 0 | 0 | A PLAYSTATION ESCOLHEU AS 6 MELHORES FOTOS DE GTA 6!
 
-- Mais visto: DEATHLOOP DE GRAÇA NO PC! 🎮 (2033 views)
+- Mais visto: DEATHLOOP DE GRAÇA NO PC! 🎮 (2041 views)
 - Mais engajado (envio e salvamento pesam mais): DEATHLOOP DE GRAÇA NO PC! 🎮
-- Retenção média: 7.3 s. Abaixo de 5 s = o gancho não segura; o primeiro segundo precisa mostrar a promessa do vídeo.
+- Retenção média: 6.9 s. Abaixo de 5 s = o gancho não segura; o primeiro segundo precisa mostrar a promessa do vídeo.
