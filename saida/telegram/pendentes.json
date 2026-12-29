@@ -1714,5 +1714,13 @@
     "situacao": "agendado",
     "message_id": 1530,
     "enviado": "2026-12-29T07:14:31.565040"
+  },
+  "cbce9cb3e8": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/gratis_2026-12-29_gg_explica.json",
+    "video": "gratis_2026-12-29_the_survivalists_reel",
+    "impressao": "c6af78be9778",
+    "situacao": "agendado",
+    "message_id": 1537,
+    "enviado": "2026-12-29T13:19:28.305349"
   }
 }
