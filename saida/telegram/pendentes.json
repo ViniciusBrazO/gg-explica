@@ -1698,5 +1698,21 @@
     "situacao": "agendado",
     "message_id": 1520,
     "enviado": "2026-12-28T17:13:18.216141"
+  },
+  "47db238b8b": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-29_gg_explica.json",
+    "video": "radar_2026-12-29_medicos_gta6_reel",
+    "impressao": "2b1dc4ca42a7",
+    "situacao": "agendado",
+    "message_id": 1529,
+    "enviado": "2026-12-29T07:12:39.269019"
+  },
+  "9b1693a5c2": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-29_gg_explica.json",
+    "video": "radar_2026-12-29_re4_promocao_reel",
+    "impressao": "f340368be059",
+    "situacao": "agendado",
+    "message_id": 1530,
+    "enviado": "2026-12-29T07:14:31.565040"
   }
 }

@@ -1,35 +1,9 @@
-# Dossiê do radar (28/12/2026)
+# Dossiê do radar (29/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
 
 ## Assunto 1
-
-### games.gg (2026-12-28), selo sugerido rumor
-Manchete: Fortnite terá skins de Final Fantasy 7 Remake, diz rumor - games.gg
-Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0YtcTZXMGoxekpTVXZkWDJ3T3VlUDh3ZXpER2Q5QUt5YmI0aFgxU2thVVpkRTdnamNnclZ6SjVrTms5djQ0MUpFNVV5cmJlLXZrcWpEZVJ6TXlwX1Z6bFRXbEUtcDFYSUxPRldoQ3FGMW5tU29Xb2pzcl9hUnI4UkRxQlhoRzRFTDZYNGVRUGJSLUk?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### Universo Nintendo (2026-12-28), selo sugerido rumor
-Manchete: Rumor: Fortnite pode receber seis personagens de Final Fantasy VII Remake - Universo Nintendo
-Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1d4U0d6RmV4RFkwaTZzcGU5cnFBUHR4Z1FKVTFZVndQR1k4T3k5aTUtaWVNbF9pXzlUbkI1ZG44S0VoZUw2cUFwaEVxeDVXakUzWWRDQmlURGhnanpfOWY5MV96V3ozQmMxSHVTMmFVMjJrcE9PYkRpd3E4b05tbllPMUJjRTJkQmZyYUtsWmhSQ09oM3dJenphT3N0QUhjZnRQdw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Fortnite x Final Fantasy 7: Vazamento revela skins do crossover - Última Ficha | Final Fantasy 7 Fortnite Skins Leak: 6 Names, 0 Confirmed - shattered.io | Fortnite pode ganhar skins de seis personagens de Final Fantasy 7 - Critical Hits
-
-
-## Assunto 2
-
-### Rockstar Games (2026-12-26), selo sugerido confirmado
-Manchete: Grand Theft Auto VI - Launch Trailer - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOU191LTJMYW5uRTBadFAxcDY4bzhqVElpRHZBazJKR3FNWkhtRXczeW9LMTljY19nc1NMVEw3YV9VSkxVbjI4Zm16VG9tVElBa09ZdWxKS2JBMVByVzBVb3RIVGR3UkpYQTFDaGhYclNicDQ5YmF6MnZlZ0lycEtEWXNpOFljV2pKNTBMNHdKUU13bzhoTmRjMmEtaGFwSUE?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 3
 
 ### canaltech.com.br (2026-12-28), selo sugerido relato
 Manchete: Nintendo Switch 2 desbloqueado ganha cliente Steam e roda jogos de PC a 30 FPS
@@ -46,7 +20,7 @@ No X, o criador do projeto relatou ter rodado Dark Souls 3 a 30 FPS no console, 
 E falando em desempenho, alguns jogos de Switch 2 apontam para um nível de qualidade similar ao que vemos no PlayStation 5 e Xbox Series X. Confira a nossa lista.
 
 
-## Assunto 4
+## Assunto 2
 
 ### Rockstar Games (2026-12-28), selo sugerido confirmado
 Manchete: Video - Rockstar Games
@@ -55,7 +29,7 @@ Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTTdoN0tzbXM1aG1zWHpNW
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 5
+## Assunto 3
 
 ### Polygon.com (2026-12-28), selo sugerido relato
 Manchete: Cult of the Lamb Publisher Reveals Why It’s Taking Back Control of Its Future - Polygon.com
@@ -64,24 +38,24 @@ Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE9aVk5nYUJ2S1ZCUnhVWkttd
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 6
+## Assunto 4
 
-### IGN (2026-12-28), selo sugerido relato
-Manchete: GTA 6: Child's Play | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE96eVZVRzhvNzZibDBXY0hfNVplQWdmNWlvWDRuVk1DVTlHS3VYaDBHUWVVdEx6WUpUTnhlMll0akVHZm13OXAtZkRnNG54Nm04TEpiaWV3UHZvZmJSN3BVLWpwSnZjZzRLUHRZVGxKb0FkdVpXYlJN?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN (2026-12-28), selo sugerido relato
-Manchete: GTA 6: Power Play| Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFA1UjRLeEx0a0g5OFlfSy1xM3dMeDBOSW9feldJb3g5Q2NfdGNiS1RJQ3VxeTEwd2dTVFlZRFl3SElhZmh2ZGxQYUtmQUNEc0duaXBSdmdTYmJBcTAwMHRCc3huV1M1NWgyZm1EV0ZQa25iQzdMa2c?oc=5
+### Cinesia Geek (2026-12-29), selo sugerido rumor
+Manchete: Ator de GTA 6 diz que videogames são "perda de tempo" e revela que nunca jogou o game - Cinesia Geek
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGhRYURJMWVnZmh6YWNGVjNMTTRUaHB4US10OWtxeU9pN2poMXcwVUJWRzJxcHc1OEFkRWtUWktSWWg5OG5VTVN2UkZYN1hDcjlxeFpYTmY1Q3JHaGRDR3hWZGxWTjBZcm9oUVdiVDI0aExaeV9HdGRGNEFvTjZyUDNWeDNjSW1RQlM1V1AxMU54al9zdll0b2pYT296bWREYW9vUFdLQ0ttX2xVMXdfQg?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: GTA 6: Watch It | Gameplay Walkthrough (4K) - IGN | GTA 6: Headliners | Gameplay Walkthrough (4K) - IGN India
+### Alô Alô Bahia (2026-12-28), selo sugerido rumor
+Manchete: Ator de GTA 6 revela que considera jogar videogame uma “perda de tempo” - Alô Alô Bahia
+Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUZNN04yWWdpR1JFeVhWLXZzd05lYmJ0aUU2ZC16VDhKOGtDYmxZLXV6a2pfRnRHeVF2cDFkLU05b0c4cnlwMjJzTFl5d2xmQ2ZEbVRaZFktX3ZuQVpDVzBLZWltNElPUVBpZmE4WmNOS0w1cEZLakN3cDVxZnZyRy1KZlhxeG9VM0FUdTM1cTByT1NpRnQtdlVxTTVtTUNVaEZWX0hFZk1NcDI5NElIZVk4MnM?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6 | Ator que trabalhou no jogo diz que videogames “são perda de tempo” - Omelete | Ator de Kordell, no GTA 6, diz que jogar videogame é “perda de tempo” para ele - Central Xbox
 
 
-## Assunto 7
+## Assunto 5
 
 ### Canaltech (2026-12-28), selo sugerido relato
 Manchete: Port gratuito de Super Mario Galaxy leva 8K e ray tracing ao PC e Android - Canaltech
@@ -90,16 +64,44 @@ Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHE5OFAyNDJqdFVUYnVXW
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 8
+## Assunto 6
 
-### IGN (2026-12-28), selo sugerido relato
-Manchete: GTA 6: Adventures in Babysitting | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFFRWlBZeXJYZE5EVnZUbFRtTzlxYjVKTlRCUHVDODNYbUxoMzdHd3F1dUhqSXFvOGowUFNzN3dmYXBFbENHUm9aWmNLb2dldHp6VGlpSmUyUHFCUU1paEtrYlZnOWFPZDgyVTFQemktUEk3bElNT1RiV2Z6RENvZHhXSkEwdGNOdUE?oc=5
+### polygon.com (2026-12-28), selo sugerido relato
+Manchete: One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL
+Link: https://www.polygon.com/gta-6-hospital-violence-acep-letter/
 
-(só a manchete: a matéria não abriu)
+Real attacks on emergency staff are at the heart of the group’s complaint about the blockbuster game
+One of GTA 6's best missions is getting backlash from doctors IRL
+Chapter 1 of Grand Theft Auto 6 closes with a visit to the hospital that goes very wrong. In "Discharge Time," Lucia arrives at Vice City Hospital to collect a badly wounded Jason, only for corrupt cops and masked men to come after them. With Jason unable to walk, Lucia puts him in a wheelchair and hands him a gun, and players fight through the corridors and emergency room, switching between the two.
+The chaos peaks at the ambulance bay, where an enemy blows up gas canisters and sends Jason to the ground. Lucia then roars back in an ambulance and runs over his attacker before speeding away with Jason firing at pursuing police from the back.
+It's a blockbuster finish to the game's opening act, but not everyone in medicine was cheering.
+The American College of Emergency Physicians, which represents 38,000 members, wrote a letter to Rockstar founder and president Sam Houser on December 15 to object to the game's depiction of violence against staff and patients in an emergency department.
+In the letter, ACEP President Dr. Ryan A. Stanton made the group's position plain: "Hospitals should be places of healing, not targets of violence."
+The organization is asking Rockstar to remove missions and scenarios that encourage violence in hospitals or against health care workers, to make hospitals protected areas where players can't engage in violence, and to publicly acknowledge and support efforts to keep medical staff safe.
+Stanton argued that the issue is personal for emergency teams. He cited a 2024 ACEP poll in which 91% of emergency physicians said they or a colleague had been threatened or attacked in the previous year, and 71% said violence was increasing.
+The group stressed that it isn't trying to reopen the wider debate over video game violence. Instead, it frames the matter as one of corporate responsibility, and has offered to meet with Rockstar to discuss how the company could use its reach to help.
+The letter does not name a specific mission, though "Discharge Time" is an obvious candidate. Rockstar had not publicly responded as of December 26.
+
+### polygon.com (2026-12-28), selo sugerido relato
+Manchete: One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL
+Link: https://www.polygon.com/gta-6-hospital-violence-acep-letter/
+
+Real attacks on emergency staff are at the heart of the group’s complaint about the blockbuster game
+One of GTA 6's best missions is getting backlash from doctors IRL
+Chapter 1 of Grand Theft Auto 6 closes with a visit to the hospital that goes very wrong. In "Discharge Time," Lucia arrives at Vice City Hospital to collect a badly wounded Jason, only for corrupt cops and masked men to come after them. With Jason unable to walk, Lucia puts him in a wheelchair and hands him a gun, and players fight through the corridors and emergency room, switching between the two.
+The chaos peaks at the ambulance bay, where an enemy blows up gas canisters and sends Jason to the ground. Lucia then roars back in an ambulance and runs over his attacker before speeding away with Jason firing at pursuing police from the back.
+It's a blockbuster finish to the game's opening act, but not everyone in medicine was cheering.
+The American College of Emergency Physicians, which represents 38,000 members, wrote a letter to Rockstar founder and president Sam Houser on December 15 to object to the game's depiction of violence against staff and patients in an emergency department.
+In the letter, ACEP President Dr. Ryan A. Stanton made the group's position plain: "Hospitals should be places of healing, not targets of violence."
+The organization is asking Rockstar to remove missions and scenarios that encourage violence in hospitals or against health care workers, to make hospitals protected areas where players can't engage in violence, and to publicly acknowledge and support efforts to keep medical staff safe.
+Stanton argued that the issue is personal for emergency teams. He cited a 2024 ACEP poll in which 91% of emergency physicians said they or a colleague had been threatened or attacked in the previous year, and 71% said violence was increasing.
+The group stressed that it isn't trying to reopen the wider debate over video game violence. Instead, it frames the matter as one of corporate responsibility, and has offered to meet with Rockstar to discuss how the company could use its reach to help.
+The letter does not name a specific mission, though "Discharge Time" is an obvious candidate. Rockstar had not publicly responded as of December 26.
+
+Outras manchetes: One of GTA 6's best missions is getting backlash from doctors IRL - Polygon.com
 
 
-## Assunto 9
+## Assunto 7
 
 ### canaltech.com.br (2026-12-28), selo sugerido relato
 Manchete: Novo rumor aponta data de lançamento do iPhone 18; veja
@@ -119,16 +121,22 @@ Mas vale lembrar que nos últimos anos, a Apple anunciou os iPhones 16e e 17e po
 Por enquanto, a data de 10 de março continua sendo apenas um rumor. Resta esperar por novas informações. O iPhone 18 sofre novo atraso na produção e pode chegar com estoque limitado.
 
 
-## Assunto 10
+## Assunto 8
 
 ### IGN (2026-12-28), selo sugerido relato
-Manchete: GTA 6: VCIA Takedown | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5ab2NvM0tOamxQRUdJaWx6RXNmMUQwTTVkT1ZHODBsLXRSTzlwVlBqX0xLblA1QVM0WHJJUko2WUlWT2NvalZvc1pFMm9QR1V1UktlN29OeFFlVlo4U0YxNWNCR0JJZEl4c3ZRYTV5TlNzalpSSWN3d3B3?oc=5
+Manchete: GTA 6: Starting From Zero | Gameplay Walkthrough (4K) - IGN
+Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWc5Njc0Z19BdlVqWVZTWk5FUkV4ckFEdTExcU1EVnR6LWNIenhEekZQYkI3WEJQREhOekRfaTRoOXFBMUJhRzNwNS1wZXJHSUUwYjJVSzVRQ2xsVzY2SC0tRTRiRnNOR0lyQ1NLenJhcFJjYjBDTFdCVjRrRzZzaw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### IGN (2026-12-28), selo sugerido relato
+Manchete: GTA 6: Sunset | Gameplay Walkthrough (4K) - IGN
+Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE9xS1hUQjRfTUdmNHI3V3FQS09ibktVQzA5UlRXNV91NURoWGV1SXY5RW1CeWFpLXZNZnA0dkRrbWt3NEFweFk2dl82WTQwRzdVRHU1ZVRFbzVXLVFBZ3ZiU2xsS0JKaTNJTmVKeUMzQ0M?oc=5
 
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 11
+## Assunto 9
 
 ### Polygon.com (2026-12-28), selo sugerido relato
 Manchete: The Legend of Zelda: Echoes of Hyrule officially out now - Polygon.com
@@ -137,10 +145,28 @@ Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBhQW11Ni1fdVFQazhITnptc
 (só a manchete: a matéria não abriu)
 
 
+## Assunto 10
+
+### IGN (2026-12-28), selo sugerido relato
+Manchete: GTA 6: Fresh Evidence | Gameplay Walkthrough (4K) - IGN
+Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE81RzFTMFpYYkRubkpWbGdzZmhPRnQyc3BnclZvemZoc3A3T1lJdEh3UHVpam1LUmxkMVhiQnhFQ1lCbERqMWNBNDVZVDZRblBQbDZpeUlPWWFBSktWVUhzbnBFNXRYVnlTQ043djV5M1lvb2hHMEVxUFZpTQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 11
+
+### Polygon.com (2026-12-27), selo sugerido relato
+Manchete: Steam Officially Drops Classic 3D Platformer Trilogy to Its Lowest Price Ever - Polygon.com
+Link: https://news.google.com/rss/articles/CBMidEFVX3lxTFBKYWhXUG1KNU4tLVJMZGZnMmRnMTc2MENmUlNDSUhNbXR4ZGdoR1B3Rk43WXZNQ0VYN2ZrSEV6Q2RHNTJhNVJlc0pXbjh0SjVscmtHS1lDaHFBUDVrZTNOeTJjNUp6aVhTMWJQdHNrcU5IaF9a?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
 ## Assunto 12
 
 ### IGN (2026-12-28), selo sugerido relato
-Manchete: GTA 6: Team Building | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE1mSEtmV0VYUm1mbGRXQm9taVhOcGVQWUtyOGt1Z3BIZjBCdXE2TkI2YjJnSjlTZ3dNcV9vRGNJUHhkN0VkNzNSOEFRWEZaeE15ZThwdFRmeHNvUEtxTGRYRWRIYTBGRmJ6LWJpN3BycWZVdkl1aHVPVVZ3?oc=5
+Manchete: GTA 6: Too Much Baggage | Gameplay Walkthrough (4K) - IGN
+Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFBTV0ZkRmlPc3lQNEZnQ3oyMFdwMjFoaHY4LXA4MmpaQy1hZEcxaDc1RUY3bUp3YUFRa19XbjF1UDFRaVVybDBZaDBhZHhkQU1MMXpRLWtRZEl6Mnd2Tms1bVBVY0JDakx5MGw1cldGekhDa09LejIxVDJxLVNkUQ?oc=5
 
 (só a manchete: a matéria não abriu)

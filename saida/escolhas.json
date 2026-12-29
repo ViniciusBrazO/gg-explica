@@ -4554,5 +4554,37 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-28T17:13"
+  },
+  "2026-12-29|radar_2026-12-29_medicos_gta6_reel": {
+    "data": "2026-12-29",
+    "horario": "11:30",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@6.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1496.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@478.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@815.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@353.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@735.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1416.8",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_Beach_phone.jpg",
+      "clipes/oficial/artes_e_wallpapers/Jason_and_Lucia_Beach_square.jpg"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-29T07:12"
+  },
+  "2026-12-29|radar_2026-12-29_re4_promocao_reel": {
+    "data": "2026-12-29",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/69072128b9311b7d.jpg",
+      "saida/cache/jogos/img/cb29a349ca4ed122.jpg",
+      "saida/cache/jogos/img/fa5dad2a0afa5b0a.jpg",
+      "saida/cache/jogos/img/7a434b5df92f996c.jpg",
+      "saida/cache/jogos/img/7eb6a13b5e090bf9.jpg",
+      "saida/cache/jogos/img/eab9f7d95caac74a.jpg",
+      "saida/cache/jogos/img/3044991af19dff60.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-29T07:14"
   }
 }
