@@ -1,4 +1,4 @@
-# Dossiê do radar (29/12/2026)
+# Dossiê do radar (30/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
@@ -20,11 +20,19 @@ Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2Qxb29FOVl6WFprckhmZ
 
 ## Assunto 2
 
-### Rockstar Games (2026-12-28), selo sugerido confirmado
-Manchete: Video - Rockstar Games
-Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTTdoN0tzbXM1aG1zWHpNWjVfYWxjTzBIVXBUWHhPLVFjQUJLMDU0bkNkc3owMW5vU2w4RXpJUW9iTzNlb2lrTDlxMnZFbkNQdGxtWldJUVJNb0I2SV92WGpLVWhnUWN2Z0JoTkdIek02bFVKenlyZmQ0Y3hZN0JOZmVPQmltZUZRd1FWeHlteWlkbGI5ZjZHT0g2UXROaEdrWE9nZE1ucG8xWXFEZXJBdFhSb2VjdUJpcTZwVmJTQVo1TjdOcndnNjRIenhCMFRySkxnY2RZWGM?oc=5
+### EvilHazard (2026-12-30), selo sugerido rumor
+Manchete: GTA 6 | Ator diz que videogames são perda de tempo e que não pretende jogar o novo título da Rockstar - EvilHazard
+Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQQU9OM09Kci1vVVVLYmtDZ0YtbVBKY0tZeDJzZlpsWUdIMlA4cTBOQzJ6NjFpbXFrQnRWc2tFM1c5bU0zZmVzd0h5eEJvSUd4Z0xUdk82dXVMWG11SEFPYm1IVV9ac1RNcUE0OGdIdEVHc2VvV1FNR0RYeU90NFM0TnJuSUdERTVjMTB1RXRhN2xGTHVRbEs0RXFxOE1mTUdkOVMxWDJlMEZHYjlnQi0tZDVyak5BSndhSkRXWmQ3bnZjYlBQ?oc=5
 
 (só a manchete: a matéria não abriu)
+
+### Diário do Centro do Mundo (2026-12-29), selo sugerido rumor
+Manchete: “Perda de tempo”: Astro de GTA 6 revela que não pretende jogar o game - Diário do Centro do Mundo
+Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOREo1RmE5SHBFdUVYTl9lY1J2WmZJMW1La2VZSTJLd3NTLWJRZWZCMnBSUDNCWDdVcFlqZGpoeGhxX09vQ0JqcXNrYk1OWTNQbkNpdXJ2bXZleUJKaTBFSXdoeWpLYXZyZ01EZE8wQndfUWRma2cyRFBqRUhna2sta0lIWTRFRk9TbWc3NDFVS0hYQVlG?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Ator de GTA 6 considera videogames “perda de tempo” e não tem planos de jogar o mais recente título da Rockstar - IGN Brasil | Ator de GTA 6 afirma que jogar videogame é perda de tempo - Metrópoles | Ator de GTA 6 diz que videogames são "perda de tempo" e revela que nunca jogou o game - Cinesia Geek
 
 
 ## Assunto 3
@@ -38,19 +46,11 @@ Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE1tLTFocDhaZGV6ZF9wWVI2N
 
 ## Assunto 4
 
-### Shacknews (2026-12-29), selo sugerido rumor
-Manchete: Shacknews Best PS5 Game of 2026 - Grand Theft Auto 6 - Shacknews
-Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUZHbnotdDlQdzVpUF9EZkJVTE05NTZrcUtZSjl5NUh1Ym53OXVKY3o1U3NkNU0tQ3RGNUJPazUyNlM2NmZTd1lNSFp0b3EyMXdpLWdVaDMwNlM2b2o2b2pPalA4YnZhTXdQQVRpekQ1TTZqWjE4bjYtOXVia1h6WnFaZng?oc=5
+### IGN India (2026-12-29), selo sugerido relato
+Manchete: 'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game - IGN India
+Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR2NabE1zZTBXQUVCRVlZMGtHQUVuTkZMZTV4cEd1QWl0ZkhPTTk5VVNvSVVnTWMxX0ZkckxNTEZpM25iREVXcnVuQUVjYTNNelJFeEZyUlItRXNwU3JTdHdVMVpiN0hPU3dXUmRReEphdkM0SHdvajEza1psUm5td2VFRF9QdDBsYUduSVhyb1k1MWM2OE81cUFJWHFJU3RHNGh6T1Zib0xvZEk2djM2cVhucDlRWGZzZGdIT18xLV9MOUdPd0p1VnAwWFNkVFAtMU1TQTFTbC1ZR3BpWi1v?oc=5
 
 (só a manchete: a matéria não abriu)
-
-### Sportskeeda (2026-12-29), selo sugerido rumor
-Manchete: 7 best story-driven games of 2026 - Sportskeeda
-Link: https://news.google.com/rss/articles/CBMickFVX3lxTFBEUzlVbUg1YkdDOU93VkIyX0RlaXd3ZzI2NU9SMUh3Qmtja2lCTm84ZW1xVVRYRk1oOFFSaDJJdEItUWhOeFAxd2x3aTZLVVJfRTJVeDAybTZUQk5yemVhc0cxeTROQXdscjlkUVo4VEdGdw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Shacknews Best PC Game of 2026 - 007 First Light - Shacknews | Shacknews Best Xbox Game of 2026 - Grand Theft Auto 6 - Shacknews | Shacknews Best Fighting Game of 2026: Avatar Legends: The Fighting Game - Shacknews
 
 
 ## Assunto 5
@@ -73,39 +73,11 @@ E não pense que esta questão é nova: confira nossa matéria que explicou por 
 
 ## Assunto 6
 
-### polygon.com (2026-12-28), selo sugerido relato
-Manchete: One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL
-Link: https://www.polygon.com/gta-6-hospital-violence-acep-letter/
+### IGN Portugal (2026-12-29), selo sugerido relato
+Manchete: Atriz de GTA 6 revela os extremos do secretismo da Rockstar - IGN Portugal
+Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDYyV05tTDRsUjBvd0dRSS1XTkFfdTRZakwwU1NqNkhvVGdBQXBEWmJCdmxPbi1OWkk5aVJBRS1aaUdaQXhnZHcwRml4bHBUMm5aQnhhVUlua01lN19IUU83REd3U0NNOFJWN3RoY2RCZlQ0cTNaV25kdVlBUVNiWjBCNFRsWWR5RnpvMXZkZld3QVRxREdnLUJoeTlGSjZmbUpCdzZVYkg?oc=5
 
-Real attacks on emergency staff are at the heart of the group’s complaint about the blockbuster game
-One of GTA 6's best missions is getting backlash from doctors IRL
-Chapter 1 of Grand Theft Auto 6 closes with a visit to the hospital that goes very wrong. In "Discharge Time," Lucia arrives at Vice City Hospital to collect a badly wounded Jason, only for corrupt cops and masked men to come after them. With Jason unable to walk, Lucia puts him in a wheelchair and hands him a gun, and players fight through the corridors and emergency room, switching between the two.
-The chaos peaks at the ambulance bay, where an enemy blows up gas canisters and sends Jason to the ground. Lucia then roars back in an ambulance and runs over his attacker before speeding away with Jason firing at pursuing police from the back.
-It's a blockbuster finish to the game's opening act, but not everyone in medicine was cheering.
-The American College of Emergency Physicians, which represents 38,000 members, wrote a letter to Rockstar founder and president Sam Houser on December 15 to object to the game's depiction of violence against staff and patients in an emergency department.
-In the letter, ACEP President Dr. Ryan A. Stanton made the group's position plain: "Hospitals should be places of healing, not targets of violence."
-The organization is asking Rockstar to remove missions and scenarios that encourage violence in hospitals or against health care workers, to make hospitals protected areas where players can't engage in violence, and to publicly acknowledge and support efforts to keep medical staff safe.
-Stanton argued that the issue is personal for emergency teams. He cited a 2024 ACEP poll in which 91% of emergency physicians said they or a colleague had been threatened or attacked in the previous year, and 71% said violence was increasing.
-The group stressed that it isn't trying to reopen the wider debate over video game violence. Instead, it frames the matter as one of corporate responsibility, and has offered to meet with Rockstar to discuss how the company could use its reach to help.
-The letter does not name a specific mission, though "Discharge Time" is an obvious candidate. Rockstar had not publicly responded as of December 26.
-
-### polygon.com (2026-12-28), selo sugerido relato
-Manchete: One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL
-Link: https://www.polygon.com/gta-6-hospital-violence-acep-letter/
-
-Real attacks on emergency staff are at the heart of the group’s complaint about the blockbuster game
-One of GTA 6's best missions is getting backlash from doctors IRL
-Chapter 1 of Grand Theft Auto 6 closes with a visit to the hospital that goes very wrong. In "Discharge Time," Lucia arrives at Vice City Hospital to collect a badly wounded Jason, only for corrupt cops and masked men to come after them. With Jason unable to walk, Lucia puts him in a wheelchair and hands him a gun, and players fight through the corridors and emergency room, switching between the two.
-The chaos peaks at the ambulance bay, where an enemy blows up gas canisters and sends Jason to the ground. Lucia then roars back in an ambulance and runs over his attacker before speeding away with Jason firing at pursuing police from the back.
-It's a blockbuster finish to the game's opening act, but not everyone in medicine was cheering.
-The American College of Emergency Physicians, which represents 38,000 members, wrote a letter to Rockstar founder and president Sam Houser on December 15 to object to the game's depiction of violence against staff and patients in an emergency department.
-In the letter, ACEP President Dr. Ryan A. Stanton made the group's position plain: "Hospitals should be places of healing, not targets of violence."
-The organization is asking Rockstar to remove missions and scenarios that encourage violence in hospitals or against health care workers, to make hospitals protected areas where players can't engage in violence, and to publicly acknowledge and support efforts to keep medical staff safe.
-Stanton argued that the issue is personal for emergency teams. He cited a 2024 ACEP poll in which 91% of emergency physicians said they or a colleague had been threatened or attacked in the previous year, and 71% said violence was increasing.
-The group stressed that it isn't trying to reopen the wider debate over video game violence. Instead, it frames the matter as one of corporate responsibility, and has offered to meet with Rockstar to discuss how the company could use its reach to help.
-The letter does not name a specific mission, though "Discharge Time" is an obvious candidate. Rockstar had not publicly responded as of December 26.
-
-Outras manchetes: One of GTA 6's best missions is getting backlash from doctors IRL - Polygon.com
+(só a manchete: a matéria não abriu)
 
 
 ## Assunto 7
@@ -119,64 +91,76 @@ Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0gxWGFnT2o4aFR0QzhQd
 
 ## Assunto 8
 
-### Cinesia Geek (2026-12-29), selo sugerido rumor
-Manchete: Ator de GTA 6 diz que videogames são "perda de tempo" e revela que nunca jogou o game - Cinesia Geek
-Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGhRYURJMWVnZmh6YWNGVjNMTTRUaHB4US10OWtxeU9pN2poMXcwVUJWRzJxcHc1OEFkRWtUWktSWWg5OG5VTVN2UkZYN1hDcjlxeFpYTmY1Q3JHaGRDR3hWZGxWTjBZcm9oUVdiVDI0aExaeV9HdGRGNEFvTjZyUDNWeDNjSW1RQlM1V1AxMU54al9zdll0b2pYT296bWREYW9vUFdLQ0ttX2xVMXdfQg?oc=5
+### Windows Forum (2026-12-30), selo sugerido rumor
+Manchete: GTA VI Estimated at 22.8 Million Daily Console Players Over Christmas; PC Release Unannounced - Windows Forum
+Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFZ3a0k4dWpYR0pKTDRTTEtvd0RYcWdmR3QxY0FiNFRJMjZwSDUybk5mbUcxdk51ejQydDQyYmJaaktwTlhkOGlMZUFpcEgycS1VVmFLdVBTOWdia3dGRXg1LVd3Q3BYbWZFN2VMQkRYRDhielJUUFVHRHF2Z1VaTmYwWHVaVjJvZGlyOFhfRGNFYklHMUppWmIybV85OXR1MU4wSzdnUHRma0t1WUNhVjZPSlJEYUtDQmVTWjNxV1RWcE1TOTR0UlB3?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Omelete (2026-12-28), selo sugerido relato
-Manchete: GTA 6 | Ator que trabalhou no jogo diz que videogames “são perda de tempo” - Omelete
-Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXF0ay0tQmM2YXRfZHhnejIyVVE3d3RXTFJMN2lPeUJDYTVhSU0tZnpQSlRsejUwS3JhenFBQUR2bEg2VkF6TThlNnJkYzlESzJhLWk4ZC1aWVlRX2RXNlNEdVNTc0I5M3JxUW1hUTdEYzJGNTZEVkttSU95YTI3YnQ2Z3JHaU9EZ1FUaWloX1kwSDBWakE?oc=5
+### Inven Global (2026-12-29), selo sugerido rumor
+Manchete: Over 22 million a day: GTA 6 dominates Christmas week on PlayStation and Xbox, Alinea estimates - Inven Global
+Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQekNMZVEtandjcTN1SFRsdDNaeFl0d3N5UGtkWW9FZVluTDI1akpBNVZSeGVYekZZZ0tEcXF2LV9VUFZpOFRiQmVEOVVoTjVldGtXdmpnR2JaNnVlbmlHUXRFc1dwVElQbEEtcUJoaEExRDZDcGdoS2RISGVSakd0NnU3dmNVY0ZiYXpqRmZoRTFybmJkZ3l4UFlkb0FaTTc3ZXZEQ21QTFJ2by1HYTRDaHRHZ0U0TTBOT1dDaFVLUENCeHRWZ2RlYmR1Y2pzNHdXZ0E?oc=5
 
 (só a manchete: a matéria não abriu)
 
 
 ## Assunto 9
 
-### canaltech.com.br (2026-12-28), selo sugerido relato
-Manchete: Nintendo Switch 2 desbloqueado ganha cliente Steam e roda jogos de PC a 30 FPS
-Link: https://canaltech.com.br/games/nintendo-switch-2-desbloqueado-ganha-cliente-steam-e-roda-jogos-de-pc-a-30-fps/
+### TwistedVoxel (2026-12-30), selo sugerido rumor
+Manchete: Epic Games Store December 30 Mystery Game Reportedly Leaked - TwistedVoxel
+Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBBMlNvQl9OaEFQN01mYS1WT0lIaWFBNWs1RUpKaHdBMXFlOFlYNnJQTnRBanExSWlzS1QwWmFmcXJtZHFJZ2prY19CWk1CNTd4Q3NKbGY4b3R1aGs4YjdzM1hocnhFTWlTQlVtUW0weEFub3I2ckd4WmNGLXI?oc=5
 
-Nintendo Switch 2 desbloqueado ganha cliente Steam e roda jogos de PC a 30 FPS
-Por Raphael Giannotti | 28/12/2026 às 14:07
-Consoles desbloqueados estão rodando muito mais do que cópias pirateadas da própria plataforma. Já vimos o PS5 rodando jogos de PC, e agora é a vez do Nintendo Switch 2 rodar o Steam e seus jogos. Isso acontece com uma criação do modder Marcus André (conhecido no GitHub como marcussacana), disponível para qualquer dono de um Switch 2 desbloqueado.
-Batizada de Steamgrator e liberada em 26 de dezembro de 2026, a ferramenta permite login via código QR, acesso à biblioteca, download de jogos e sincronização de conquistas e saves na nuvem. Diferente de soluções baseadas em streaming, o projeto roda os títulos de PC localmente no hardware do console.
-Para funcionar, o aplicativo principal atua em conjunto com uma versão modificada do Wine da Valve portada para o Switch 2. Sem o módulo do Wine no cartão SD, o app apenas acessa a conta e baixa os arquivos, sem iniciar executáveis de Windows.
-O pacote inclui o Steamgrator Proxy, um utilitário opcional para Windows que conecta o Switch 2 à internet via PC e oferece dois recursos na rede local: o Copy from PC, para transferir jogos já instalados no computador direto para o cartão SD sem novo download, e o Play from PC, que roda o jogo no Switch 2 lendo os arquivos direto do HD do PC (gravando apenas os saves localmente). Por não exigir senha, o desenvolvedor alerta para não usar o proxy em redes públicas.
-Como se trata de um homebrew em fase inicial, o criador recomenda que usuários menos experientes aguardem tutoriais de configuração. Uma instalação incorreta pode marcar o console nos servidores da Nintendo, o que pode gerar riscos de perda de garantia e banimento online.
-No X, o criador do projeto relatou ter rodado Dark Souls 3 a 30 FPS no console, mas ressaltou que jogos mais exigentes de CPU devem enfrentar problemas de desempenho por conta da limitação do hardware do console da Nintendo. Há ainda um bug inicial que exige novo login a cada reinicialização, algo que será corrigido no futuro.
-E falando em desempenho, alguns jogos de Switch 2 apontam para um nível de qualidade similar ao que vemos no PlayStation 5 e Xbox Series X. Confira a nossa lista.
+(só a manchete: a matéria não abriu)
+
+### Happy Gamer (2026-12-29), selo sugerido rumor
+Manchete: The Survivalists Is Free on Epic Games Store Until December 30 - Happy Gamer
+Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHItRFBBX3U1MkJoTDk1enAybEhPOTFaU2JlbC1ON2hDRkg2WDA2MFNSalB6R0ticFkxbVZIaktfVDMtRnFCWXVDRERRVC1GWUkzWlp5ZDdWZUNYOGZTMzktWmZHdlF0bEdOVkNRNmpwNlNLLWxTYTBEbW91dkdGTA?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: Another Crab's Treasure leaks as Epic Games Store's December 30 free game - news.lavx.hu | The Survivalists Is Free on the Epic Games Store Until December 30 at 11 AM ET - stupidDOPE | 15th Epic Games Store mystery free game for December 30 leaks as top-rated soulslike title - Notebookcheck
 
 
 ## Assunto 10
 
-### IGN (2026-12-28), selo sugerido relato
-Manchete: GTA 6: Starting From Zero | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWc5Njc0Z19BdlVqWVZTWk5FUkV4ckFEdTExcU1EVnR6LWNIenhEekZQYkI3WEJQREhOekRfaTRoOXFBMUJhRzNwNS1wZXJHSUUwYjJVSzVRQ2xsVzY2SC0tRTRiRnNOR0lyQ1NLenJhcFJjYjBDTFdCVjRrRzZzaw?oc=5
+### Critical Hits (2026-12-30), selo sugerido rumor
+Manchete: GTA 6 – Como encontrar 8 segredos escondidos - Critical Hits
+Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxQQkM4RE1YVFZqSFN5RGNadFNEclJzYUg4TWFkdkJHQmVrT01XMmxmN05mcDRQMXBYeWotMTdJU3dCWlhqSHg0RDJQV2RyS2JwdmZ6UFRaZVBjZHpUX182QXBJY0xrR0V3QjVRaEl2WHZpZ05CczQ3V2RQTGtoNHZSRXBfRQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### IGN (2026-12-28), selo sugerido relato
-Manchete: GTA 6: Sunset | Gameplay Walkthrough (4K) - IGN
-Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE9xS1hUQjRfTUdmNHI3V3FQS09ibktVQzA5UlRXNV91NURoWGV1SXY5RW1CeWFpLXZNZnA0dkRrbWt3NEFweFk2dl82WTQwRzdVRHU1ZVRFbzVXLVFBZ3ZiU2xsS0JKaTNJTmVKeUMzQ0M?oc=5
+### pclabs.com.br (2026-12-29), selo sugerido rumor
+Manchete: GTA 6: seis segredos de Natal escondidos pelo mapa e onde encontrá-los - pclabs.com.br
+Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFBwSFRWeG11SlhBQjBXYlpjQUJLbThkZWFVTkFnMVNKMkVsUWhuSXY2UjJ6cHBfbWhjdHBkR0dTNXh6UEg1dlJSRExja1hTcU5kb3dlZTUzNEFYTHVsNFhKMC03aWM1b1M2SkpnRXBOcDlyWkZFcTZJ?oc=5
 
 (só a manchete: a matéria não abriu)
 
 
 ## Assunto 11
 
-### Polygon.com (2026-12-28), selo sugerido relato
-Manchete: Cult of the Lamb Publisher Reveals Why It’s Taking Back Control of Its Future - Polygon.com
-Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE9aVk5nYUJ2S1ZCUnhVWkttd0cyaVVrYXJPMld4WkFuRzUyeThkM0tmVmZPOXd2X3VHNTVpem5CQzg0VTU4NDQyT3ZjaWpMWXdqRTVtUllVaE9DVXRYZy00MXpOM2hwRFNwbzdQOHVR?oc=5
+### Notebookcheck.info (2026-12-30), selo sugerido rumor
+Manchete: Disco de Stranger Than Heaven para PS5 chega às lojas 2+ semanas antes do lançamento, com possibilidade de vazamentos - Notebookcheck.info
+Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVi13ODFFbVNqcW1YeEZpV0lRMzI0X2xNamhScVpvNWh0LXpGUjVITlEyTVduMTNFVmJBYTBkc0VhQ2trTXI3aVFTZ0kxMGZRR3FpWkZtNy1pTHBSVVBxVlFxT3U4VW1CamlyM05ZcXJkZWthMDBCRDV4UDlXMVNfOHB2MmxHeGp2aEpuVjljU0lSZGFCWDNOYkFTYkUza3FEVzZueWwyT3RCak9Hd2poYlBfaktRNHBtTE9abzlGdVQ2aXlyWnlCNndMWm1zSlNvRlBfYnM0ZUxZQVlRSTFSYnoxMWVVcTh2cy0wYmpvWUI4ZHM?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### The Game Times (2026-12-29), selo sugerido rumor
+Manchete: Stranger Than Heaven já aparece em loja na Alemanha 17 dias antes do lançamento - The Game Times
+Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxNeWVhNVFhYzl0cWJTSVJoa3ctUi1MWFJYbGc1Qi1DdWJ2VzhCU1c2V3h1TF9rRnJMZlpDNllFeDlxb0JmTkNHdFk0SFpUWWNwMVcxRk42QXRxeFo1dDNZM2NLa2o4QU5BeEpXVndCWmN0bGFpWk02am91bVc0V1pXV2hVdFhiQQ?oc=5
 
 (só a manchete: a matéria não abriu)
 
 
 ## Assunto 12
 
-### IGN India (2026-12-29), selo sugerido relato
-Manchete: 'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game - IGN India
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR2NabE1zZTBXQUVCRVlZMGtHQUVuTkZMZTV4cEd1QWl0ZkhPTTk5VVNvSVVnTWMxX0ZkckxNTEZpM25iREVXcnVuQUVjYTNNelJFeEZyUlItRXNwU3JTdHdVMVpiN0hPU3dXUmRReEphdkM0SHdvajEza1psUm5td2VFRF9QdDBsYUduSVhyb1k1MWM2OE81cUFJWHFJU3RHNGh6T1Zib0xvZEk2djM2cVhucDlRWGZzZGdIT18xLV9MOUdPd0p1VnAwWFNkVFAtMU1TQTFTbC1ZR3BpWi1v?oc=5
+### The Independent (2026-12-29), selo sugerido rumor
+Manchete: GTA 6 update leak reveals two new features players have been waiting for - The Independent
+Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDl1UTZNRURvVkIzSVZJdjlWUGhhYy1aOXVSQlNfTGFhZVRMbWdnOUI0TEFueTQ0WUsxZGYzY3lGTkIyOURYYjRnXzhEMW1wTi1DNGFFd1BzQ0x6UDl0ZnJnSzVFWkZabVBmcjh4TWZzVmtldWFMRjdZQWhEVDZJcWhYVGZrbW1RRGJaNw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### VICE (2026-12-29), selo sugerido rumor
+Manchete: GTA 6 Update Leak Reveals Two New Graphics Settings and Features - VICE
+Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE9oMDRQcDVGcHU2ejNPVlZURVZkR0NlaVpMdE5LYjJ3Vmw3emxEYzRRV2NNVHJfSE9FcTAyRWFZZmpmZ0lPeDgybUdkY0VHMERrR3lGeDBEZXBQaWhwUmJJQlRab0F4RzcwVVdaMENYZUI1WG44Wlc4OVNhaWU?oc=5
 
 (só a manchete: a matéria não abriu)

@@ -4622,5 +4622,37 @@
     ],
     "estilo_capa": "faixa",
     "registrado": "2026-12-29T17:13"
+  },
+  "2026-12-30|radar_2026-12-30_gta_roupa_ano_novo_reel": {
+    "data": "2026-12-30",
+    "horario": "11:30",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1226.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1260.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1232.3",
+      "clipes/oficial/vintage_vice_city_pack/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_01.jpg",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1051.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1056.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1433.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1383.1"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-30T07:12"
+  },
+  "2026-12-30|radar_2026-12-30_left4dead2_promocao_reel": {
+    "data": "2026-12-30",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/1d5241db8e2bde31.jpg",
+      "saida/cache/jogos/img/b7765d2ab155af69.jpg",
+      "saida/cache/jogos/img/d05477d46309457b.jpg",
+      "saida/cache/jogos/img/ef8c9359f0723e30.jpg",
+      "saida/cache/jogos/img/e97973156f32071e.jpg",
+      "saida/cache/jogos/img/faf58762f37ed147.jpg",
+      "saida/cache/jogos/img/4b38938eb3af64de.jpg",
+      "saida/cache/jogos/img/94978381a882df41.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2026-12-30T07:15"
   }
 }

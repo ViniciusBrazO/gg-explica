@@ -1730,5 +1730,21 @@
     "situacao": "agendado",
     "message_id": 1539,
     "enviado": "2026-12-29T17:13:35.372268"
+  },
+  "34e37c7557": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-30_gg_explica.json",
+    "video": "radar_2026-12-30_gta_roupa_ano_novo_reel",
+    "impressao": "386c92a4abb2",
+    "situacao": "agendado",
+    "message_id": 1543,
+    "enviado": "2026-12-30T07:13:09.435526"
+  },
+  "2992f2adb1": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2026-12-30_gg_explica.json",
+    "video": "radar_2026-12-30_left4dead2_promocao_reel",
+    "impressao": "81cc6f183175",
+    "situacao": "agendado",
+    "message_id": 1544,
+    "enviado": "2026-12-30T07:15:11.574084"
   }
 }
