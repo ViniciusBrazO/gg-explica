@@ -4673,5 +4673,20 @@
     ],
     "estilo_capa": "base",
     "registrado": "2026-12-30T13:17"
+  },
+  "2026-12-31|radar_2026-12-31_ps_plus_janeiro_reel": {
+    "data": "2026-12-31",
+    "horario": "09:00",
+    "imagens": [
+      "saida/cache/jogos/img/abeb54fced9eefd8.jpg",
+      "saida/cache/jogos/img/b9cb869ba6ef7899.jpg",
+      "saida/cache/jogos/img/c5e5f6216555d9fe.jpg",
+      "saida/cache/jogos/img/a6182aebdee1e28d.jpg",
+      "saida/cache/jogos/img/e6e9bd4fe35b940c.jpg",
+      "saida/cache/jogos/img/f75b82bfa3c93b9f.jpg",
+      "saida/cache/jogos/img/94abebb81803f155.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2026-12-30T17:12"
   }
 }
