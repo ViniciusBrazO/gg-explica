@@ -1,4 +1,4 @@
-# Dossiê do radar (30/12/2026)
+# Dossiê do radar (31/12/2026)
 
 Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Matéria marcada "só a manchete" não abriu: procure outra fonte com WebSearch/WebFetch antes de escrever.
 
@@ -27,41 +27,61 @@ Link: https://www.gamespot.com/articles/playstation-plus-essential-free-games-fo
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Sony revela 6 jogos que sairão do PlayStation Plus em janeiro de 2027 - Notebookcheck.info
-
 
 ## Assunto 2
 
-### EvilHazard (2026-12-30), selo sugerido rumor
-Manchete: GTA 6 | Ator diz que videogames são perda de tempo e que não pretende jogar o novo título da Rockstar - EvilHazard
-Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQQU9OM09Kci1vVVVLYmtDZ0YtbVBKY0tZeDJzZlpsWUdIMlA4cTBOQzJ6NjFpbXFrQnRWc2tFM1c5bU0zZmVzd0h5eEJvSUd4Z0xUdk82dXVMWG11SEFPYm1IVV9ac1RNcUE0OGdIdEVHc2VvV1FNR0RYeU90NFM0TnJuSUdERTVjMTB1RXRhN2xGTHVRbEs0RXFxOE1mTUdkOVMxWDJlMEZHYjlnQi0tZDVyak5BSndhSkRXWmQ3bnZjYlBQ?oc=5
+### IGN Nordic (2026-12-30), selo sugerido relato
+Manchete: YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations - IGN Nordic
+Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXdLOGdRN0c5bXVRSERaLUg0VW1Qb3ZNMmNYZldLZHVETWxUZkZRRUxpdTBEb0RmVURHc3RwUXcxWl8yWGVPREZhWmY4NUVnclh3dDZYcVpmUUdhWDZSaVMtc21XU2lSNHZSLXJSeG5rSlJhWDFFMVVHQXVETEk0SDNEZmo5TWhyZEFsQ0JWQTRlZ2N3RGhhOW5Wek1rcVVINWpRMjZFS1pOZEd2RmozYnFLTUxBNUQ3bmo0YVEzTmpYakVkbDVld0ZqNi01OTQxU2c?oc=5
 
 (só a manchete: a matéria não abriu)
-
-### Diário do Centro do Mundo (2026-12-29), selo sugerido rumor
-Manchete: “Perda de tempo”: Astro de GTA 6 revela que não pretende jogar o game - Diário do Centro do Mundo
-Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOREo1RmE5SHBFdUVYTl9lY1J2WmZJMW1La2VZSTJLd3NTLWJRZWZCMnBSUDNCWDdVcFlqZGpoeGhxX09vQ0JqcXNrYk1OWTNQbkNpdXJ2bXZleUJKaTBFSXdoeWpLYXZyZ01EZE8wQndfUWRma2cyRFBqRUhna2sta0lIWTRFRk9TbWc3NDFVS0hYQVlG?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Ator de GTA 6 considera videogames “perda de tempo” e não tem planos de jogar o mais recente título da Rockstar - IGN Brasil | Ator de GTA 6 afirma que jogar videogame é perda de tempo - Metrópoles | Ator de GTA 6 diz que videogames são "perda de tempo" e revela que nunca jogou o game - Cinesia Geek
 
 
 ## Assunto 3
 
-### Mix Vale (2026-12-30), selo sugerido rumor
-Manchete: PS Plus de janeiro de 2027 terá Ghost of Yōtei Legends e mais três - Mix Vale
-Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHdvMVVPdDZLU0FvOXZVdTVBblFzanF2bTVuWDlna0lZWFIwRVRUZ1p5TDdDX2lRTHF6WVlxLXlJWE9RY1FvMGNENzBlaGVSc1pHQUxtbmVKM0ZvUlNwMXZiQ2FTSF85a21lUnFwMUZBUWZPUGFDQ3Y5YVdrYVRWazd0NjJkQjZUVXVoWEtQX0FNMTl6bXBMVk1lZ24xay1lYWw3aGgzcU4?oc=5
+### pushsquare.com (2026-12-31), selo sugerido rumor
+Manchete: Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus
+Link: https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus
+
+Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus
+As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential.
+There’s no word just yet whether you’ll be able to purchase this separately, but it’s safe to assume you will, as Ghost of Tsushima Legends was flogged for $19.99/£15.99 on its own, as alluded to above.
+You’ll need PS Plus Essential to play online anyway, so you may as well take advantage of this “free” version while it’s available, beginning from 5th January through 1st February.
+All of the features from the online Ghost of Yotei Legends mode will be included in this download, but just keep in mind you won’t get access to Atsu’s single player campaign or her DLC expansion.
+Nevertheless, this is a robust offering on its own, with multiple co-op story missions, a survival mode, and even a raid.
+In our hands-on upon its release, we praised the content for being included with the main game at no extra cost.
+“It's almost impossible to knock Ghost of Yotei's Legends update. It's free to everyone who owns the game, adding an entire online co-op mode, complete with a large number of missions, four playable classes, and loads of unlockable cosmetics.”
+This is all launching before 2028’s Ghost of Tsushima Legends anime by the way, which is sure to inject some enthusiasm as well.
+I know there’s been some disappointment Sucker Punch didn’t support Ghost of Yotei Legends for longer, but I’m of the opinion not everything needs to be a full-scale live service.
+I’m sure this PS Plus Essential edition will bring a lot of fresh eyes to the mode, which can only be good for its long-term health.
+[source News: PS Plus Essential Games for January 2027 Announced]
+As the Editor of Push Square, Sammy has over 15 years of experience analysing the world of PlayStation, from PS3 through PS5 and everything in between. He’s an expert on PS Studios and industry matters, as well as sports games and simulators. He also enjoys RPGs when he has the time to dedicate to them, and is a bit of a gacha whale.
+Easily the worst thing I played in the entirety of 2026.
+What haven for the people who own the complete version of the game but would like to install only the coop?
+@Balaam_ Basically it's because you had to play online to get your trophies 😂
+@Balaam_ Definitely couldn't be because of your little trophies lol
+@Balaam_ The worst thing I played was Secret Agent Clank.
+Which isn't really relevant to anything, I just have nowhere else to share how much I hate that game.
+Should have been the single player element that was made free, until that happens I'll steer clear of this.
+@Balaam_ Sure ya did lmao....I bet your one of those people who cried it was woke
+Finally discounted this game so I picked it up for Christmas! Super excited to play!
+One of the worst games of 2026 was definitely not this, but it was Attack on Titan 3👀
+Attack on Titan 3 is probably one of the worst anime games created.😑
+@Waa-Laa If it's selling well (because of the single player) why cut the legs off?
+Another fantastic start to the year for Sony. Way to get the fans on side. Bellends
+Hold on there, you need to login to post a comment...
+3 New PS Plus Extra Games Available Now in Final Update of 2026
+GTA 6: Key Lento Collectibles & Secrets Walkthrough
+GTA 6: All Bret's Hunting Target Deck Locations
+GTA 6: President Russo Conspiracy Walkthrough & How to Complete the Brainwashing Mission
+
+### culpadolag.com.br (2026-12-31), selo sugerido rumor
+Manchete: Ghost of Yotei Legends chega ao PS Plus Essential - culpadolag.com.br
+Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2ZxQXlkSWl0bVB6QVEyWklJSk56RkI1SXpRUDVTTmpiY2E0SDJROEpKaDdTc0FneEwtMFFzaE5DZ0lORElHYzVEWG9xanktN0JscG1yNUZHNzJoQkhYalpuZXh0V2lEbGdiOUtOdjFIM2FmdXZ6bVo5UUhqWUZSSA?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Omelete (2026-12-30), selo sugerido relato
-Manchete: PlayStation Plus revela jogos mensais de janeiro de 2027, com Ghost of Yōtei Legends e mais - Omelete
-Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxONjEyaFpQMy1uSWlZY29NQmZBMTVWbmNWVWxaa3RMcFBtYjhoRExKWlE5alFLV291TzZDRmRvdEE1cFR4S2U5YW0tZVJDV2VFZHNQZ3ZDLUNSRF9SaHJEcWZpU3QyZXBCTElka2xkdXB5VFJ4VHVxUnZIa01OT2pReTVPend4S3BTNlN5TVBJclM2M0NfTFNYRzBHRFNidjRTTno2M3hUdw?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: PlayStation Plus de janeiro recebe Ghost of Yotei: Legends e mais 3 jogos; veja lista - Adrenaline
+Outras manchetes: PS Plus de janeiro de 2027 terá Ghost of Yōtei Legends e mais três - Mix Vale | PS Plus de janeiro de 2027 traz Ghost of Yōtei: Legends e mais três jogos - GameHall | PlayStation Plus revela jogos mensais de janeiro de 2027, com Ghost of Yōtei Legends e mais - Omelete
 
 
 ## Assunto 4
@@ -72,14 +92,34 @@ Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQalpLZlc2d2RjS2d0c182M
 
 (só a manchete: a matéria não abriu)
 
-### O Vício (2026-12-29), selo sugerido rumor
-Manchete: Ator processa a Rockstar alegando uso indevido de imagem em GTA VI - O Vício
-Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE5RMThMQ2dCYWx0WVlUa3VuUkItZU5oYjctcjVBQkxHQWt5NVRTVDg0Njl6NV9Vd3lsNVVrS2RQTkF6MHV0Q0Y3NzNqRE9OMmtTLW9NVUlWck15QUdIYWFxU2lZSVZfQU1HbENZ0gFwQVVfeXFMTU4wbklRV3ZyMEJXblNTMURjRXFyMUZ5U28yNWdfZG1xR01fRkRFS0Jxa1UwREY2R21uTGZvSkNjRVlDbWRMampDeHhHTk5PMmRpWVJoZnVscXZ4SEpJd0V4ZTFkZmd2VUtjTFp4SUJ6Nw?oc=5
+
+## Assunto 5
+
+### eurogamer.net (2026-12-30), selo sugerido relato
+Manchete: Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish
+Link: https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027
 
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 5
+## Assunto 6
+
+### Game News Plus (2026-12-30), selo sugerido rumor
+Manchete: GTA 6 Jason and Lucia Relationship Reportedly Harder to Maintain - Game News Plus
+Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT2I4T0xieGVoZHJqXzF1bkk0TzZMQzZyVE9XcVFxZ3lSeHBhNk9UMktWWERQb0ZhOXhLQ1lLMVh3bU50WEhNS0h0XzVndHBVanZCOGd1dTJWSl80aURWUVYtWnliaFpDZjVQSUQ2QXBEVzN1akpwdXhnOHpSZjZoUzNsNUlQSEVHWjE1eExpUWE1eDVfbFpIaGU4VEJfTWdCaE8zNTRtQjB2WjB5SEVJTkkxLTZhbm84dmRPTzFWVUpndw?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### GTA BOOM (2026-12-30), selo sugerido rumor
+Manchete: Keeping Jason and Lucia Happy in GTA 6 Reportedly Just Got Harder - GTA BOOM
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUNoV21GWjJVU2JXa0ltcXYxb1EtLWxaWEU3emF5RlUzTHUxM1B0OHVIQ3lZQjRJbkNCOHRiRVpyQmFzSS1MUTA5cUt4X3RBT1ZycXl2eXNQTVQ1Z3RyS0dUNHBXREd4TmRqLUNUMUszN0JqdTItM1Q4azI4QTBhNXBKZGpZcjJoc3hHb3VqRzRvSVZsa2tFVGdB?oc=5
+
+(só a manchete: a matéria não abriu)
+
+Outras manchetes: GTA 6 Patch Makes Jason and Lucia’s Relationship Harder to Keep, Dataminer Says - Around Prague | Rockstar Secretly Makes Jason and Lucia's GTA 6 Relationship Harder to Maintain With Hidden Gameplay Changes - KarloBag.eu
+
+
+## Assunto 7
 
 ### Polygon.com (2026-12-30), selo sugerido relato
 Manchete: PC Gamers Have 24 Hours To Get A Peerless Soulslike For Free - Polygon.com
@@ -87,23 +127,47 @@ Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPa05PTWlObWREYmhPOEk3U
 
 (só a manchete: a matéria não abriu)
 
-### se7en.ws (2026-12-30), selo sugerido rumor
-Manchete: PC Gamers Have 24 Hours to Get a Soulslike Game for Free - se7en.ws
-Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUV4S3QyX05BSVpYVUN2QmZMTU1ORUs0NVpqbWJBRWlCcjNtcTVReWI0Z1lySmdJV01ybnR2ZkdNaEFKaWd4ZzZUS2pCQ3d4ZkpLRXFEY1g1VzRzNnhiSnNLbE8tT3RYS1ZLVDRjSXVuaHl0b2h4T3JiU3BiU1l6ZXl2RGtRZmRlSnc?oc=5
+
+## Assunto 8
+
+### TheGrio (2026-12-30), selo sugerido rumor
+Manchete: Michael Jai White believes ‘GTA VI’ gave him his biggest voiceover payday - TheGrio
+Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE5vUlRkNjFzamZ5VGpSaWVZMEx5N2FZQjdlS2RxQ2F4a2pvVjdXQ2lkdmd0RFJJUTItUVJUYXZGOTFiM3JXNWhkdXluSk56aGF0SEk2MkREaUg4NFp2VHhJdFhsZnNocF90aE1zdE05NUdxMXFDZVJQSXhsbHhwUQ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### NewsBreak: Local News & Alerts (2026-12-30), selo sugerido rumor
+Manchete: Michael Jai White Reveals ‘GTA VI' Was His Biggest Voiceover Payday - NewsBreak: Local News & Alerts
+Link: https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2ZEE5YVdnYzlYZW94MUtVNUd2bUlERENLSE9ULXNyejFuR0U0Y3JjNGNYendHdHptZjlBcGxZYTFDNnd6T3kwS3hPZ04?oc=5
 
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 6
+## Assunto 9
 
-### IGN Nordic (2026-12-30), selo sugerido relato
-Manchete: YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations - IGN Nordic
-Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXdLOGdRN0c5bXVRSERaLUg0VW1Qb3ZNMmNYZldLZHVETWxUZkZRRUxpdTBEb0RmVURHc3RwUXcxWl8yWGVPREZhWmY4NUVnclh3dDZYcVpmUUdhWDZSaVMtc21XU2lSNHZSLXJSeG5rSlJhWDFFMVVHQXVETEk0SDNEZmo5TWhyZEFsQ0JWQTRlZ2N3RGhhOW5Wek1rcVVINWpRMjZFS1pOZEd2RmozYnFLTUxBNUQ3bmo0YVEzTmpYakVkbDVld0ZqNi01OTQxU2c?oc=5
+### IGN India (2026-12-30), selo sugerido relato
+Manchete: Vindictus: Defying Fate - Official Noctia Character Story Trailer - IGN India
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQTWFIaXZiRU83X3czOWd6Y2tPcF83MDBwSWxwaUE1NUlVRGxGbFZ4RnQtdkNDNGZXdzREWmRNWk8xVE9ZSnM0SVRXR3A3Z2U5amVFOTRDMWxoV3FxYkhlbl9SRTh2dXFaVDUwVzlZZWpPV0JKcW40TzVKQXBLX1Y2SGc4eGZqLUx2ZlQzdVdPT3czbWcxZHhHc3VMZFh2M0lzVy1KZmtscTY1dkxscTR4cA?oc=5
 
 (só a manchete: a matéria não abriu)
 
 
-## Assunto 7
+## Assunto 10
+
+### EGW.News (2026-12-30), selo sugerido rumor
+Manchete: A Digital Foundry afirma que a Rockstar deveria lançar GTA 6 para PC mais cedo. - EGW.News
+Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnhQQXItNUNXSmRSc3BlVHE2VWVxcVAwSVc2U0gyczB1Y3BKN25LWVVUcXhjNjlLQ2phZUg1X0lscmEzZWhCTEVDQkNUZzJ5Vm9KMENDRXJkWERoa1hPVkZtbzFvdEo2MzY4dFR6a09IYmw4bnVQd3BLeWR1Zm1MdDdfbHEwUkVXVmdtdWZSTEJBSGVMbktZ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### EGW.News (2026-12-30), selo sugerido rumor
+Manchete: Digital Foundry afirma que a Rockstar deve lançar o GTA 6 para PC o quanto antes - EGW.News
+Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnhQQXItNUNXSmRSc3BlVHE2VWVxcVAwSVc2U0gyczB1Y3BKN25LWVVUcXhjNjlLQ2phZUg1X0lscmEzZWhCTEVDQkNUZzJ5Vm9KMENDRXJkWERoa1hPVkZtbzFvdEo2MzY4dFR6a09IYmw4bnVQd3BLeWR1Zm1MdDdfbHEwUkVXVmdtdWZSTEJBSGVMbktZ?oc=5
+
+(só a manchete: a matéria não abriu)
+
+
+## Assunto 11
 
 ### canaltech.com.br (2026-12-30), selo sugerido relato
 Manchete: Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking
@@ -121,67 +185,11 @@ Embora a Valve não revele uma lista em ordem de mais vendidos, a empresa de dad
 Steam não contou com o maior lançamento do ano
 A lista de jogos mais vendidos da plataforma da Valve em 2026 não inclui o maior lançamento do ano. Duas semanas após sua estreia, GTA 6 derrubou a receita do Steam e fez a loja ter a 1ª queda em novembro na história. A produção, quando chegar ao PC, deve bater recordes, assim como foi no PlayStation 5 e XBOX Series.
 
-### Adrenaline (2026-12-29), selo sugerido rumor
-Manchete: Steam divulga os jogos mais vendidos da semana no PC; veja o ranking - Adrenaline
-Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXc4cWFEWXNiVTlmQXhlQnF3aE52djZvMFpnNVhGNzZ1Y2IzV2hZSGsteVhPV2tiUXRlWFExUlBWMVRJR0x4T0tkQWxWOVF0MzQ4elNfYlNmUkUzSnZJRFpGV2hwbDY5WUhoM0F3VWxhZERpTWxTQ2dUQnpsRkJlRUtDWjdZUzJCYVZNN3RMeGZWcEx1ZzVjN0hKMkV0dGUxbXgyel9GYWhnanBNb3dmZjRMRkFtQQ?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 8
-
-### IGN India (2026-12-29), selo sugerido relato
-Manchete: 'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game - IGN India
-Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR2NabE1zZTBXQUVCRVlZMGtHQUVuTkZMZTV4cEd1QWl0ZkhPTTk5VVNvSVVnTWMxX0ZkckxNTEZpM25iREVXcnVuQUVjYTNNelJFeEZyUlItRXNwU3JTdHdVMVpiN0hPU3dXUmRReEphdkM0SHdvajEza1psUm5td2VFRF9QdDBsYUduSVhyb1k1MWM2OE81cUFJWHFJU3RHNGh6T1Zib0xvZEk2djM2cVhucDlRWGZzZGdIT18xLV9MOUdPd0p1VnAwWFNkVFAtMU1TQTFTbC1ZR3BpWi1v?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 9
-
-### IGN India (2026-12-29), selo sugerido relato
-Manchete: Arknights: Endfield - Official Version 2.0 Content Overview Trailer - IGN India
-Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxONFRvckdGTHdhUHBrclFaejRZcEZEOFZjaVRkNmI3c0hPZWljeWpvazJETjFTVGNESG1WaG5HNU9xMTh4NzJXRVdqZ2RzRnkxcXpITXpoelNXR2lGMXk1eklNVVVoTk9mcUVoQnJKYXJ3eHZsX0I5V3BXai1oM2VLaEd4VDFSdXBGQ1F5NjE1U09CQXRqZTkya0kxcUhyOFdrNFA0OWs5SXctemF0?oc=5
-
-(só a manchete: a matéria não abriu)
-
-### IGN India (2026-12-29), selo sugerido relato
-Manchete: Arknights: Endfield - Official The Pallid’s End Version 2.0 Trailer - IGN India
-Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2Qxb29FOVl6WFprckhmZ3gycERndUhkU2ZmeF9Dby1DNGU4UHpiN2YteUdvLWNmbHByN1FMV0Z0WHN5UGpBZnFXVzNXc0hKRUhCVG5ZNjlHeWpvME15eGplQ3RpOVk2S3dBbW9NaUNVNFF4eHg3QmZ1ZXZuWTRTYTM3QXl0QXZGUm1CamlEOC1mZHBNQVlsOWJlRUJpbjhJeFB4cTJKTmlkelU?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 10
-
-### IGN Portugal (2026-12-29), selo sugerido relato
-Manchete: Atriz de GTA 6 revela os extremos do secretismo da Rockstar - IGN Portugal
-Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDYyV05tTDRsUjBvd0dRSS1XTkFfdTRZakwwU1NqNkhvVGdBQXBEWmJCdmxPbi1OWkk5aVJBRS1aaUdaQXhnZHcwRml4bHBUMm5aQnhhVUlua01lN19IUU83REd3U0NNOFJWN3RoY2RCZlQ0cTNaV25kdVlBUVNiWjBCNFRsWWR5RnpvMXZkZld3QVRxREdnLUJoeTlGSjZmbUpCdzZVYkg?oc=5
-
-(só a manchete: a matéria não abriu)
-
-
-## Assunto 11
-
-### eurogamer.net (2026-12-30), selo sugerido relato
-Manchete: Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish
-Link: https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027
-
-(só a manchete: a matéria não abriu)
-
 
 ## Assunto 12
 
-### KeenGamer (2026-12-30), selo sugerido rumor
-Manchete: Actor Sues Rockstar Games Over GTA 6 Character Boobie - KeenGamer
-Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFBSaFRxdGJ2UzZzSFBtTFJTaGlSM0RxV0haVUVvN3UyV2xiSnJiTm5mZV9PRFBhNDA3bFhTSEJ2UjRLRjdqTm1KSktKQlMtYzBlLTNHVlEzX1BNWTlRRVI4bExyUklsYlJwMjhkTWlBWUxjQjBiWHF1eE83WlZ1MWFBcHZSMmVGV2N2OGQyTzEwZDhQaEpFZUNn?oc=5
+### GTA BOOM (2026-12-31), selo sugerido rumor
+Manchete: All 26 Store Exclusive Weapons in GTA 6 With Shop Locations and Prices - GTA BOOM
+Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUQ5LVdCWXJ0T3FoRGdscmEtLTVaOF9LZEpCRk5CRlRKNXdHdXZYOTAwYzNOdFhqN2duS04yZVh3YjBQOE1hQU9EMXVaSE9qSWNMTUhQMjNWc3ZzcnRLLU82WmVmZ0U0cy1JTno2X0V5T2doMEcxRVpCMjRHZDRULXVGMm5XekEyeTNaZGdsUmJLSkhOT1lMNQ?oc=5
 
 (só a manchete: a matéria não abriu)
-
-### RockstarINTEL (2026-12-29), selo sugerido rumor
-Manchete: GTA VI Actor Suing Rockstar Over Main Character Appearance - RockstarINTEL
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2dva0dFM2NzNWVGOUlzX2RxS1Fra29fMkNfZDNnbkZlNUZpc3hmRGNLTWZqdXVPbWg0LV9iRVRQUGxzQjhtUmpWYmlwU0ZOTkxXSDgwUXphTXA0MVcycW1qSmp3bFVNb3c0ajRYYS13UF9pUjRjQnlTZ2hrcmdsZE05bDVYSXM4SU5SYTdB?oc=5
-
-(só a manchete: a matéria não abriu)
-
-Outras manchetes: Rockstar Officially Faces Lawsuit From Actor Over a GTA 6 Character - FandomWire | GTA 6 Actor Is Suing Rockstar Over Character Likeness Claim - OpenCritic | GTA 6 Actor Sues Rockstar Games Over Boobie Character - KarloBag.eu

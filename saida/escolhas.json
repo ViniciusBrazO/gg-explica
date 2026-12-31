@@ -4688,5 +4688,35 @@
     ],
     "estilo_capa": "topo",
     "registrado": "2026-12-30T17:12"
+  },
+  "2026-12-31|radar_2026-12-31_gta_fogos_gratis_reel": {
+    "data": "2026-12-31",
+    "horario": "11:30",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1422.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1360.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@125.4",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@23.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@720.7",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@715.9",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1108.5"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-31T07:12"
+  },
+  "2026-12-31|radar_2026-12-31_it_takes_two_promocao_reel": {
+    "data": "2026-12-31",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/cfbac978a5eee923.jpg",
+      "saida/cache/jogos/img/bc8663af102ffa9d.jpg",
+      "saida/cache/jogos/img/18fb8ae1c0953d6c.jpg",
+      "saida/cache/jogos/img/998f0e9a8bb056ad.jpg",
+      "saida/cache/jogos/img/d73bf8e4bf4a4624.jpg",
+      "saida/cache/jogos/img/0964fa4854bf9d69.jpg",
+      "saida/cache/jogos/img/a373c5b8454888c0.jpg"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2026-12-31T07:14"
   }
 }
