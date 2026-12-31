@@ -4736,5 +4736,20 @@
     ],
     "estilo_capa": "impacto",
     "registrado": "2026-12-31T13:12"
+  },
+  "2027-01-01|radar_2027-01-01_gta_pizza_200mil_reel": {
+    "data": "2027-01-01",
+    "horario": "09:00",
+    "imagens": [
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1087.6",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@251.3",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@527.8",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@691.0",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@750.2",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@489.1",
+      "clipes/oficial/trailers/gta6_an_extended_look.mp4@1348.9"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2026-12-31T17:11"
   }
 }
