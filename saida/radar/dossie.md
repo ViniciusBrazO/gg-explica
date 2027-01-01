@@ -6,8 +6,14 @@ Texto das matérias aberto pelo kit. Use os números, nomes e datas daqui. Maté
 ## Assunto 1
 
 ### Polygon.com (2026-12-31), selo sugerido relato
-Manchete: Steam’s 10/10 City-Builder Officially Gets a Limited-Time 70% Off Deal - Polygon.com
-Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkFWMzQ1ekI0Z1dVVHFKSDllUldud1BhMXkyMW5pWElPNjNIdTBKc3lJT0xNak81NXFzNmNWTGw3a3BvTzMwOEFTeV9UdlViQ3ktQTVPTVF5ZTQ3ZEw0RjlpRmRvbE5pck5PcFE3c0NJSlBnazltcmpsUjJ1QTZLWHQwZ0w?oc=5
+Manchete: Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time - Polygon.com
+Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTW9jeUFRMm5jNkdwZUVHODNINnB6Ry02SER3Z1pBX2VHSXdHYTZJR1k3QUlhVlk0WFdzZ3BCdzQ4X0s0ZmNIX1MtMjZlVUQ5dWZ2Wk8xV3MxbUZ2djhsb2Q5U0RSMTg0Q2JIcXlXUWYwMGlKVDBWRDR3V2dIUzNqTGVWNE42d240?oc=5
+
+(só a manchete: a matéria não abriu)
+
+### Neowin (2026-12-31), selo sugerido rumor
+Manchete: Co-op heist FPS Payday 3 is free to claim on the Epic Games Store - Neowin
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGpib2dJdDJDdm54NlpjbnFQVXRwVVJPRVZ6dXctNFgxbEI0bjhxRVVwMk8zRmlBOVpBa0EyNnBhbTVpSlp0ejc5blE1MTcyWDBvenJIOEs1aEc5Nl9CUWJmc19hMG03U1ZGeUJ6dUM5a2FYdW9KNGdNWFAtTFNnb0tTV2hwMHhjY0gwRkk0VDE1MDctQlR5VENR?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -24,8 +30,8 @@ Link: https://news.google.com/rss/articles/CBMitwJBVV95cUxPNkFKNDUxamZpeloxZG04S
 ## Assunto 3
 
 ### Polygon.com (2026-12-31), selo sugerido relato
-Manchete: Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time - Polygon.com
-Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTW9jeUFRMm5jNkdwZUVHODNINnB6Ry02SER3Z1pBX2VHSXdHYTZJR1k3QUlhVlk0WFdzZ3BCdzQ4X0s0ZmNIX1MtMjZlVUQ5dWZ2Wk8xV3MxbUZ2djhsb2Q5U0RSMTg0Q2JIcXlXUWYwMGlKVDBWRDR3V2dIUzNqTGVWNE42d240?oc=5
+Manchete: Steam’s 10/10 City-Builder Officially Gets a Limited-Time 70% Off Deal - Polygon.com
+Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkFWMzQ1ekI0Z1dVVHFKSDllUldud1BhMXkyMW5pWElPNjNIdTBKc3lJT0xNak81NXFzNmNWTGw3a3BvTzMwOEFTeV9UdlViQ3ktQTVPTVF5ZTQ3ZEw0RjlpRmRvbE5pck5PcFE3c0NJSlBnazltcmpsUjJ1QTZLWHQwZ0w?oc=5
 
 (só a manchete: a matéria não abriu)
 
@@ -107,19 +113,19 @@ Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFBoc1NsSHdGX0tyOE8yYldfa
 
 ## Assunto 11
 
-### pclabs.com.br (2026-12-31), selo sugerido rumor
-Manchete: Epic Games libera PAYDAY 3 gratuitamente para PC até 7 de janeiro - pclabs.com.br
-Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE1STVZCV0FkLW9jdC1MLWhxV082aDR5MHg0OGlxWk5kd3pwVU43SmNJcUVvRURZSnVPMmJacW5wWkpTRUVWWnRwbjZScjFxSG9xM2lJOTBDNXliLUdBWW8xbGRHMkVuWmhJaklBSw?oc=5
+### GameHall (2027-01-01), selo sugerido rumor
+Manchete: PAYDAY 3 fica grátis na Epic Games Store até 7 de janeiro - GameHall
+Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE9XaFd3Z1VBRkI0anFIS1M4b21oRmVVYjZiS2JMdHJGX0JkNy15VWtha3prcmdJMUp4X0ZNQmRNSFVJcjBWOHA5RDJDRG5hYmZQTTQyN29kSGliajM0REdYSWZiU3V3NkJJdWZORHdzLVBHZWllY0F0Yl9B0gGCAUFVX3lxTFBlMkkwRk9SbjJuSnhVbUYxZ1hmRjRqTmFZN2t6QlFjRjJKb2tOUXBUcFQ1NlVoX0ZpbEwtVG5NeUtyR1pWTjBMLTNQOWVLZEhZMlY4ZHBuMTF5RHZJcWhhczdFaDUtTDd4dmxjVEdFYUJWZEh4NUw2Zl9YcW9IOGtQaFE?oc=5
 
 (só a manchete: a matéria não abriu)
 
-### Estação Nerd (2026-12-31), selo sugerido rumor
-Manchete: PAYDAY 3 grátis na Epic Games Store: resgate até 7 de janeiro e fique com o jogo - Estação Nerd
-Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9sNUwtLUJqUFFmQkdKQ0s4NkZfdy1rMHlEUWFhV2VSWktHQUdRVXZTT3ZDR1dwQkozemFEWl85RWlSbWZqLVA0MWJfdWI4MDdsVWhfeHBWNUlrLVF0OUY1ZGFWZlV4SzJVOExua0xyMm5kWFk?oc=5
+### MaisTecnologia (2027-01-01), selo sugerido rumor
+Manchete: PAYDAY 3 grátis na Epic Games até 7 de janeiro - MaisTecnologia
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQalJtb3BTazlDQXpTdnZRTk00RzZaaHNTNVJfYTh2Q3RyS2tUbUxraVFtenpxSnMteFNvTE80SFl2Y3c3UGpDRmYxNGhNLWNKV2owRGZ1ZmNaeWptdjhJMUFBWldlSG5hOXFMWlBSMjhZU1dxWHJrQkoySm83QTVvNkpEclEzWUpub3c?oc=5
 
 (só a manchete: a matéria não abriu)
 
-Outras manchetes: Epic Games Store libera PAYDAY 3 grátis até 7 de janeiro - Critical Hits | PAYDAY 3 grátis na Epic Games Store até 7/1 às 13h de Brasília - Portal do Gamer | Epic libera Payday 3 de graça até 7 de janeiro; cópia fica na biblioteca - TecStudio
+Outras manchetes: Epic Games libera PAYDAY 3 gratuitamente para PC até 7 de janeiro - pclabs.com.br | PAYDAY 3 grátis na Epic Games Store: resgate até 7 de janeiro e fique com o jogo - Estação Nerd | Epic Games Store libera PAYDAY 3 grátis até 7 de janeiro - Critical Hits
 
 
 ## Assunto 12

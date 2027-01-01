@@ -1810,5 +1810,13 @@
     "situacao": "agendado",
     "message_id": 1571,
     "enviado": "2027-01-01T07:15:44.077314"
+  },
+  "3b1e7f2d91": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2027-01-01_gg_explica.json",
+    "video": "radar_2027-01-01_space_marine_prime_reel",
+    "impressao": "2fb87a56e6ff",
+    "situacao": "agendado",
+    "message_id": 1575,
+    "enviado": "2027-01-01T17:12:55.020785"
   }
 }

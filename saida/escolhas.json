@@ -4782,5 +4782,19 @@
     ],
     "estilo_capa": "impacto",
     "registrado": "2027-01-01T07:15"
+  },
+  "2027-01-01|radar_2027-01-01_space_marine_prime_reel": {
+    "data": "2027-01-01",
+    "horario": "21:00",
+    "imagens": [
+      "saida/cache/jogos/img/828c78a14e6d36c0.jpg",
+      "saida/cache/jogos/img/a6ab5fa1e28a14d4.jpg",
+      "saida/cache/jogos/img/40b514506584ee19.jpg",
+      "saida/cache/jogos/img/2d47fd6016a81bb6.jpg",
+      "saida/cache/jogos/img/30064f6939336594.jpg",
+      "saida/cache/jogos/img/d11df3073c0b24da.jpg"
+    ],
+    "estilo_capa": "base",
+    "registrado": "2027-01-01T17:12"
   }
 }
