@@ -4751,5 +4751,36 @@
     ],
     "estilo_capa": "faixa",
     "registrado": "2026-12-31T17:11"
+  },
+  "2027-01-01|radar_2027-01-01_witcher3_promocao_reel": {
+    "data": "2027-01-01",
+    "horario": "12:00",
+    "imagens": [
+      "saida/cache/jogos/img/ea4baa0e415ce45f.jpg",
+      "saida/cache/jogos/img/b2ab9817b000b003.jpg",
+      "saida/cache/jogos/img/97e14e3c8647ce5e.jpg",
+      "saida/cache/jogos/img/9ba5ddb6ff55f3be.jpg",
+      "saida/cache/jogos/img/21b34617d176fa31.jpg",
+      "saida/cache/jogos/img/fa171b072877280b.jpg",
+      "saida/cache/jogos/img/de51ffe907e4034d.jpg",
+      "saida/cache/jogos/img/6baede0152b4ae3e.jpg",
+      "saida/cache/jogos/img/fa171b072877280b.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2027-01-01T07:13"
+  },
+  "2027-01-01|radar_2027-01-01_red_dead_online_brinde_reel": {
+    "data": "2027-01-01",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/5c7a6c0ba83dbf86.jpg",
+      "saida/cache/jogos/img/5c7a6c0ba83dbf86.jpg",
+      "saida/cache/jogos/img/5c7a6c0ba83dbf86.jpg",
+      "saida/cache/jogos/img/ba0034e9e8dd3660.jpg",
+      "saida/cache/jogos/img/5c7a6c0ba83dbf86.jpg",
+      "saida/cache/jogos/img/ba0034e9e8dd3660.jpg"
+    ],
+    "estilo_capa": "impacto",
+    "registrado": "2027-01-01T07:15"
   }
 }

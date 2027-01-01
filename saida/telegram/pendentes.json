@@ -1794,5 +1794,21 @@
     "situacao": "agendado",
     "message_id": 1566,
     "enviado": "2026-12-31T17:11:26.089445"
+  },
+  "f96fe25cad": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2027-01-01_gg_explica.json",
+    "video": "radar_2027-01-01_witcher3_promocao_reel",
+    "impressao": "c34fe9f07f5f",
+    "situacao": "agendado",
+    "message_id": 1570,
+    "enviado": "2027-01-01T07:14:07.266786"
+  },
+  "d293cee536": {
+    "pauta": "/home/runner/work/gg-explica/gg-explica/pautas/radar_2027-01-01_gg_explica.json",
+    "video": "radar_2027-01-01_red_dead_online_brinde_reel",
+    "impressao": "4bb0c5f99bff",
+    "situacao": "agendado",
+    "message_id": 1571,
+    "enviado": "2027-01-01T07:15:44.077314"
   }
 }
