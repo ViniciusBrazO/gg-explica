@@ -4796,5 +4796,34 @@
     ],
     "estilo_capa": "base",
     "registrado": "2027-01-01T17:12"
+  },
+  "2027-01-02|radar_2027-01-02_holiday_express_gratis_reel": {
+    "data": "2027-01-02",
+    "horario": "12:00",
+    "imagens": [
+      "saida/cache/jogos/img/f94ef1967360c914.jpg",
+      "saida/cache/jogos/img/b10311be30bd44bb.jpg",
+      "saida/cache/jogos/img/663833f7464b67e9.jpg",
+      "saida/cache/jogos/img/a077cd3dc293102a.jpg",
+      "saida/cache/jogos/img/fd45d6cb539e34ec.jpg",
+      "saida/cache/jogos/img/4d9514bc7c904d74.jpg"
+    ],
+    "estilo_capa": "topo",
+    "registrado": "2027-01-02T07:13"
+  },
+  "2027-01-02|radar_2027-01-02_ff7_rebirth_promocao_reel": {
+    "data": "2027-01-02",
+    "horario": "19:00",
+    "imagens": [
+      "saida/cache/jogos/img/9a5e7f58c7cfa22b.jpg",
+      "saida/cache/jogos/img/c72b9531a97eed6e.jpg",
+      "saida/cache/jogos/img/71e3b72485211732.jpg",
+      "saida/cache/jogos/img/400b51fc55b2bdec.jpg",
+      "saida/cache/jogos/img/e621e5936c6e9621.jpg",
+      "saida/cache/jogos/img/9a5e7f58c7cfa22b.jpg",
+      "saida/cache/jogos/img/e621e5936c6e9621.jpg"
+    ],
+    "estilo_capa": "faixa",
+    "registrado": "2027-01-02T07:15"
   }
 }
